@@ -313,6 +313,78 @@
    "weight": 6,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:phalanx",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:berserker",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:priest",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ranger",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:ghoul",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:banshee",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lich",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:reaper",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:indigo",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:olive",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:peach",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:violet",
+   "weight": 9,
+   "minCount": 1,
+   "maxCount": 2
   }
  ]
 }
