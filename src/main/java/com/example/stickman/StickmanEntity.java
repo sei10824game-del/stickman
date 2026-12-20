@@ -7,6 +7,9 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LightningBolt;
+import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
+import net.minecraft.world.entity.ai.util.DefaultRandomPos;
+import net.minecraft.world.entity.projectile.Projectile;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.resources.ResourceLocation;
@@ -46,12 +49,15 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 .add(Attributes.ATTACK_DAMAGE, k.damage)
                 .add(Attributes.ATTACK_KNOCKBACK, k.knockback)
                 .add(Attributes.KNOCKBACK_RESISTANCE, k.knockbackResist)
-                .add(Attributes.FOLLOW_RANGE, 32);
+                .add(Attributes.FOLLOW_RANGE, 40);
     }
 
     @Override
     protected void registerGoals() {
         goalSelector.addGoal(0, new FloatGoal(this));
+        ((GroundPathNavigation) getNavigation()).setCanOpenDoors(true);
+        goalSelector.addGoal(1, new OpenDoorGoal(this, false));
+        goalSelector.addGoal(2, new EvadeGoal(this)); // kite / retreat
         if (kind.has(Perk.LEAP)) goalSelector.addGoal(3, new LeapAtTargetGoal(this, 0.5F));
         if (kind.attack == Atk.MELEE) goalSelector.addGoal(4, new MeleeAttackGoal(this, 1.1, false));
         else goalSelector.addGoal(4, new RangedAttackGoal(this, 1.0, kind.shootInterval, 16F));
@@ -166,7 +172,59 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         }
     }
 
+    // ---- smarter AI ----
+    private int dodgeCd;
+    private boolean fleeing;
+
+    /** Low-HP units retreat; ranged units keep their distance. */
+    private boolean wantsToEvade(LivingEntity t) {
+        double d = distanceToSqr(t);
+        boolean low = kind != StickmanType.GIANT && getHealth() < getMaxHealth() * 0.25F;
+        if (low) return d < (fleeing ? 196 : 64);
+        return kind.attack != Atk.MELEE && d < 36 && kind.weapon != StickmanType.Wpn.STAFF
+                || kind == StickmanType.MAGIKILL && d < 25;
+    }
+
+    private static class EvadeGoal extends Goal {
+        final StickmanEntity m;
+        EvadeGoal(StickmanEntity m) { this.m = m; setFlags(java.util.EnumSet.of(Flag.MOVE)); }
+        @Override public boolean canUse() {
+            LivingEntity t = m.getTarget();
+            if (t == null || !m.wantsToEvade(t)) return false;
+            var pos = DefaultRandomPos.getPosAway(m, 12, 6, t.position());
+            return pos != null && m.getNavigation().moveTo(pos.x, pos.y, pos.z, 1.25);
+        }
+        @Override public void start() { m.fleeing = m.getHealth() < m.getMaxHealth() * 0.25F; }
+        @Override public boolean canContinueToUse() {
+            LivingEntity t = m.getTarget();
+            return t != null && !m.getNavigation().isDone() && m.wantsToEvade(t);
+        }
+        @Override public void stop() { m.fleeing = false; }
+    }
+
+    /** Sidestep incoming projectiles. */
+    private void dodge() {
+        if (dodgeCd > 0) { dodgeCd--; return; }
+        if (!onGround()) return;
+        for (Projectile pr : level().getEntitiesOfClass(Projectile.class, getBoundingBox().inflate(6))) {
+            if (pr.getOwner() == this || pr.getOwner() instanceof StickmanEntity s && s.kind.team == kind.team) continue;
+            Vec3 v = pr.getDeltaMovement(), to = position().subtract(pr.position());
+            if (v.lengthSqr() < 0.1 || v.dot(to) <= 0 || getRandom().nextFloat() > 0.5F) continue;
+            Vec3 side = new Vec3(-v.z, 0, v.x).normalize().scale(getRandom().nextBoolean() ? 0.7 : -0.7);
+            setDeltaMovement(side.x, 0.35, side.z);
+            dodgeCd = 40;
+            return;
+        }
+    }
+
+    /** Call nearby allies to fight whoever hurt us. */
+    private void alertAllies(LivingEntity attacker) {
+        for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(16),
+                a -> a != this && a.kind.team == kind.team && a.getTarget() == null)) s.setTarget(attacker);
+    }
+
     private void tickSkills() {
+        dodge();
         if (skillCd > 0) { skillCd--; return; }
         LivingEntity t = getTarget();
         if (t == null || !t.isAlive() || !hasLineOfSight(t)) return;
@@ -189,6 +247,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public boolean hurt(DamageSource src, float amount) {
         if (kind.has(Perk.SHIELD) && src.is(DamageTypeTags.IS_PROJECTILE)) amount *= 0.4F; // spearton shield
         boolean r = super.hurt(src, amount);
+        if (r && !level().isClientSide && src.getEntity() instanceof LivingEntity a && foe(a)) alertAllies(a);
         if (r && kind.has(Perk.RAGE) && !raged && getHealth() < getMaxHealth() / 2) { // swordwrath rage
             raged = true;
             addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 200, 1));
