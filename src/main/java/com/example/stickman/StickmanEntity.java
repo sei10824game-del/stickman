@@ -132,6 +132,10 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case SUMMON -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(16),
                     s -> s.kind.team == kind.team).size() < 6;
             case HEAL -> getHealth() < getMaxHealth() * 0.6F;
+            case BLAST -> d < 3.5;
+            case GAZE -> d > 3 && d < 14;
+            case MASS_HEAL -> !level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(8),
+                    s -> s.kind.team == kind.team && s.getHealth() < s.getMaxHealth() * 0.7F).isEmpty();
             default -> false;
         };
     }
@@ -160,13 +164,20 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 if (level().noCollision(this, box)) { teleportTo(back.x, t.getY(), back.z);
                     burst(ParticleTypes.PORTAL, 30, 0.5); } }
             case EXPLODE -> level().explode(this, t.getX(), t.getY(), t.getZ(), 2F, Level.ExplosionInteraction.NONE);
-            case SUMMON -> { var type = StickmanMod.TYPES.get(kind.team == StickmanType.Team.ORDER
-                    ? StickmanType.SWORDWRATH : StickmanType.RED).get();
+            case SUMMON -> { var type = StickmanMod.TYPES.get(switch (kind.team) {
+                        case ORDER -> StickmanType.SWORDWRATH; case ANIMATOR -> StickmanType.RED; default -> StickmanType.DEAD; }).get();
                 for (int i = 0; i < 2; i++) { StickmanEntity m = type.create(level());
                     if (m == null) continue;
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case BLAST -> { level().explode(this, getX(), getY(), getZ(), 2.5F, Level.ExplosionInteraction.NONE); discard(); }
+            case GAZE -> { t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 4));
+                t.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 0));
+                ((ServerLevel) level()).sendParticles(ParticleTypes.ENCHANT, t.getX(), t.getY() + 1, t.getZ(), 30, 0.5, 0.8, 0.5, 0.1); }
+            case MASS_HEAL -> { for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class,
+                    getBoundingBox().inflate(8), a -> a.kind.team == kind.team)) {
+                    s.heal(6); ((ServerLevel) level()).sendParticles(ParticleTypes.HEART, s.getX(), s.getY() + 1.5, s.getZ(), 4, 0.3, 0.3, 0.3, 0); } }
             case HEAL -> { heal(8); burst(ParticleTypes.HEART, 6, 0.5); }
             default -> { }
         }
@@ -240,6 +251,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public boolean doHurtTarget(net.minecraft.world.entity.Entity target) {
         boolean hit = super.doHurtTarget(target);
         if (hit && kind.has(Perk.FIRE)) target.setSecondsOnFire(5);
+        if (hit && kind.has(Perk.VENOM) && target instanceof LivingEntity l) l.addEffect(new MobEffectInstance(MobEffects.POISON, 100));
         return hit;
     }
 
