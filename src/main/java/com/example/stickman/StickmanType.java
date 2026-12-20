@@ -106,6 +106,18 @@ public enum StickmanType {
     JADE("jade", Team.ANIMATOR, 0x00A86B, 34, 0.30, 6, 0.2, 0.3, 1.05, Atk.MELEE, Wpn.SWORD, 8, 0, Perk.SHIELD, Perk.DASH, Perk.WHIRL, Perk.VENOM),
     COBALT("cobalt", Team.ANIMATOR, 0x0047AB, 28, 0.35, 5, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.NONE, 10, 0, Perk.LIGHTNING, Perk.GLIDE, Perk.DASH, Perk.ICE),
     SCARLET("scarlet", Team.ANIMATOR, 0xFF2400, 30, 0.37, 7, 0.3, 0.2, 1.05, Atk.MELEE, Wpn.NONE, 8, 0, Perk.FIRE, Perk.DASH, Perk.WHIRL, Perk.EXPLODE),
+    WARDEN("warden", Team.ORDER, 0x37474F, 64, 0.20, 9, 0.7, 0.7, 1.35, Atk.MELEE, Wpn.SPEAR, 4, 0, Perk.SHIELD, Perk.SHOCKWAVE, Perk.GAZE),
+    ALCHEMIST("alchemist", Team.ORDER, 0x7CB342, 22, 0.27, 3, 0.0, 0.0, 1.0, Atk.ARROW, Wpn.STAFF, 6, 28, Perk.POISON, Perk.EXPLODE, Perk.HEAL, Perk.MASS_HEAL),
+    HUNTER("hunter", Team.ORDER, 0x795548, 24, 0.33, 4, 0.0, 0.0, 1.0, Atk.ARROW, Wpn.BOW, 10, 18, Perk.TRIPLE, Perk.DASH, Perk.LEAP),
+    VALKYRIE("valkyrie", Team.ORDER, 0xEEEEFF, 36, 0.36, 7, 0.3, 0.2, 1.1, Atk.MELEE, Wpn.SPEAR, 4, 0, Perk.GLIDE, Perk.LEAP, Perk.DASH, Perk.LIGHTNING),
+    NECROMANCER("necromancer", Team.CHAOS, 0x2E1A47, 32, 0.24, 3, 0.0, 0.2, 1.1, Atk.FIREBALL, Wpn.STAFF, 4, 40, Perk.SUMMON, Perk.HEAL, Perk.GAZE, Perk.TELEPORT),
+    SLIME("slime", Team.CHAOS, 0x76FF03, 36, 0.20, 3, 0.0, 0.5, 0.9, Atk.MELEE, Wpn.NONE, 12, 0, Perk.LEAP, Perk.VENOM, Perk.SHOCKWAVE),
+    DRAKE("drake", Team.CHAOS, 0xBF360C, 90, 0.30, 11, 0.8, 0.6, 1.8, Atk.FIREBALL, Wpn.NONE, 2, 35, Perk.FIRE, Perk.GLIDE, Perk.FIREBALLS, Perk.DASH, Perk.EXPLODE),
+    SHADE("shade", Team.CHAOS, 0x0D0D1A, 26, 0.38, 6, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.SWORD, 6, 0, Perk.TELEPORT, Perk.VENOM, Perk.GAZE, Perk.DASH),
+    IVORY("ivory", Team.ANIMATOR, 0xFFFFF0, 30, 0.32, 4, 0.0, 0.1, 1.0, Atk.FIREBALL, Wpn.STAFF, 8, 38, Perk.MASS_HEAL, Perk.LIGHTNING, Perk.GLIDE),
+    EMERALD("emerald", Team.ANIMATOR, 0x50C878, 28, 0.34, 5, 0.0, 0.0, 1.0, Atk.ARROW, Wpn.BOW, 10, 18, Perk.POISON, Perk.TRIPLE, Perk.TELEPORT),
+    RUBY("ruby", Team.ANIMATOR, 0xE0115F, 34, 0.36, 7, 0.3, 0.2, 1.05, Atk.MELEE, Wpn.NONE, 8, 0, Perk.FIRE, Perk.RAGE, Perk.DASH, Perk.SHOCKWAVE),
+    SAPPHIRE("sapphire", Team.ANIMATOR, 0x0F52BA, 30, 0.33, 5, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.NONE, 8, 0, Perk.ICE, Perk.LIGHTNING, Perk.TELEPORT, Perk.GLIDE),
     CHOSEN_ONE("chosen_one", Team.ANIMATOR, 0xFF8000, 80, 0.34, 9, 0.8, 0.5, 1.3, Atk.MELEE, Wpn.STAFF, 2, 0, Perk.FIRE, Perk.LEAP, Perk.SHOCKWAVE, Perk.FIREBALLS, Perk.SUMMON, Perk.HEAL, Perk.EXPLODE);
 
     public enum Team { ORDER, ANIMATOR, CHAOS }
