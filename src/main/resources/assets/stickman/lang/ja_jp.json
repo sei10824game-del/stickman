@@ -1,0 +1,22 @@
+{
+ "entity.stickman.swordwrath": "スウォードラス",
+ "item.stickman.swordwrath_spawn_egg": "スウォードラスのスポーンエッグ",
+ "entity.stickman.archidon": "アーチドン",
+ "item.stickman.archidon_spawn_egg": "アーチドンのスポーンエッグ",
+ "entity.stickman.spearton": "スパートン",
+ "item.stickman.spearton_spawn_egg": "スパートンのスポーンエッグ",
+ "entity.stickman.magikill": "マジキル",
+ "item.stickman.magikill_spawn_egg": "マジキルのスポーンエッグ",
+ "entity.stickman.giant": "ジャイアント",
+ "item.stickman.giant_spawn_egg": "ジャイアントのスポーンエッグ",
+ "entity.stickman.red": "赤のスティックマン",
+ "item.stickman.red_spawn_egg": "赤のスティックマンのスポーンエッグ",
+ "entity.stickman.blue": "青のスティックマン",
+ "item.stickman.blue_spawn_egg": "青のスティックマンのスポーンエッグ",
+ "entity.stickman.green": "緑のスティックマン",
+ "item.stickman.green_spawn_egg": "緑のスティックマンのスポーンエッグ",
+ "entity.stickman.yellow": "黄のスティックマン",
+ "item.stickman.yellow_spawn_egg": "黄のスティックマンのスポーンエッグ",
+ "entity.stickman.chosen_one": "選ばれし者",
+ "item.stickman.chosen_one_spawn_egg": "選ばれし者のスポーンエッグ"
+}

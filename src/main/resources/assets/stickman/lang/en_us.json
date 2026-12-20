@@ -1,0 +1,22 @@
+{
+ "entity.stickman.swordwrath": "Swordwrath",
+ "item.stickman.swordwrath_spawn_egg": "Swordwrath Spawn Egg",
+ "entity.stickman.archidon": "Archidon",
+ "item.stickman.archidon_spawn_egg": "Archidon Spawn Egg",
+ "entity.stickman.spearton": "Spearton",
+ "item.stickman.spearton_spawn_egg": "Spearton Spawn Egg",
+ "entity.stickman.magikill": "Magikill",
+ "item.stickman.magikill_spawn_egg": "Magikill Spawn Egg",
+ "entity.stickman.giant": "Giant",
+ "item.stickman.giant_spawn_egg": "Giant Spawn Egg",
+ "entity.stickman.red": "Red Stickman",
+ "item.stickman.red_spawn_egg": "Red Stickman Spawn Egg",
+ "entity.stickman.blue": "Blue Stickman",
+ "item.stickman.blue_spawn_egg": "Blue Stickman Spawn Egg",
+ "entity.stickman.green": "Green Stickman",
+ "item.stickman.green_spawn_egg": "Green Stickman Spawn Egg",
+ "entity.stickman.yellow": "Yellow Stickman",
+ "item.stickman.yellow_spawn_egg": "Yellow Stickman Spawn Egg",
+ "entity.stickman.chosen_one": "The Chosen One",
+ "item.stickman.chosen_one_spawn_egg": "The Chosen One Spawn Egg"
+}
