@@ -75,6 +75,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     }
 
     private void fireArrow(LivingEntity target, MobEffectInstance fx, float inaccuracy) {
+        swing(net.minecraft.world.InteractionHand.MAIN_HAND);
         double dx = target.getX() - getX(), dz = target.getZ() - getZ();
         Arrow arrow = new Arrow(level(), this);
         arrow.setBaseDamage(kind.damage * 0.6);
@@ -95,6 +96,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
 
     // ---- active skills ----
     private int skillCd = 60;
+    public int castTicks; // client-side pose timer
 
     private boolean foe(LivingEntity o) {
         return o != this && !(o instanceof StickmanEntity s && s.kind.team == kind.team);
@@ -129,6 +131,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     }
 
     private void castSkill(Perk p, LivingEntity t) {
+        level().broadcastEntityEvent(this, (byte) 100);
+        swing(net.minecraft.world.InteractionHand.MAIN_HAND);
         switch (p) {
             case DASH -> { Vec3 d = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(1.3);
                 setDeltaMovement(d.x, 0.3, d.z); }
@@ -194,8 +198,14 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     }
 
     @Override
+    public void handleEntityEvent(byte id) {
+        if (id == 100) castTicks = 20; else super.handleEntityEvent(id);
+    }
+
+    @Override
     public void aiStep() {
         super.aiStep();
+        if (castTicks > 0) castTicks--;
         if (!level().isClientSide) tickSkills();
         if (kind.has(Perk.GLIDE)) { // blue: glide
             fallDistance = 0;

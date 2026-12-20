@@ -57,28 +57,73 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         StickmanType k = e.kind;
         int c = k.color;
         r = (c >> 16 & 255) / 255F; g = (c >> 8 & 255) / 255F; b = (c & 255) / 255F;
-        head.yRot = yaw * Mth.DEG_TO_RAD; head.xRot = pitch * Mth.DEG_TO_RAD;
         hat.visible = k == StickmanType.MAGIKILL;
         sword.visible = k.weapon == Wpn.SWORD; spear.visible = k.weapon == Wpn.SPEAR;
         staff.visible = k.weapon == Wpn.STAFF; club.visible = k.weapon == Wpn.CLUB;
         bow.visible = k.weapon == Wpn.BOW; shield.visible = k.has(StickmanType.Perk.SHIELD);
 
-        float s = Mth.cos(swing * 0.6662F) * 1.4F * amount;
-        rLeg.xRot = s; lLeg.xRot = -s;
-        rArm.xRot = -s; lArm.xRot = s;
-        rArm.zRot = lArm.zRot = 0;
-        if (e.isAggressive() || shield.visible) {
-            if (k.attack == StickmanType.Atk.MELEE) { // swing weapon arm
-                rArm.xRot = -1.2F + Mth.sin(e.tickCount * 0.5F) * 0.6F * (e.isAggressive() ? 1 : 0);
-                if (shield.visible) lArm.xRot = -1.4F;
-            } else { // aim
+        head.yRot = yaw * Mth.DEG_TO_RAD; head.xRot = pitch * Mth.DEG_TO_RAD;
+        float run = Mth.clamp(amount, 0, 1);
+        float freq = 0.6662F * (1F + run * 0.5F);
+        float s = Mth.cos(swing * freq) * (0.8F + 0.9F * run) * amount;
+        float breathe = Mth.sin(age * 0.1F);
+        boolean air = !e.onGround() && !e.isInWater();
+        boolean aggro = e.isAggressive();
+        boolean ranged = k.attack != StickmanType.Atk.MELEE || k.weapon == Wpn.BOW;
+
+        // legs + torso lean + bob
+        rLeg.xRot = s; lLeg.xRot = -s; rLeg.zRot = lLeg.zRot = 0;
+        body.xRot = run * 0.25F; body.zRot = Mth.cos(swing * freq) * 0.05F * run;
+        body.yRot = 0;
+        float bob = Math.abs(Mth.cos(swing * freq)) * run * -1F + breathe * 0.1F;
+        head.y = body.y = rArm.y = lArm.y = (k == StickmanType.GIANT ? 5 : 5) + bob;
+        rArm.y = lArm.y = body.y + 1;
+
+        // arms: swing with gait, sway when idle
+        rArm.xRot = -s * 0.9F; lArm.xRot = s * 0.9F;
+        rArm.zRot = 0.1F + breathe * 0.04F; lArm.zRot = -rArm.zRot;
+        rArm.yRot = lArm.yRot = 0;
+
+        if (aggro) { // combat stance
+            if (ranged) {
                 rArm.xRot = lArm.xRot = -Mth.HALF_PI + head.xRot;
+                rArm.yRot = k.weapon == Wpn.BOW ? 0.6F : 0; lArm.yRot = k.weapon == Wpn.BOW ? -0.2F : 0;
+                rArm.zRot = lArm.zRot = 0;
+            } else {
+                rArm.xRot = -0.9F + Mth.sin(age * 0.3F) * 0.1F; // weapon ready
+                if (shield.visible) lArm.xRot = -1.3F;
             }
-        } else {
-            rArm.zRot = 0.1F + Mth.cos(age * 0.09F) * 0.05F;
-            lArm.zRot = -rArm.zRot;
+            body.xRot += 0.15F;
         }
-        if (k.weapon == Wpn.BOW) lArm.xRot = rArm.xRot = -Mth.HALF_PI + head.xRot;
+
+        // melee swing: wind-up overhead then slam
+        float t = this.attackTime;
+        if (t > 0) {
+            float sw = Mth.sin(Mth.sqrt(t) * Mth.PI);
+            rArm.xRot = -2.6F + (1F - Mth.sin(t * Mth.PI)) * 0.3F + sw * 1.8F;
+            rArm.zRot = 0.2F; body.yRot = Mth.sin(Mth.sqrt(t) * Mth.TWO_PI) * 0.4F;
+            body.xRot += sw * 0.4F;
+        }
+
+        // skill cast: both arms thrown up, trembling
+        if (e.castTicks > 0) {
+            float p = e.castTicks / 20F, sh = Mth.sin(age * 1.6F) * 0.08F;
+            rArm.xRot = lArm.xRot = -2.8F + (1F - p) * 1.2F + sh;
+            rArm.zRot = 0.4F; lArm.zRot = -0.4F;
+            body.xRot = -0.2F * p;
+        }
+
+        // airborne / glide poses
+        if (air) {
+            rLeg.xRot = -0.5F; lLeg.xRot = 0.5F; rLeg.zRot = 0.2F; lLeg.zRot = -0.2F;
+            if (k.has(StickmanType.Perk.GLIDE)) { rArm.zRot = 1.5F; lArm.zRot = -1.5F; rArm.xRot = lArm.xRot = 0; body.xRot = 0.3F; }
+            else if (e.castTicks <= 0 && t <= 0) { rArm.xRot = lArm.xRot = -2.4F; }
+        }
+
+        // arms follow body lean
+        rArm.xRot += body.xRot * 0.5F; lArm.xRot += body.xRot * 0.5F;
+        head.xRot -= body.xRot * 0.6F;
+        if (e.isDeadOrDying()) { rArm.zRot = 1.2F; lArm.zRot = -1.2F; }
     }
 
     @Override
