@@ -42,5 +42,17 @@
  "entity.stickman.pink": "Pink Stickman",
  "item.stickman.pink_spawn_egg": "Pink Stickman Spawn Egg",
  "entity.stickman.dark_lord": "Dark Lord",
- "item.stickman.dark_lord_spawn_egg": "Dark Lord Spawn Egg"
+ "item.stickman.dark_lord_spawn_egg": "Dark Lord Spawn Egg",
+ "entity.stickman.chaos_giant": "Chaos Giant",
+ "item.stickman.chaos_giant_spawn_egg": "Chaos Giant Spawn Egg",
+ "entity.stickman.marrowkai": "Marrowkai",
+ "item.stickman.marrowkai_spawn_egg": "Marrowkai Spawn Egg",
+ "entity.stickman.griffon": "Griffon the Great",
+ "item.stickman.griffon_spawn_egg": "Griffon the Great Spawn Egg",
+ "entity.stickman.eclipsor": "Eclipsor",
+ "item.stickman.eclipsor_spawn_egg": "Eclipsor Spawn Egg",
+ "entity.stickman.statue_guardian": "Statue Guardian",
+ "item.stickman.statue_guardian_spawn_egg": "Statue Guardian Spawn Egg",
+ "entity.stickman.second_coming": "The Second Coming",
+ "item.stickman.second_coming_spawn_egg": "The Second Coming Spawn Egg"
 }

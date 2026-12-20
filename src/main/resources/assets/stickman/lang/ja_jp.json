@@ -42,5 +42,17 @@
  "entity.stickman.pink": "桃色のスティックマン",
  "item.stickman.pink_spawn_egg": "桃色のスティックマンのスポーンエッグ",
  "entity.stickman.dark_lord": "ダークロード",
- "item.stickman.dark_lord_spawn_egg": "ダークロードのスポーンエッグ"
+ "item.stickman.dark_lord_spawn_egg": "ダークロードのスポーンエッグ",
+ "entity.stickman.chaos_giant": "カオスジャイアント",
+ "item.stickman.chaos_giant_spawn_egg": "カオスジャイアントのスポーンエッグ",
+ "entity.stickman.marrowkai": "マローカイ",
+ "item.stickman.marrowkai_spawn_egg": "マローカイのスポーンエッグ",
+ "entity.stickman.griffon": "グリフォン",
+ "item.stickman.griffon_spawn_egg": "グリフォンのスポーンエッグ",
+ "entity.stickman.eclipsor": "エクリプサー",
+ "item.stickman.eclipsor_spawn_egg": "エクリプサーのスポーンエッグ",
+ "entity.stickman.statue_guardian": "石像の守護者",
+ "item.stickman.statue_guardian_spawn_egg": "石像の守護者のスポーンエッグ",
+ "entity.stickman.second_coming": "セカンドカミング",
+ "item.stickman.second_coming_spawn_egg": "セカンドカミングのスポーンエッグ"
 }

@@ -10,6 +10,9 @@ import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
 import net.minecraft.world.entity.ai.util.DefaultRandomPos;
 import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.server.level.ServerBossEvent;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.BossEvent;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.resources.ResourceLocation;
@@ -40,6 +43,29 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public StickmanEntity(EntityType<? extends StickmanEntity> type, Level level, StickmanType kind) {
         super(type, level);
         this.kind = kind;
+        if (kind.has(Perk.BOSS)) {
+            bar = new ServerBossEvent(getDisplayName(), BossEvent.BossBarColor.RED, BossEvent.BossBarOverlay.PROGRESS);
+            setPersistenceRequired();
+        }
+    }
+
+    // ---- boss ----
+    private ServerBossEvent bar;
+    private boolean phase2;
+
+    @Override public void startSeenByPlayer(ServerPlayer p) { super.startSeenByPlayer(p); if (bar != null) bar.addPlayer(p); }
+    @Override public void stopSeenByPlayer(ServerPlayer p) { super.stopSeenByPlayer(p); if (bar != null) bar.removePlayer(p); }
+
+    private void tickBoss() {
+        bar.setProgress(getHealth() / getMaxHealth());
+        if (!phase2 && getHealth() < getMaxHealth() / 2) { // phase 2: enrage
+            phase2 = true;
+            bar.setColor(BossEvent.BossBarColor.PURPLE);
+            addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, Integer.MAX_VALUE, 1));
+            addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, Integer.MAX_VALUE, 0));
+            playSound(SoundEvents.ENDER_DRAGON_GROWL, 2F, 0.8F);
+            burst(ParticleTypes.EXPLOSION, 10, 3);
+        }
     }
 
     public static AttributeSupplier.Builder attributes(StickmanType k) {
@@ -244,7 +270,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         for (Perk p : kind.perks) if (p.skill() && usable(p, d)) ok.add(p);
         if (ok.isEmpty()) return;
         castSkill(ok.get(getRandom().nextInt(ok.size())), t);
-        skillCd = 50 + getRandom().nextInt(70);
+        skillCd = (phase2 ? 25 : kind.has(Perk.BOSS) ? 40 : 50) + getRandom().nextInt(phase2 ? 40 : 70);
     }
 
     @Override
@@ -277,7 +303,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public void aiStep() {
         super.aiStep();
         if (castTicks > 0) castTicks--;
-        if (!level().isClientSide) tickSkills();
+        if (!level().isClientSide) { tickSkills(); if (bar != null) tickBoss(); }
         if (kind.has(Perk.GLIDE)) { // blue: glide
             fallDistance = 0;
             Vec3 v = getDeltaMovement();
@@ -292,7 +318,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
 
     @Override
     protected ResourceLocation getDefaultLootTable() {
-        return new ResourceLocation(StickmanMod.ID, "entities/stickman");
+        return new ResourceLocation(StickmanMod.ID, kind.has(Perk.BOSS) ? "entities/boss" : "entities/stickman");
     }
 
     @Override protected SoundEvent getHurtSound(DamageSource s) { return SoundEvents.PLAYER_HURT; }
