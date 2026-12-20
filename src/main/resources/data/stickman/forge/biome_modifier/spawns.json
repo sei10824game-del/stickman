@@ -529,6 +529,78 @@
    "weight": 10,
    "minCount": 1,
    "maxCount": 2
+  },
+  {
+   "type": "stickman:gunner",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:monk",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:titan",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gladiator",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:specter",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:scorpion",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:cultist",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:ogre",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lavender",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:jade",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:cobalt",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:scarlet",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
   }
  ]
 }
