@@ -241,6 +241,78 @@
    "weight": 5,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:scout",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:sniper",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:engineer",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bone_giant",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spitter",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:demon",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:assassin",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:navy",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:magenta",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:silver",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:teal",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:crimson",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
