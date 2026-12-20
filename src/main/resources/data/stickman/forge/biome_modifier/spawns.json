@@ -457,6 +457,78 @@
    "weight": 10,
    "minCount": 1,
    "maxCount": 2
+  },
+  {
+   "type": "stickman:paladin",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ninja",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:archmage",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:slinger",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:wisp",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:hound",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:brute",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:warlock",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rose",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:turquoise",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:charcoal",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:amber",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
   }
  ]
 }
