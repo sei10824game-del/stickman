@@ -2,6 +2,13 @@ package com.example.stickman;
 
 import com.example.stickman.StickmanType.Atk;
 import com.example.stickman.StickmanType.Perk;
+import net.minecraft.core.particles.ParticleOptions;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LightningBolt;
+import java.util.ArrayList;
+import java.util.List;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -9,7 +16,6 @@ import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -61,20 +67,111 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
 
     @Override
     public void performRangedAttack(LivingEntity target, float power) {
-        double dx = target.getX() - getX(), dz = target.getZ() - getZ();
         if (kind.attack == Atk.ARROW) {
-            Arrow arrow = new Arrow(level(), this);
-            arrow.setBaseDamage(kind.damage * 0.6);
-            double dy = target.getY(0.3333) - arrow.getY();
-            arrow.shoot(dx, dy + Math.sqrt(dx * dx + dz * dz) * 0.2, dz, 1.6F, 14 - level().getDifficulty().getId() * 4);
-            level().addFreshEntity(arrow);
-            playSound(SoundEvents.SKELETON_SHOOT, 1F, 1F / (getRandom().nextFloat() * 0.4F + 0.8F));
+            fireArrow(target, null, 14 - level().getDifficulty().getId() * 4);
         } else {
-            SmallFireball fb = new SmallFireball(level(), this, dx, target.getY(0.5) - getY(0.5), dz);
-            fb.setPos(getX(), getY(0.5) + 0.5, getZ());
-            level().addFreshEntity(fb);
-            playSound(SoundEvents.BLAZE_SHOOT, 1F, 1F);
+            fireball(target, 0);
         }
+    }
+
+    private void fireArrow(LivingEntity target, MobEffectInstance fx, float inaccuracy) {
+        double dx = target.getX() - getX(), dz = target.getZ() - getZ();
+        Arrow arrow = new Arrow(level(), this);
+        arrow.setBaseDamage(kind.damage * 0.6);
+        if (fx != null) arrow.addEffect(fx);
+        double dy = target.getY(0.3333) - arrow.getY();
+        arrow.shoot(dx, dy + Math.sqrt(dx * dx + dz * dz) * 0.2, dz, 1.6F, inaccuracy);
+        level().addFreshEntity(arrow);
+        playSound(SoundEvents.SKELETON_SHOOT, 1F, 1F / (getRandom().nextFloat() * 0.4F + 0.8F));
+    }
+
+    private void fireball(LivingEntity target, double spread) {
+        double dx = target.getX() - getX() + spread, dz = target.getZ() - getZ() - spread;
+        SmallFireball fb = new SmallFireball(level(), this, dx, target.getY(0.5) - getY(0.5), dz);
+        fb.setPos(getX(), getY(0.5) + 0.5, getZ());
+        level().addFreshEntity(fb);
+        playSound(SoundEvents.BLAZE_SHOOT, 1F, 1F);
+    }
+
+    // ---- active skills ----
+    private int skillCd = 60;
+
+    private boolean foe(LivingEntity o) {
+        return o != this && !(o instanceof StickmanEntity s && s.kind.team == kind.team);
+    }
+
+    private void burst(ParticleOptions p, int n, double r) {
+        ((ServerLevel) level()).sendParticles(p, getX(), getY() + 0.3, getZ(), n, r, 0.2, r, 0.05);
+    }
+
+    private void hitAround(double r, float dmg, double up, double out) {
+        for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(r), this::foe)) {
+            o.hurt(damageSources().mobAttack(this), dmg);
+            Vec3 d = o.position().subtract(position()).multiply(1, 0, 1).normalize().scale(out);
+            o.push(d.x, up, d.z);
+            o.hurtMarked = true;
+        }
+    }
+
+    private boolean usable(Perk p, double d) {
+        return switch (p) {
+            case DASH -> d > 3 && d < 12;
+            case SHOCKWAVE, WHIRL -> d < 5;
+            case TRIPLE, POISON, FIREBALLS, ICE -> d > 3 && d < 16;
+            case LIGHTNING -> d < 20;
+            case TELEPORT -> d > 4;
+            case EXPLODE -> d > 3 && d < 14;
+            case SUMMON -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(16),
+                    s -> s.kind.team == kind.team).size() < 6;
+            case HEAL -> getHealth() < getMaxHealth() * 0.6F;
+            default -> false;
+        };
+    }
+
+    private void castSkill(Perk p, LivingEntity t) {
+        switch (p) {
+            case DASH -> { Vec3 d = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(1.3);
+                setDeltaMovement(d.x, 0.3, d.z); }
+            case SHOCKWAVE -> { hitAround(5, (float) kind.damage, 0.7, 0.8);
+                burst(ParticleTypes.EXPLOSION, 6, 2); playSound(SoundEvents.GENERIC_EXPLODE, 0.8F, 1.3F); }
+            case WHIRL -> { hitAround(3.2, (float) kind.damage * 0.7F, 0.3, 1.0);
+                burst(ParticleTypes.SWEEP_ATTACK, 8, 1.5); playSound(SoundEvents.PLAYER_ATTACK_SWEEP, 1F, 1F); }
+            case TRIPLE -> { for (int i = 0; i < 3; i++) fireArrow(t, null, 8); }
+            case POISON -> fireArrow(t, new MobEffectInstance(MobEffects.POISON, 120), 2);
+            case FIREBALLS -> { fireball(t, -2); fireball(t, 0); fireball(t, 2); }
+            case ICE -> { t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 2));
+                t.setTicksFrozen(t.getTicksRequiredToFreeze() + 100);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.SNOWFLAKE, t.getX(), t.getY() + 1, t.getZ(), 25, 0.4, 0.6, 0.4, 0.02);
+                playSound(SoundEvents.GLASS_BREAK, 1F, 1.5F); }
+            case LIGHTNING -> { LightningBolt b = EntityType.LIGHTNING_BOLT.create(level());
+                if (b != null) { b.moveTo(t.getX(), t.getY(), t.getZ()); level().addFreshEntity(b); } }
+            case TELEPORT -> { Vec3 back = t.position().subtract(t.getLookAngle().multiply(1, 0, 1).normalize().scale(2));
+                var box = getBoundingBox().move(back.subtract(position()));
+                if (level().noCollision(this, box)) { teleportTo(back.x, t.getY(), back.z);
+                    burst(ParticleTypes.PORTAL, 30, 0.5); } }
+            case EXPLODE -> level().explode(this, t.getX(), t.getY(), t.getZ(), 2F, Level.ExplosionInteraction.NONE);
+            case SUMMON -> { var type = StickmanMod.TYPES.get(kind.team == StickmanType.Team.ORDER
+                    ? StickmanType.SWORDWRATH : StickmanType.RED).get();
+                for (int i = 0; i < 2; i++) { StickmanEntity m = type.create(level());
+                    if (m == null) continue;
+                    m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
+                    m.setTarget(t); level().addFreshEntity(m); }
+                burst(ParticleTypes.POOF, 15, 1); }
+            case HEAL -> { heal(8); burst(ParticleTypes.HEART, 6, 0.5); }
+            default -> { }
+        }
+    }
+
+    private void tickSkills() {
+        if (skillCd > 0) { skillCd--; return; }
+        LivingEntity t = getTarget();
+        if (t == null || !t.isAlive() || !hasLineOfSight(t)) return;
+        double d = distanceTo(t);
+        List<Perk> ok = new ArrayList<>();
+        for (Perk p : kind.perks) if (p.skill() && usable(p, d)) ok.add(p);
+        if (ok.isEmpty()) return;
+        castSkill(ok.get(getRandom().nextInt(ok.size())), t);
+        skillCd = 50 + getRandom().nextInt(70);
     }
 
     @Override
@@ -99,6 +196,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     @Override
     public void aiStep() {
         super.aiStep();
+        if (!level().isClientSide) tickSkills();
         if (kind.has(Perk.GLIDE)) { // blue: glide
             fallDistance = 0;
             Vec3 v = getDeltaMovement();
