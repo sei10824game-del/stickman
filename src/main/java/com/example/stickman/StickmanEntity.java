@@ -197,6 +197,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case BREATH -> d < 7;
             case DISENGAGE -> d < 4;
             case STEALSPEED -> d < 12;
+            case FAN -> d > 3 && d < 20;
+            case DISCHARGE -> d < 6;
             case TRANQ -> d > 3 && d < 20;
             case ANTHEM -> d < 24 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), s -> s != this && s.kind.team == kind.team).size() > 0;
             case LIFESWAP -> getTarget() != null && getHealth() / getMaxHealth() < 0.3F
@@ -295,6 +297,17 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case FAN -> { swing(net.minecraft.world.InteractionHand.MAIN_HAND);
+                double dx = t.getX() - getX(), dz = t.getZ() - getZ(), dy = t.getY(0.3333) - getY(1.2);
+                for (int i = -2; i <= 2; i++) { double a = i * 0.18, c = Math.cos(a), s = Math.sin(a);
+                    Arrow ar = new Arrow(level(), this); ar.setBaseDamage(kind.damage * 0.5);
+                    ar.shoot(dx * c - dz * s, dy + Math.sqrt(dx * dx + dz * dz) * 0.08, dx * s + dz * c, 1.8F, 0F);
+                    level().addFreshEntity(ar); }
+                playSound(SoundEvents.SKELETON_SHOOT, 1F, 1.3F); }
+            case DISCHARGE -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(6), this::foe)) {
+                    o.hurt(damageSources().magic(), 4F);
+                    ((ServerLevel) level()).sendParticles(ParticleTypes.ELECTRIC_SPARK, o.getX(), o.getY() + 1, o.getZ(), 12, 0.3, 0.5, 0.3, 0.2); }
+                burst(ParticleTypes.ELECTRIC_SPARK, 40, 3); playSound(SoundEvents.LIGHTNING_BOLT_IMPACT, 0.6F, 1.6F); }
             case STEALSPEED -> { t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 2));
                 addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 2));
                 ((ServerLevel) level()).sendParticles(ParticleTypes.CLOUD, t.getX(), t.getY() + 0.5, t.getZ(), 15, 0.3, 0.3, 0.3, 0.1); }
@@ -626,6 +639,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 else momentum = 0;
             }
             fightTicks = getTarget() != null ? fightTicks + 20 : 0;
+            if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.BLOODRUSH) && getHealth() < getMaxHealth() * 0.66F)
@@ -761,6 +775,11 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         if (kind.has(Perk.BRITTLE)) amount *= 1.4F;
         boolean r = super.hurt(src, amount);
         if (r && kind.has(Perk.ABSORB)) heal(amount * 0.2F);
+        if (r && kind.has(Perk.ADRENALINE)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1));
+        if (r && kind.has(Perk.REPRISAL) && src.getEntity() instanceof LivingEntity at && foe(at)) {
+            at.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 1));
+            at.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 60, 0));
+        }
         if (r && kind.has(Perk.HARDEN)) { // stacking resistance while being hit
             int st = hasEffect(MobEffects.DAMAGE_RESISTANCE) ? getEffect(MobEffects.DAMAGE_RESISTANCE).getAmplifier() + 1 : 0;
             addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 100, Math.min(st, 3)));
@@ -800,6 +819,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 s.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 200, 1));
                 s.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 1));
             }
+        if (kind.has(Perk.LOOTY)) spawnAtLocation(new ItemStack(Items.EMERALD, 1 + getRandom().nextInt(3)));
         if (kind.has(Perk.SPORE_BURST)) {
             AreaEffectCloud c = new AreaEffectCloud(level(), getX(), getY(), getZ());
             c.setOwner(this); c.setRadius(3F); c.setDuration(120);
