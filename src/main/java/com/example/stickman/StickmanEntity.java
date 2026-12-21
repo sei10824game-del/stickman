@@ -209,6 +209,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case SPITE -> d < 12;
             case SHIVER -> d < 6;
             case BRAND -> d < 15;
+            case SMITE -> d < 12 && getTarget() != null && getTarget().getHealth() > getTarget().getMaxHealth() * 0.6F;
+            case SPURS -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), a -> a != this && a.kind.team == kind.team).size() >= 1;
             case SURGE -> d > 3 && d < 15;
             case SCORCH -> d < 12;
             case LOB -> d < 12;
@@ -317,6 +319,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case SMITE -> { extraHit(t, damageSources().magic(), 6F); burst(ParticleTypes.END_ROD, 20, 0.6); }
+            case SPURS -> { for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), x -> x.kind.team == kind.team)) a.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 1)); burst(ParticleTypes.CLOUD, 20, 2); }
             case BRAND -> { t.addEffect(new MobEffectInstance(MobEffects.GLOWING, 200, 0)); t.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 200, 0)); burst(ParticleTypes.ENCHANT, 20, 0.6); }
             case SURGE -> { addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 2)); addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 100, 1)); burst(ParticleTypes.CRIT, 20, 0.6); }
             case SHIVER -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { o.setTicksFrozen(220); o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 1)); } burst(ParticleTypes.SNOWFLAKE, 30, 2.5); }
@@ -710,6 +714,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.BEACON)) { if (!hasEffect(MobEffects.GLOWING)) addEffect(new MobEffectInstance(MobEffects.GLOWING, 60, 0)); if (!hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0)); }
             if (kind.has(Perk.LONGSTRIDE) && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 0));
             if (kind.has(Perk.GRITTY) && !hasEffect(MobEffects.DAMAGE_BOOST) && level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team)).size() >= 3) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1));
+            if (kind.has(Perk.PATIENT) && tickCount - getLastHurtByMobTimestamp() > 200 && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 1));
+            if (kind.has(Perk.AEGIS) && !hasEffect(MobEffects.ABSORPTION) && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(5), a -> a != this && a.kind.team == kind.team).size() >= 1) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 2));
+            if (kind.has(Perk.OPENER) && getTarget() != null && getTarget().getHealth() >= getTarget().getMaxHealth() && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
