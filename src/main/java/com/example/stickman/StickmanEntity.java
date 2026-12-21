@@ -220,6 +220,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case PINGSCAN -> d > 8;
             case SLEDGE -> d < 4;
             case ENFEEBLEFIELD -> d < 8;
+            case SONICSLAP -> d < 4;
+            case WARCHANT -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), a -> a.kind.team == kind.team).size() >= 2;
             case VALORCALL -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), a -> a.kind.team == kind.team).size() >= 2 && getTarget() != null;
             case SKYBREAK -> d < 5;
             case PHASE -> d < 5 && getHealth() < getMaxHealth() * 0.5F;
@@ -384,6 +386,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
             case SHRAPNEL -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { extraHit(o, damageSources().mobAttack(this), 3F); o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0)); } burst(ParticleTypes.CRIT, 30, 2.5); }
+            case SONICSLAP -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(4), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { Vec3 sv = o.position().subtract(position()).multiply(1, 0, 1).normalize().scale(0.9); o.setDeltaMovement(sv.x, 0.5, sv.z); o.hurtMarked = true; o.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 80, 0)); extraHit(o, damageSources().sonicBoom(this), 3F); } burst(ParticleTypes.SONIC_BOOM, 1, 0.1); }
+            case WARCHANT -> { for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), x -> x.kind.team == kind.team)) { a.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 160, 1)); a.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 160, 0)); } burst(ParticleTypes.NOTE, 15, 2); }
             case ENFEEBLEFIELD -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { o.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 160, 0)); o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 160, 0)); o.addEffect(new MobEffectInstance(MobEffects.HUNGER, 160, 1)); } burst(ParticleTypes.SMOKE, 30, 3); }
             case VALORCALL -> { for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), x -> x.kind.team == kind.team)) { a.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 200, 0)); a.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 0)); } burst(ParticleTypes.CRIT, 25, 2); }
             case SLEDGE -> { extraHit(t, damageSources().mobAttack(this), 9F); playSound(SoundEvents.ANVIL_LAND, 1F, 0.8F); burst(ParticleTypes.CRIT, 20, 0.6); }
@@ -949,6 +953,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.PLUNGE) && fallDistance > 2F && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2));
             if (kind.has(Perk.WALLCLINGER) && onClimbable() && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 1));
             if (kind.has(Perk.UNDERWATERFIST) && isUnderWater() && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1));
+            if (kind.has(Perk.HALFHEART) && getHealth() >= getMaxHealth() * 0.4F && getHealth() <= getMaxHealth() * 0.6F && !hasEffect(MobEffects.DAMAGE_BOOST)) { addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1)); addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1)); }
+            if (kind.has(Perk.FULLTANK) && getHealth() >= getMaxHealth() && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 1));
+            if (kind.has(Perk.STEADYHEART) && getHealth() >= getMaxHealth() * 0.3F && getHealth() <= getMaxHealth() * 0.7F && !hasEffect(MobEffects.REGENERATION)) addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, 0));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
