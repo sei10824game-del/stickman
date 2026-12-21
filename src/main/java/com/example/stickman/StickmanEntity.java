@@ -204,6 +204,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case SLOWFIELD -> d < 7;
             case GLOOM -> d < 8;
             case SPARKS -> d < 5;
+            case DIZZY -> d < 14;
             case WILT -> d < 14;
             case HOPBACK -> d < 4;
             case PUSHBACK -> d < 5;
@@ -308,6 +309,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case DIZZY -> { t.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0)); t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 1)); burst(ParticleTypes.CRIT, 15, 0.5); }
             case SPARKS -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(4), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) o.setSecondsOnFire(4); burst(ParticleTypes.FLAME, 30, 2); }
             case WILT -> { t.addEffect(new MobEffectInstance(MobEffects.WITHER, 100, 0)); burst(ParticleTypes.SMOKE, 15, 0.5); }
             case GLOOM -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(6), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) o.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0)); burst(ParticleTypes.SMOKE, 30, 2); }
@@ -677,6 +679,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.SPRINTER) && getTarget() != null && distanceTo(getTarget()) > 6 && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1));
             if (kind.has(Perk.FIRESTARTER) && getTarget() != null && distanceTo(getTarget()) < 3) getTarget().setSecondsOnFire(3);
             if (kind.has(Perk.LEADFOOT) && getTarget() != null && distanceTo(getTarget()) < 3) getTarget().addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0));
+            if (kind.has(Perk.MOONLIT) && level().isNight() && getHealth() < getMaxHealth()) heal(1F);
+            if (kind.has(Perk.SKITTISH) && getTarget() != null && getHealth() < getMaxHealth() * 0.5F && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1));
+            if (kind.has(Perk.SAP) && getTarget() != null && distanceTo(getTarget()) < 4) getTarget().addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 60, 0));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
