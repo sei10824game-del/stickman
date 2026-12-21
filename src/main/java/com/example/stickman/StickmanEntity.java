@@ -200,6 +200,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case FAN -> d > 3 && d < 20;
             case TOTEM -> d < 20 && totems.size() < 2;
             case FLING -> d < 4;
+            case WEAKEN -> d < 16;
+            case HOIST -> d < 4;
             case DISCHARGE -> d < 6;
             case TRANQ -> d > 3 && d < 20;
             case ANTHEM -> d < 24 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), s -> s != this && s.kind.team == kind.team).size() > 0;
@@ -300,6 +302,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case WEAKEN -> { t.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 200, 1)); t.addEffect(new MobEffectInstance(MobEffects.HUNGER, 200, 1)); burst(ParticleTypes.WITCH, 20, 0.5); }
+            case HOIST -> { t.setDeltaMovement(t.getDeltaMovement().add(0, 1.3, 0)); t.hurtMarked = true; extraHit(t, damageSources().mobAttack(this), 3F); }
             case FLING -> { Vec3 dir = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(2.2);
                 t.setDeltaMovement(dir.x, 0.9, dir.z); t.hurtMarked = true; playSound(SoundEvents.PLAYER_ATTACK_STRONG, 1F, 0.7F); }
             case FAN -> { swing(net.minecraft.world.InteractionHand.MAIN_HAND);
@@ -649,6 +653,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.SURE_FOOTED)) { removeEffect(MobEffects.MOVEMENT_SLOWDOWN); removeEffect(MobEffects.WEAKNESS); removeEffect(MobEffects.BLINDNESS); }
             if (kind.has(Perk.IRONGUT)) { removeEffect(MobEffects.POISON); removeEffect(MobEffects.WITHER); removeEffect(MobEffects.HUNGER); }
             if (kind.has(Perk.RECOVERY) && getTarget() == null && getHealth() < getMaxHealth()) heal(1F);
+            if (kind.has(Perk.BOUNCY) && !hasEffect(MobEffects.JUMP)) addEffect(new MobEffectInstance(MobEffects.JUMP, 60, 2));
+            if (kind.has(Perk.STONESKIN) && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0));
+            if (kind.has(Perk.SWIFTSTART) && getTarget() == null && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
