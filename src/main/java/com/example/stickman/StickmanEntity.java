@@ -218,6 +218,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case CLAMP -> d < 4;
             case FEVER -> d < 12;
             case PINGSCAN -> d > 8;
+            case PHASE -> d < 5 && getHealth() < getMaxHealth() * 0.5F;
+            case CROWDBLAST -> d < 8 && level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team)).size() >= 2;
             case STEALWARD -> d < 12 && getTarget() != null && getTarget().getAbsorptionAmount() > 0;
             case SHARELIFE -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), a -> a != this && a.kind.team == kind.team && a.getHealth() < getHealth() - 8F).size() >= 1;
             case VENGEANCE -> d < 6 && getHealth() < getMaxHealth() * 0.6F;
@@ -378,6 +380,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
             case SHRAPNEL -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { extraHit(o, damageSources().mobAttack(this), 3F); o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0)); } burst(ParticleTypes.CRIT, 30, 2.5); }
+            case PHASE -> { burst(ParticleTypes.PORTAL, 25, 0.8); double px = getX() + (getRandom().nextDouble() - 0.5) * 12, pz = getZ() + (getRandom().nextDouble() - 0.5) * 12; teleportTo(px, getY(), pz); burst(ParticleTypes.PORTAL, 25, 0.8); }
+            case CROWDBLAST -> { java.util.List<LivingEntity> cb = level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team)); for (LivingEntity o : cb) extraHit(o, damageSources().magic(), 2F * cb.size()); burst(ParticleTypes.EXPLOSION, 3, 2); }
             case STEALWARD -> { float sw = t.getAbsorptionAmount(); t.setAbsorptionAmount(0F); setAbsorptionAmount(getAbsorptionAmount() + sw); burst(ParticleTypes.ENCHANT, 20, 0.6); }
             case SHARELIFE -> { StickmanEntity w6 = null; for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), x -> x != this && x.kind.team == kind.team)) if (w6 == null || a.getHealth() < w6.getHealth()) w6 = a;
                 if (w6 != null) { float avg = (getHealth() + w6.getHealth()) / 2F; setHealth(Math.min(avg, getMaxHealth())); w6.setHealth(Math.min(avg, w6.getMaxHealth())); ((ServerLevel) level()).sendParticles(ParticleTypes.HEART, w6.getX(), w6.getY() + 1, w6.getZ(), 6, 0.4, 0.4, 0.4, 0); } }
@@ -928,6 +932,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.BLAZEBANE) && getTarget() instanceof net.minecraft.world.entity.monster.Blaze && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
             if (kind.has(Perk.PHANTOMBANE) && getTarget() instanceof net.minecraft.world.entity.monster.Phantom && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
             if (kind.has(Perk.PIGLINBANE) && getTarget() instanceof net.minecraft.world.entity.monster.piglin.AbstractPiglin && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
+            if (kind.has(Perk.RAVAGERBANE) && getTarget() instanceof net.minecraft.world.entity.monster.Ravager && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
+            if (kind.has(Perk.GUARDIANBANE) && getTarget() instanceof net.minecraft.world.entity.monster.Guardian && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
+            if (kind.has(Perk.WITHERBANE) && getTarget() instanceof net.minecraft.world.entity.boss.wither.WitherBoss && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 2));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
