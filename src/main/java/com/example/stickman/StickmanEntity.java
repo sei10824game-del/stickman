@@ -207,6 +207,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case DIZZY -> d < 14;
             case NUMB -> d < 14;
             case SPITE -> d < 12;
+            case SHIVER -> d < 6;
+            case SCORCH -> d < 12;
             case LOB -> d < 12;
             case BLESS -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(8), a -> a.kind.team == kind.team).size() > 1;
             case WILT -> d < 14;
@@ -313,6 +315,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case SHIVER -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { o.setTicksFrozen(220); o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 1)); } burst(ParticleTypes.SNOWFLAKE, 30, 2.5); }
+            case SCORCH -> { t.setSecondsOnFire(6); extraHit(t, damageSources().onFire(), 3F); burst(ParticleTypes.FLAME, 15, 0.5); }
             case SPITE -> { extraHit(t, damageSources().magic(), 5F); burst(ParticleTypes.WITCH, 15, 0.5); }
             case LOB -> { t.setDeltaMovement(t.getDeltaMovement().add(0, 0.9, 0)); t.hurtMarked = true; extraHit(t, damageSources().mobAttack(this), 3F); }
             case NUMB -> { t.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 200, 2)); t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 1)); burst(ParticleTypes.SNOWFLAKE, 15, 0.5); }
@@ -582,6 +586,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     private final List<Bomb> bombs = new ArrayList<>();
     private static class Totem { final Vec3 pos; int t = 160; Totem(Vec3 p) { pos = p; } }
     private final List<Totem> totems = new ArrayList<>();
+    private boolean secondWindUsed;
     private int fightTicks, seedTicks, wardCd;
     private LivingEntity seedTarget;
     private float hpOld, hpNew; // health samples for REWIND
@@ -695,6 +700,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.PAINSENSE) && hurtTime > 0 && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 80, 0));
             if (kind.has(Perk.VIGOR) && getHealth() >= getMaxHealth() * 0.9F && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 0));
             if (kind.has(Perk.OVERFLOW) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 1));
+            if (kind.has(Perk.HOTBLOOD) && isOnFire() && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1));
+            if (kind.has(Perk.CHILLBLOOD) && isInWaterRainOrBubble() && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 1));
+            if (kind.has(Perk.SECONDWIND) && !secondWindUsed && getHealth() < getMaxHealth() * 0.25F) { secondWindUsed = true; setHealth(getMaxHealth() * 0.5F); burst(ParticleTypes.HEART, 20, 1); }
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
