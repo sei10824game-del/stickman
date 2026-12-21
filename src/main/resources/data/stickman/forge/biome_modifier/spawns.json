@@ -1249,6 +1249,78 @@
    "weight": 4,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:bannerman",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rammer",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aegis",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cyclone",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:plaguebearer",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandwraith",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chronomancer",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flicker",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:martyr",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:toxin",
+   "weight": 7,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:warcry",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
