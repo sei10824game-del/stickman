@@ -36,6 +36,10 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Arrow;
 import net.minecraft.world.entity.projectile.SmallFireball;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.projectile.AbstractArrow;
+import net.minecraft.world.entity.projectile.ThrownTrident;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.AABB;
 import java.util.Iterator;
 import net.minecraft.world.phys.Vec3;
@@ -183,6 +187,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case BANISH -> d < 10;
             case SWEEP -> d < 24;
             case WAVE -> d < 10;
+            case PURGE -> d < 10;
+            case SPEARTHROW -> d > 4 && d < 20;
+            case SEED -> d < 14 && seedTicks <= 0;
             case BOMB -> d > 4 && d < 20 && bombs.size() < 3;
             case CHARM -> d < 14 && getTarget() instanceof Mob;
             case MINE -> d > 5 && mines.size() < 3;
@@ -273,6 +280,17 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case PURGE -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), this::foe)) {
+                    o.removeAllEffects(); o.addEffect(new MobEffectInstance(MobEffects.GLOWING, 100, 0)); }
+                burst(ParticleTypes.ENCHANT, 50, 3); playSound(SoundEvents.BEACON_DEACTIVATE, 1F, 1.2F); }
+            case SPEARTHROW -> { swing(net.minecraft.world.InteractionHand.MAIN_HAND);
+                ThrownTrident tr = new ThrownTrident(level(), this, new ItemStack(Items.TRIDENT));
+                double dx = t.getX() - getX(), dz = t.getZ() - getZ(), dy = t.getY(0.3333) - tr.getY();
+                tr.shoot(dx, dy + Math.sqrt(dx * dx + dz * dz) * 0.1, dz, 2.2F, 1F);
+                tr.pickup = AbstractArrow.Pickup.DISALLOWED; level().addFreshEntity(tr);
+                playSound(SoundEvents.TRIDENT_THROW, 1F, 1F); }
+            case SEED -> { seedTarget = t; seedTicks = 100;
+                ((ServerLevel) level()).sendParticles(ParticleTypes.COMPOSTER, t.getX(), t.getY() + 1, t.getZ(), 20, 0.4, 0.5, 0.4, 0.05); }
             case WAVE -> { Vec3 look = getLookAngle().multiply(1, 0, 1).normalize();
                 for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(8), this::foe))
                     if (o.position().subtract(position()).multiply(1, 0, 1).normalize().dot(look) > 0.3) {
@@ -473,7 +491,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     private final List<Vec3> mines = new ArrayList<>();
     private static class Bomb { final Vec3 pos; int t = 30; Bomb(Vec3 p) { pos = p; } }
     private final List<Bomb> bombs = new ArrayList<>();
-    private int fightTicks;
+    private int fightTicks, seedTicks;
+    private LivingEntity seedTarget;
     private float hpOld, hpNew; // health samples for REWIND
     private boolean revived;
     private boolean fleeing;
@@ -562,6 +581,14 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 else momentum = 0;
             }
             fightTicks = getTarget() != null ? fightTicks + 20 : 0;
+            if (kind.has(Perk.BLOODRUSH) && getHealth() < getMaxHealth() * 0.66F)
+                addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, (int) ((1 - getHealth() / getMaxHealth()) * 3) - 1));
+            if (kind.has(Perk.MARKER) && getTarget() != null) getTarget().addEffect(new MobEffectInstance(MobEffects.GLOWING, 100, 0));
+            if (kind.has(Perk.AURA_GUARD) || kind.has(Perk.AURA_MEND))
+                for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(6), a -> a.kind.team == kind.team)) {
+                    if (kind.has(Perk.AURA_GUARD)) s.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0));
+                    if (kind.has(Perk.AURA_MEND)) s.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 40, 0));
+                }
             if (kind.has(Perk.ESCALATE) && fightTicks >= 100)
                 addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, Math.min(fightTicks / 100, 4) - 1));
             if (kind.has(Perk.LAST_STAND) && getHealth() < getMaxHealth() * 0.25F) {
@@ -580,6 +607,14 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         }
         if (kind.has(Perk.TRAMPLE) && tickCount % 10 == 0 && getDeltaMovement().horizontalDistanceSqr() > 0.02)
             hitAround(1.6, (float) kind.damage * 0.3F, 0.2, 0.4);
+        if (seedTicks > 0) { // leech seed
+            seedTicks--;
+            if (seedTarget == null || !seedTarget.isAlive()) seedTicks = 0;
+            else if (seedTicks % 20 == 0) {
+                seedTarget.hurt(damageSources().magic(), 2F); heal(2F);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.COMPOSTER, seedTarget.getX(), seedTarget.getY() + 1, seedTarget.getZ(), 8, 0.3, 0.4, 0.3, 0.05);
+            }
+        }
         for (Iterator<Bomb> bi = bombs.iterator(); bi.hasNext(); ) { // delayed bombs
             Bomb b = bi.next();
             if (--b.t <= 0) { level().explode(this, b.pos.x, b.pos.y, b.pos.z, 2.5F, Level.ExplosionInteraction.NONE); bi.remove(); }
