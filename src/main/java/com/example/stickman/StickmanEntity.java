@@ -120,6 +120,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         Arrow arrow = new Arrow(level(), this);
         arrow.setBaseDamage(kind.damage * 0.6);
         if (fx != null) arrow.addEffect(fx);
+        if (kind.has(Perk.HEAVY_ARROWS)) { arrow.setBaseDamage(kind.damage * 0.9); arrow.setKnockback(2); }
         if (kind.has(Perk.TOXIC_ARROWS)) arrow.addEffect(new MobEffectInstance(MobEffects.POISON, 100, 0));
         if (kind.has(Perk.FLAME_ARROWS)) arrow.setSecondsOnFire(100);
         double dy = target.getY(0.3333) - arrow.getY();
@@ -194,6 +195,10 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case WAVE -> d < 10;
             case PURGE -> d < 10;
             case BREATH -> d < 7;
+            case DISENGAGE -> d < 4;
+            case ANTHEM -> d < 24 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), s -> s != this && s.kind.team == kind.team).size() > 0;
+            case LIFESWAP -> getTarget() != null && getHealth() / getMaxHealth() < 0.3F
+                    && getTarget().getHealth() / getTarget().getMaxHealth() > 0.6F;
             case BLOODSTORM -> d < 5;
             case BLITZ -> d > 3 && d < 14;
             case SPEARTHROW -> d > 4 && d < 20;
@@ -288,6 +293,16 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case DISENGAGE -> { Vec3 away = position().subtract(t.position()).multiply(1, 0, 1).normalize().scale(1.1);
+                setDeltaMovement(away.x, 0.45, away.z); burst(ParticleTypes.CLOUD, 10, 0.4); }
+            case ANTHEM -> { var fx = switch (getRandom().nextInt(4)) { case 0 -> MobEffects.MOVEMENT_SPEED; case 1 -> MobEffects.DAMAGE_BOOST;
+                        case 2 -> MobEffects.REGENERATION; default -> MobEffects.DAMAGE_RESISTANCE; };
+                for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), a -> a.kind.team == kind.team))
+                    s.addEffect(new MobEffectInstance(fx, 200, 0));
+                burst(ParticleTypes.NOTE, 15, 2); playSound(SoundEvents.EXPERIENCE_ORB_PICKUP, 1F, 1.5F); }
+            case LIFESWAP -> { float mine = getHealth() / getMaxHealth(), theirs = t.getHealth() / t.getMaxHealth();
+                setHealth(getMaxHealth() * theirs); t.setHealth(t.getMaxHealth() * mine);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.WITCH, t.getX(), t.getY() + 1, t.getZ(), 30, 0.4, 0.6, 0.4, 0.1); }
             case BREATH -> { Vec3 look = getLookAngle().multiply(1, 0, 1).normalize();
                 for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(7), this::foe))
                     if (o.position().subtract(position()).multiply(1, 0, 1).normalize().dot(look) > 0.4) { o.setSecondsOnFire(5); o.hurt(damageSources().mobAttack(this), 3F); }
@@ -511,7 +526,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     private final List<Vec3> mines = new ArrayList<>();
     private static class Bomb { final Vec3 pos; int t = 30; Bomb(Vec3 p) { pos = p; } }
     private final List<Bomb> bombs = new ArrayList<>();
-    private int fightTicks, seedTicks;
+    private int fightTicks, seedTicks, wardCd;
     private LivingEntity seedTarget;
     private float hpOld, hpNew; // health samples for REWIND
     private boolean revived;
@@ -661,6 +676,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 if (kind.has(Perk.AURA_POISON)) o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0));
                 if (kind.has(Perk.AURA_FROST)) o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1));
             }
+        if (wardCd > 0) wardCd--;
         if (kind.has(Perk.STEALTH)) setInvisible(getTarget() == null || distanceTo(getTarget()) > 5);
         if (skillCd > 0) { skillCd--; return; }
         LivingEntity t = getTarget();
@@ -685,6 +701,10 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         if (hit && kind.has(Perk.LAUNCHER)) { target.setDeltaMovement(target.getDeltaMovement().add(0, 0.9, 0)); target.hurtMarked = true; }
         if (hit && kind.has(Perk.DAZZLE) && target instanceof LivingEntity l) l.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 40, 0));
         if (hit && kind.has(Perk.BRITTLE)) extraHit(target, damageSources().mobAttack(this), (float) kind.damage * 0.4F);
+        if (hit && kind.has(Perk.SHOCK))
+            level().getEntitiesOfClass(LivingEntity.class, target.getBoundingBox().inflate(4), x -> x != target && foe(x)).stream().findFirst().ifPresent(o -> {
+                o.hurt(damageSources().magic(), 3F);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.ELECTRIC_SPARK, o.getX(), o.getY() + 1, o.getZ(), 10, 0.3, 0.5, 0.3, 0.2); });
         if (hit && kind.has(Perk.PIERCE)) extraHit(target, damageSources().magic(), (float) kind.damage * 0.4F);
         if (hit && kind.has(Perk.SKIRMISH)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1));
         if (hit && kind.has(Perk.SHIELDBREAK) && target instanceof Player pl && pl.isBlocking()) { pl.getCooldowns().addCooldown(Items.SHIELD, 100); pl.stopUsingItem(); }
@@ -701,6 +721,11 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
 
     @Override
     public boolean hurt(DamageSource src, float amount) {
+        if (kind.has(Perk.WARDED) && wardCd <= 0) { // arcane ward blocks one hit every 10 s
+            wardCd = 200;
+            if (!level().isClientSide) burst(ParticleTypes.ENCHANT, 25, 0.8);
+            return false;
+        }
         if (kind.has(Perk.FORTUNE) && getRandom().nextFloat() < 0.15F) { // lucky: ignore the hit
             if (!level().isClientSide) burst(ParticleTypes.HAPPY_VILLAGER, 8, 0.4);
             return false;
