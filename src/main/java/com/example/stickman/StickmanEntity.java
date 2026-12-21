@@ -115,6 +115,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         Arrow arrow = new Arrow(level(), this);
         arrow.setBaseDamage(kind.damage * 0.6);
         if (fx != null) arrow.addEffect(fx);
+        if (kind.has(Perk.TOXIC_ARROWS)) arrow.addEffect(new MobEffectInstance(MobEffects.POISON, 100, 0));
+        if (kind.has(Perk.FLAME_ARROWS)) arrow.setSecondsOnFire(100);
         double dy = target.getY(0.3333) - arrow.getY();
         arrow.shoot(dx, dy + Math.sqrt(dx * dx + dz * dz) * 0.2, dz, 1.6F, inaccuracy);
         level().addFreshEntity(arrow);
@@ -177,6 +179,11 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case TORNADO -> d < 8;
             case FISSURE -> d > 3 && d < 14;
             case SKYDIVE -> d > 5 && d < 16;
+            case BANISH -> d < 10;
+            case RECALL -> !level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(24),
+                    s -> s != this && s.kind.team == kind.team && s.distanceTo(this) > 8).isEmpty();
+            case EXECUTE -> d < 6 && getTarget() != null && getTarget().getHealth() < getTarget().getMaxHealth() * 0.3F;
+            case WITHERZONE -> d > 3 && d < 16;
             case STORM -> d < 24;
             case BLOODPACT -> getHealth() > 10 && !level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10),
                     s -> s != this && s.kind.team == kind.team && s.getHealth() < s.getMaxHealth() * 0.8F).isEmpty();
@@ -257,6 +264,16 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case BANISH -> { burst(ParticleTypes.PORTAL, 20, 0.5);
+                t.randomTeleport(t.getX() + getRandom().nextInt(25) - 12, t.getY(), t.getZ() + getRandom().nextInt(25) - 12, true); }
+            case RECALL -> { for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(24), a -> a != this && a.kind.team == kind.team)) {
+                    s.getNavigation().moveTo(this, 1.3); if (s.getTarget() == null) s.setTarget(t); }
+                playSound(SoundEvents.RAVAGER_ROAR, 1F, 1.4F); }
+            case EXECUTE -> { t.hurt(damageSources().mobAttack(this), (float) kind.damage * 4F);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.CRIT, t.getX(), t.getY() + 1, t.getZ(), 30, 0.4, 0.6, 0.4, 0.4); }
+            case WITHERZONE -> { AreaEffectCloud c = new AreaEffectCloud(level(), t.getX(), t.getY(), t.getZ());
+                c.setOwner(this); c.setRadius(3F); c.setDuration(100);
+                c.addEffect(new MobEffectInstance(MobEffects.WITHER, 100, 0)); level().addFreshEntity(c); }
             case SKYDIVE -> { Vec3 d = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(0.9);
                 setDeltaMovement(d.x, 1.0, d.z); chargeTicks = 30; }
             case STORM -> { for (int i = 0; i < 3; i++) { LightningBolt b = EntityType.LIGHTNING_BOLT.create(level());
@@ -510,9 +527,11 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             }
         }
         if (chargeTicks > 0) { chargeTicks--; hitAround(2, (float) kind.damage * 0.5F, 0.3, 0.8); }
-        if ((kind.has(Perk.AURA_FIRE) || kind.has(Perk.AURA_FROST) || kind.has(Perk.AURA_POISON)) && tickCount % 20 == 0)
+        if ((kind.has(Perk.AURA_FIRE) || kind.has(Perk.AURA_FROST) || kind.has(Perk.AURA_POISON) || kind.has(Perk.AURA_DRAIN) || kind.has(Perk.AURA_CURSE)) && tickCount % 20 == 0)
             for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(4), this::foe)) {
                 if (kind.has(Perk.AURA_FIRE)) o.setSecondsOnFire(3);
+                if (kind.has(Perk.AURA_DRAIN)) { o.hurt(damageSources().magic(), 1F); heal(1F); }
+                if (kind.has(Perk.AURA_CURSE)) o.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 60, 0));
                 if (kind.has(Perk.AURA_POISON)) o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0));
                 if (kind.has(Perk.AURA_FROST)) o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1));
             }
@@ -532,6 +551,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public boolean doHurtTarget(net.minecraft.world.entity.Entity target) {
         boolean hit = super.doHurtTarget(target);
         if (hit && kind.has(Perk.FIRE)) target.setSecondsOnFire(5);
+        if (hit && kind.has(Perk.ROOT_HIT) && target instanceof LivingEntity l) l.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 30, 6));
         if (hit && kind.has(Perk.LAUNCHER)) { target.setDeltaMovement(target.getDeltaMovement().add(0, 0.9, 0)); target.hurtMarked = true; }
         if (hit && kind.has(Perk.DAZZLE) && target instanceof LivingEntity l) l.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 40, 0));
         if (hit && kind.has(Perk.BRITTLE)) target.hurt(damageSources().mobAttack(this), (float) kind.damage * 0.4F);
@@ -564,6 +584,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         if (kind.has(Perk.SHIELD) && src.is(DamageTypeTags.IS_PROJECTILE)) amount *= 0.4F; // spearton shield
         if (kind.has(Perk.BRITTLE)) amount *= 1.4F;
         boolean r = super.hurt(src, amount);
+        if (r && kind.has(Perk.ABSORB)) heal(amount * 0.2F);
         if (r && kind.has(Perk.HARDEN)) { // stacking resistance while being hit
             int st = hasEffect(MobEffects.DAMAGE_RESISTANCE) ? getEffect(MobEffects.DAMAGE_RESISTANCE).getAmplifier() + 1 : 0;
             addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 100, Math.min(st, 3)));
