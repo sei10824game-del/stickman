@@ -1177,6 +1177,78 @@
    "weight": 6,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:marshal",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:executioner",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lumen",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:phoenix",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:miasma",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:impaler",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:whiteout",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:warper",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gale",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:rapier",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:wrath",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:undying",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
