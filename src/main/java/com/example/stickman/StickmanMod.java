@@ -38,8 +38,8 @@ public class StickmanMod {
     static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
     public static final RegistryObject<CreativeModeTab> TAB_ORIGINAL = tab("original", false);
     public static final RegistryObject<CreativeModeTab> TAB_EXISTING = tab("existing", true);
-    public static final Map<StickmanType, RegistryObject<EntityType<StickmanEntity>>> TYPES = new EnumMap<>(StickmanType.class);
-    public static final Map<StickmanType, RegistryObject<Item>> EGGS = new EnumMap<>(StickmanType.class);
+    public static final Map<StickmanType, RegistryObject<EntityType<StickmanEntity>>> TYPES = new java.util.LinkedHashMap<>();
+    public static final Map<StickmanType, RegistryObject<Item>> EGGS = new java.util.LinkedHashMap<>();
 
     private static RegistryObject<CreativeModeTab> tab(String name, boolean existing) {
         return TABS.register(name, () -> CreativeModeTab.builder()
