@@ -889,6 +889,78 @@
    "weight": 5,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:trapper",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:crusader",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:oracle",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dreadnought",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fiend",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bone_archer",
+   "weight": 14,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:revenant",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pebble",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:blaze",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:glacier",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volt",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
   }
  ]
 }
