@@ -196,6 +196,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case PURGE -> d < 10;
             case BREATH -> d < 7;
             case DISENGAGE -> d < 4;
+            case STEALSPEED -> d < 12;
+            case TRANQ -> d > 3 && d < 20;
             case ANTHEM -> d < 24 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), s -> s != this && s.kind.team == kind.team).size() > 0;
             case LIFESWAP -> getTarget() != null && getHealth() / getMaxHealth() < 0.3F
                     && getTarget().getHealth() / getTarget().getMaxHealth() > 0.6F;
@@ -293,6 +295,14 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case STEALSPEED -> { t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 2));
+                addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 2));
+                ((ServerLevel) level()).sendParticles(ParticleTypes.CLOUD, t.getX(), t.getY() + 0.5, t.getZ(), 15, 0.3, 0.3, 0.3, 0.1); }
+            case TRANQ -> { var dart = switch (getRandom().nextInt(3)) {
+                    case 0 -> new MobEffectInstance(MobEffects.BLINDNESS, 80, 0);
+                    case 1 -> new MobEffectInstance(MobEffects.WEAKNESS, 200, 1);
+                    default -> new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 3); };
+                fireArrow(t, dart, 2F); }
             case DISENGAGE -> { Vec3 away = position().subtract(t.position()).multiply(1, 0, 1).normalize().scale(1.1);
                 setDeltaMovement(away.x, 0.45, away.z); burst(ParticleTypes.CLOUD, 10, 0.4); }
             case ANTHEM -> { var fx = switch (getRandom().nextInt(4)) { case 0 -> MobEffects.MOVEMENT_SPEED; case 1 -> MobEffects.DAMAGE_BOOST;
@@ -616,6 +626,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 else momentum = 0;
             }
             fightTicks = getTarget() != null ? fightTicks + 20 : 0;
+            if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
+            if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.BLOODRUSH) && getHealth() < getMaxHealth() * 0.66F)
                 addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, (int) ((1 - getHealth() / getMaxHealth()) * 3) - 1));
             if (kind.has(Perk.MARKER) && getTarget() != null) getTarget().addEffect(new MobEffectInstance(MobEffects.GLOWING, 100, 0));
@@ -772,6 +784,11 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     @Override
     public void handleEntityEvent(byte id) {
         if (id == 100) castTicks = 20; else super.handleEntityEvent(id);
+    }
+
+    @Override
+    public boolean onClimbable() { // spider-style wall climbing
+        return super.onClimbable() || (kind != null && kind.has(Perk.CLIMBER) && horizontalCollision);
     }
 
     @Override
