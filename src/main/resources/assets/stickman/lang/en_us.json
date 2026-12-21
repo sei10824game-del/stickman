@@ -1854,5 +1854,7 @@
  "entity.stickman.quickstepper": "Quickstepper",
  "item.stickman.quickstepper_spawn_egg": "Quickstepper Spawn Egg",
  "entity.stickman.rendmonk": "Rendmonk",
- "item.stickman.rendmonk_spawn_egg": "Rendmonk Spawn Egg"
+ "item.stickman.rendmonk_spawn_egg": "Rendmonk Spawn Egg",
+ "itemGroup.stickman.original": "Stickman: Original",
+ "itemGroup.stickman.existing": "Stickman: Existing Characters"
 }

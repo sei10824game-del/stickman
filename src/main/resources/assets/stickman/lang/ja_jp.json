@@ -1854,5 +1854,7 @@
  "entity.stickman.quickstepper": "クイックステッパー",
  "item.stickman.quickstepper_spawn_egg": "クイックステッパーのスポーンエッグ",
  "entity.stickman.rendmonk": "レンドモンク",
- "item.stickman.rendmonk_spawn_egg": "レンドモンクのスポーンエッグ"
+ "item.stickman.rendmonk_spawn_egg": "レンドモンクのスポーンエッグ",
+ "itemGroup.stickman.original": "スティックマン:オリジナル",
+ "itemGroup.stickman.existing": "スティックマン:既存キャラ"
 }

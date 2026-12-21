@@ -10,12 +10,13 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.entity.monster.Monster;
-import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.ForgeSpawnEggItem;
-import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
 import net.minecraftforge.event.entity.SpawnPlacementRegisterEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -34,8 +35,19 @@ public class StickmanMod {
     public static final String ID = "stickman";
     static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, ID);
     static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ID);
+    static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
+    public static final RegistryObject<CreativeModeTab> TAB_ORIGINAL = tab("original", false);
+    public static final RegistryObject<CreativeModeTab> TAB_EXISTING = tab("existing", true);
     public static final Map<StickmanType, RegistryObject<EntityType<StickmanEntity>>> TYPES = new EnumMap<>(StickmanType.class);
     public static final Map<StickmanType, RegistryObject<Item>> EGGS = new EnumMap<>(StickmanType.class);
+
+    private static RegistryObject<CreativeModeTab> tab(String name, boolean existing) {
+        return TABS.register(name, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.stickman." + name))
+                .icon(() -> new ItemStack(EGGS.get(java.util.Arrays.stream(StickmanType.values()).filter(k -> k.existing() == existing).findFirst().orElse(StickmanType.values()[0])).get()))
+                .displayItems((params, out) -> EGGS.forEach((k, i) -> { if (k.existing() == existing) out.accept(i.get()); }))
+                .build());
+    }
 
     static {
         for (StickmanType k : StickmanType.values()) {
@@ -52,6 +64,7 @@ public class StickmanMod {
         var bus = FMLJavaModLoadingContext.get().getModEventBus();
         ENTITIES.register(bus);
         ITEMS.register(bus);
+        TABS.register(bus);
         bus.register(ModEvents.class);
     }
 
@@ -68,10 +81,6 @@ public class StickmanMod {
                     SpawnPlacementRegisterEvent.Operation.OR));
         }
 
-        @SubscribeEvent
-        public static void tab(BuildCreativeModeTabContentsEvent e) {
-            if (e.getTabKey() == CreativeModeTabs.SPAWN_EGGS) EGGS.values().forEach(i -> e.accept(i.get()));
-        }
     }
 
     @Mod.EventBusSubscriber(modid = ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
