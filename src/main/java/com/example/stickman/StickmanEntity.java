@@ -217,6 +217,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case LEECHBOLT -> d < 10;
             case CLAMP -> d < 4;
             case FEVER -> d < 12;
+            case PINGSCAN -> d > 8;
+            case OVERDRIVE -> d < 14 && getHealth() < getMaxHealth() * 0.5F && !hasEffect(MobEffects.DIG_SPEED);
             case LEECHWAVE -> d < 6 && getHealth() < getMaxHealth() * 0.9F;
             case STAGGER -> d < 6;
             case CATAPULT -> d > 6 && d < 20 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(6), a -> a != this && a.kind.team == kind.team).size() >= 1;
@@ -354,6 +356,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
             case SHRAPNEL -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { extraHit(o, damageSources().mobAttack(this), 3F); o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0)); } burst(ParticleTypes.CRIT, 30, 2.5); }
+            case PINGSCAN -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(24), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) o.addEffect(new MobEffectInstance(MobEffects.GLOWING, 100, 0)); burst(ParticleTypes.SONIC_BOOM, 1, 0.1); }
+            case OVERDRIVE -> { addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 160, 2)); addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 160, 2)); addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 160, 1)); burst(ParticleTypes.FLAME, 25, 0.8); }
             case LEECHWAVE -> { float got = 0; for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(6), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { extraHit(o, damageSources().magic(), 2F); got += 2F; } heal(got); burst(ParticleTypes.DAMAGE_INDICATOR, 20, 2.5); }
             case STAGGER -> { extraHit(t, damageSources().mobAttack(this), 2F); t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 2)); t.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 60, 0)); burst(ParticleTypes.CRIT, 12, 0.5); }
             case CATAPULT -> { StickmanEntity w4 = null; for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(6), x -> x != this && x.kind.team == kind.team)) if (w4 == null || a.distanceTo(this) < w4.distanceTo(this)) w4 = a;
@@ -842,6 +846,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.SWAMPBORN) && (level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.SWAMP) || level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.MANGROVE_SWAMP)) && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1));
             if (kind.has(Perk.FORESTBORN) && (level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.FOREST) || level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.DARK_FOREST)) && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1));
             if (kind.has(Perk.PLAINSBORN) && level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.PLAINS) && !hasEffect(MobEffects.REGENERATION)) addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, 0));
+            if (kind.has(Perk.OCEANBORN) && (level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.OCEAN) || level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.DEEP_OCEAN)) && !hasEffect(MobEffects.DAMAGE_BOOST)) { addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1)); addEffect(new MobEffectInstance(MobEffects.DOLPHINS_GRACE, 60, 0)); }
+            if (kind.has(Perk.MOUNTAINBORN) && (level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS) || level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.STONY_PEAKS) || level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.WINDSWEPT_HILLS)) && !hasEffect(MobEffects.DAMAGE_RESISTANCE)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 1));
+            if (kind.has(Perk.SAVANNABORN) && level().getBiome(blockPosition()).is(net.minecraft.world.level.biome.Biomes.SAVANNA) && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
