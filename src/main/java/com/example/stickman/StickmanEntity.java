@@ -214,6 +214,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case CONFOUND -> d < 10;
             case SHRAPNEL -> d < 5;
             case KNOCKDOWN -> d < 8;
+            case LEECHBOLT -> d < 10;
+            case RECKLESS -> d < 10 && !hasEffect(MobEffects.DAMAGE_BOOST);
             case BULWARK -> d < 8 && !hasEffect(MobEffects.DAMAGE_RESISTANCE);
             case TREMOR -> d < 7;
             case LUNGE -> d > 4 && d < 10;
@@ -336,6 +338,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
             case SHRAPNEL -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(5), x -> x != this && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { extraHit(o, damageSources().mobAttack(this), 3F); o.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0)); } burst(ParticleTypes.CRIT, 30, 2.5); }
+            case LEECHBOLT -> { extraHit(t, damageSources().magic(), 4F); heal(4F); burst(ParticleTypes.DAMAGE_INDICATOR, 10, 0.5); }
+            case RECKLESS -> { addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 120, 2)); addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 120, 0)); burst(ParticleTypes.ANGRY_VILLAGER, 10, 0.8); }
             case BULWARK -> { addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 100, 2)); addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 0)); burst(ParticleTypes.CRIT, 15, 0.8); }
             case TREMOR -> { for (LivingEntity o : level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(7), x -> x != this && x.onGround() && !(x instanceof StickmanEntity s && s.kind.team == kind.team))) { o.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 2)); o.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 80, 2)); } burst(ParticleTypes.POOF, 30, 3); }
             case LUNGE -> { Vec3 ld = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(1.5); setDeltaMovement(ld.x, 0.3, ld.z); hurtMarked = true; burst(ParticleTypes.CLOUD, 10, 0.5); }
@@ -777,6 +781,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.STORMBORN) && level().isThundering() && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1));
             if (kind.has(Perk.MOONSTRUCK) && level().getMoonBrightness() > 0.9F && level().isNight() && !hasEffect(MobEffects.DAMAGE_BOOST)) { addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 1)); addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 60, 1)); }
             if (kind.has(Perk.DEEPDELVER) && getY() < 40 && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 0));
+            if (kind.has(Perk.FINISHER) && getTarget() != null && getTarget().getHealth() < getTarget().getMaxHealth() * 0.4F && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1));
+            if (kind.has(Perk.SOLOIST) && !hasEffect(MobEffects.DAMAGE_RESISTANCE) && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10), a -> a != this && a.kind.team == kind.team).isEmpty()) addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0));
+            if (kind.has(Perk.BRIGHTSIDE) && level().getMaxLocalRawBrightness(blockPosition()) >= 14 && !hasEffect(MobEffects.REGENERATION)) addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, 0));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
