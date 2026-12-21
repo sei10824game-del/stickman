@@ -1886,5 +1886,17 @@
  "entity.stickman.right_hand_man": "ライトハンドマン",
  "item.stickman.right_hand_man_spawn_egg": "ライトハンドマンのスポーンエッグ",
  "entity.stickman.miner": "マイナー",
- "item.stickman.miner_spawn_egg": "マイナーのスポーンエッグ"
+ "item.stickman.miner_spawn_egg": "マイナーのスポーンエッグ",
+ "entity.stickman.cat": "キャット(ストウォー)",
+ "item.stickman.cat_spawn_egg": "キャット(ストウォー)のスポーンエッグ",
+ "entity.stickman.wingrath": "ウィングラス",
+ "item.stickman.wingrath_spawn_egg": "ウィングラスのスポーンエッグ",
+ "entity.stickman.enslaved_giant": "エンスレイヴド・ジャイアント",
+ "item.stickman.enslaved_giant_spawn_egg": "エンスレイヴド・ジャイアントのスポーンエッグ",
+ "entity.stickman.toppat_member": "トッパット団員",
+ "item.stickman.toppat_member_spawn_egg": "トッパット団員のスポーンエッグ",
+ "entity.stickman.toppat_sniper": "トッパット・スナイパー",
+ "item.stickman.toppat_sniper_spawn_egg": "トッパット・スナイパーのスポーンエッグ",
+ "entity.stickman.xiao_xiao_fighter": "小小(シャオシャオ)ファイター",
+ "item.stickman.xiao_xiao_fighter_spawn_egg": "小小(シャオシャオ)ファイターのスポーンエッグ"
 }

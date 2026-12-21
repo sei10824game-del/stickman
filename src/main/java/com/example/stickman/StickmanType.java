@@ -949,6 +949,12 @@ public enum StickmanType {
     REGINALD_COPPERBOTTOM("reginald_copperbottom|CHAOS|0x2F2F2F|44|0.26|6|0.2|0.3|1.15|ARROW|BOW|2|40|SUMMON,BARRAGE,GUARD"),
     RIGHT_HAND_MAN("right_hand_man|CHAOS|0x666655|46|0.28|7|0.3|0.3|1.1|MELEE|SWORD|3|0|BASH,DASH,GUARD"),
     MINER("miner|ORDER|0xDAA520|18|0.26|2|0.0|0.0|0.9|MELEE|CLUB|8|0|LOOTY,FORTUNE"),
+    CAT("cat|CHAOS|0x7A1F1F|40|0.4|6|0.1|0.1|1.0|MELEE|SWORD|4|0|LEAP,DASH,BLEED"),
+    WINGRATH("wingrath|CHAOS|0x8A2A2A|24|0.34|5|0.0|0.0|0.95|ARROW|BOW|3|40|GLIDE,SKYDIVE,BARRAGE"),
+    ENSLAVED_GIANT("enslaved_giant|CHAOS|0x6A3A3A|160|0.2|14|1.2|0.7|2.0|MELEE|CLUB|1|0|BASH,GUARD"),
+    TOPPAT_MEMBER("toppat_member|CHAOS|0xEEEEEE|30|0.3|4|0.0|0.1|1.0|MELEE|NONE|5|0|DASH,SMOKE"),
+    TOPPAT_SNIPER("toppat_sniper|CHAOS|0xDDDDDD|24|0.26|5|0.0|0.0|1.0|ARROW|BOW|3|50|SNIPE,STEALTH"),
+    XIAO_XIAO_FIGHTER("xiao_xiao_fighter|ORDER|0x111111|34|0.36|6|0.2|0.1|1.0|MELEE|SWORD|4|0|DASH,COMBOER,DEFLECT"),
     CHOSEN_ONE("chosen_one|ANIMATOR|0xFF8000|80|0.34|9|0.8|0.5|1.3|MELEE|STAFF|2|0|FIRE,LEAP,SHOCKWAVE,FIREBALLS,SUMMON,HEAL,EXPLODE");
 
     public enum Team { ORDER, ANIMATOR, CHAOS }
@@ -960,7 +966,7 @@ public enum StickmanType {
         public boolean skill() { return ordinal() >= DASH.ordinal(); } }
 
     /** ids of types based on existing (non-original) characters; they go in the "Existing" creative tab. */
-    private static final java.util.Set<String> EXISTING = java.util.Set.of("swordwrath", "archidon", "spearton", "magikill", "giant", "meric", "shadowrath", "juggerknight", "bomber", "dead", "skelator", "medusa", "kytchu", "marrowkai", "eclipsor", "griffon", "chaos_giant", "albowtross", "crawler", "toxic_dead", "red", "blue", "green", "yellow", "purple", "chosen_one", "second_coming", "dark_lord", "statue_guardian", "the_animator", "victim_h4ck3r", "agent", "hazard", "primal", "ballista", "virabot", "mitsi", "corn_dog_guy", "henry_stickmin", "charles_calvin", "ellie_rose", "reginald_copperbottom", "right_hand_man", "miner");
+    private static final java.util.Set<String> EXISTING = java.util.Set.of("swordwrath", "archidon", "spearton", "magikill", "giant", "meric", "shadowrath", "juggerknight", "bomber", "dead", "skelator", "medusa", "kytchu", "marrowkai", "eclipsor", "griffon", "chaos_giant", "albowtross", "crawler", "toxic_dead", "red", "blue", "green", "yellow", "purple", "chosen_one", "second_coming", "dark_lord", "statue_guardian", "the_animator", "victim_h4ck3r", "agent", "hazard", "primal", "ballista", "virabot", "mitsi", "corn_dog_guy", "henry_stickmin", "charles_calvin", "ellie_rose", "reginald_copperbottom", "right_hand_man", "miner", "cat", "wingrath", "enslaved_giant", "toppat_member", "toppat_sniper", "xiao_xiao_fighter");
     public boolean existing() { return EXISTING.contains(id); }
     public final String id;
     public final Team team;

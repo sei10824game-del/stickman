@@ -1886,5 +1886,17 @@
  "entity.stickman.right_hand_man": "Right Hand Man",
  "item.stickman.right_hand_man_spawn_egg": "Right Hand Man Spawn Egg",
  "entity.stickman.miner": "Miner",
- "item.stickman.miner_spawn_egg": "Miner Spawn Egg"
+ "item.stickman.miner_spawn_egg": "Miner Spawn Egg",
+ "entity.stickman.cat": "Cat (Stick War)",
+ "item.stickman.cat_spawn_egg": "Cat (Stick War) Spawn Egg",
+ "entity.stickman.wingrath": "Wingrath",
+ "item.stickman.wingrath_spawn_egg": "Wingrath Spawn Egg",
+ "entity.stickman.enslaved_giant": "Enslaved Giant",
+ "item.stickman.enslaved_giant_spawn_egg": "Enslaved Giant Spawn Egg",
+ "entity.stickman.toppat_member": "Toppat Clan Member",
+ "item.stickman.toppat_member_spawn_egg": "Toppat Clan Member Spawn Egg",
+ "entity.stickman.toppat_sniper": "Toppat Sniper",
+ "item.stickman.toppat_sniper_spawn_egg": "Toppat Sniper Spawn Egg",
+ "entity.stickman.xiao_xiao_fighter": "Xiao Xiao Fighter",
+ "item.stickman.xiao_xiao_fighter_spawn_egg": "Xiao Xiao Fighter Spawn Egg"
 }
