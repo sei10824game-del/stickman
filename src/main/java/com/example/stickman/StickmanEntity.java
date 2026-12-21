@@ -55,6 +55,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             bar = new ServerBossEvent(getDisplayName(), BossEvent.BossBarColor.RED, BossEvent.BossBarOverlay.PROGRESS);
             setPersistenceRequired();
         }
+        initGoals();
     }
 
     // ---- boss ----
@@ -87,7 +88,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     }
 
     @Override
-    protected void registerGoals() {
+    protected void registerGoals() { } // called from Mob.<init> before 'kind' is set; see initGoals()
+
+    private void initGoals() {
         goalSelector.addGoal(0, new FloatGoal(this));
         ((GroundPathNavigation) getNavigation()).setCanOpenDoors(true);
         goalSelector.addGoal(1, new OpenDoorGoal(this, false));
