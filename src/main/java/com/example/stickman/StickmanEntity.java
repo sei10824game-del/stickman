@@ -206,6 +206,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case SPARKS -> d < 5;
             case DIZZY -> d < 14;
             case NUMB -> d < 14;
+            case SPITE -> d < 12;
+            case LOB -> d < 12;
             case BLESS -> level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(8), a -> a.kind.team == kind.team).size() > 1;
             case WILT -> d < 14;
             case HOPBACK -> d < 4;
@@ -311,6 +313,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
             case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case SPITE -> { extraHit(t, damageSources().magic(), 5F); burst(ParticleTypes.WITCH, 15, 0.5); }
+            case LOB -> { t.setDeltaMovement(t.getDeltaMovement().add(0, 0.9, 0)); t.hurtMarked = true; extraHit(t, damageSources().mobAttack(this), 3F); }
             case NUMB -> { t.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 200, 2)); t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 100, 1)); burst(ParticleTypes.SNOWFLAKE, 15, 0.5); }
             case BLESS -> { for (StickmanEntity a : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(8), x -> x.kind.team == kind.team)) a.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 200, 0)); burst(ParticleTypes.HAPPY_VILLAGER, 25, 2); }
             case DIZZY -> { t.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0)); t.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 1)); burst(ParticleTypes.CRIT, 15, 0.5); }
@@ -689,6 +693,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             if (kind.has(Perk.BLOODHOUND) && getTarget() != null && distanceTo(getTarget()) > 10 && !hasEffect(MobEffects.MOVEMENT_SPEED)) addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1));
             if (kind.has(Perk.FEASTER) && getTarget() != null && distanceTo(getTarget()) < 3 && getHealth() < getMaxHealth()) heal(1F);
             if (kind.has(Perk.PAINSENSE) && hurtTime > 0 && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 80, 0));
+            if (kind.has(Perk.VIGOR) && getHealth() >= getMaxHealth() * 0.9F && !hasEffect(MobEffects.DAMAGE_BOOST)) addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 60, 0));
+            if (kind.has(Perk.OVERFLOW) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 1));
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
