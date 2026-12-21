@@ -198,6 +198,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             case DISENGAGE -> d < 4;
             case STEALSPEED -> d < 12;
             case FAN -> d > 3 && d < 20;
+            case TOTEM -> d < 20 && totems.size() < 2;
+            case FLING -> d < 4;
             case DISCHARGE -> d < 6;
             case TRANQ -> d > 3 && d < 20;
             case ANTHEM -> d < 24 && level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), s -> s != this && s.kind.team == kind.team).size() > 0;
@@ -297,6 +299,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                     m.moveTo(getX() + getRandom().nextInt(3) - 1, getY(), getZ() + getRandom().nextInt(3) - 1);
                     m.setTarget(t); level().addFreshEntity(m); }
                 burst(ParticleTypes.POOF, 15, 1); }
+            case TOTEM -> { totems.add(new Totem(position())); burst(ParticleTypes.TOTEM_OF_UNDYING, 20, 0.5); }
+            case FLING -> { Vec3 dir = t.position().subtract(position()).multiply(1, 0, 1).normalize().scale(2.2);
+                t.setDeltaMovement(dir.x, 0.9, dir.z); t.hurtMarked = true; playSound(SoundEvents.PLAYER_ATTACK_STRONG, 1F, 0.7F); }
             case FAN -> { swing(net.minecraft.world.InteractionHand.MAIN_HAND);
                 double dx = t.getX() - getX(), dz = t.getZ() - getZ(), dy = t.getY(0.3333) - getY(1.2);
                 for (int i = -2; i <= 2; i++) { double a = i * 0.18, c = Math.cos(a), s = Math.sin(a);
@@ -549,6 +554,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     private final List<Vec3> mines = new ArrayList<>();
     private static class Bomb { final Vec3 pos; int t = 30; Bomb(Vec3 p) { pos = p; } }
     private final List<Bomb> bombs = new ArrayList<>();
+    private static class Totem { final Vec3 pos; int t = 160; Totem(Vec3 p) { pos = p; } }
+    private final List<Totem> totems = new ArrayList<>();
     private int fightTicks, seedTicks, wardCd;
     private LivingEntity seedTarget;
     private float hpOld, hpNew; // health samples for REWIND
@@ -639,6 +646,9 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
                 else momentum = 0;
             }
             fightTicks = getTarget() != null ? fightTicks + 20 : 0;
+            if (kind.has(Perk.SURE_FOOTED)) { removeEffect(MobEffects.MOVEMENT_SLOWDOWN); removeEffect(MobEffects.WEAKNESS); removeEffect(MobEffects.BLINDNESS); }
+            if (kind.has(Perk.IRONGUT)) { removeEffect(MobEffects.POISON); removeEffect(MobEffects.WITHER); removeEffect(MobEffects.HUNGER); }
+            if (kind.has(Perk.RECOVERY) && getTarget() == null && getHealth() < getMaxHealth()) heal(1F);
             if (kind.has(Perk.SHIELDREGEN) && !hasEffect(MobEffects.ABSORPTION)) addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 0));
             if (kind.has(Perk.RAINBORN) && isInWaterOrRain() && getHealth() < getMaxHealth()) heal(2F);
             if (kind.has(Perk.SOLARIZED) && level().isDay() && level().canSeeSky(blockPosition()) && getHealth() < getMaxHealth()) heal(2F);
@@ -674,6 +684,14 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             else if (seedTicks % 20 == 0) {
                 seedTarget.hurt(damageSources().magic(), 2F); heal(2F);
                 ((ServerLevel) level()).sendParticles(ParticleTypes.COMPOSTER, seedTarget.getX(), seedTarget.getY() + 1, seedTarget.getZ(), 8, 0.3, 0.4, 0.3, 0.05);
+            }
+        }
+        for (Iterator<Totem> ti = totems.iterator(); ti.hasNext(); ) { // healing totems
+            Totem tm = ti.next();
+            if (--tm.t <= 0) { ti.remove(); continue; }
+            if (tm.t % 20 == 0) {
+                for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, new AABB(tm.pos, tm.pos).inflate(5), a -> a.kind.team == kind.team)) s.heal(2F);
+                ((ServerLevel) level()).sendParticles(ParticleTypes.HEART, tm.pos.x, tm.pos.y + 1.2, tm.pos.z, 4, 0.5, 0.4, 0.5, 0);
             }
         }
         for (Iterator<Bomb> bi = bombs.iterator(); bi.hasNext(); ) { // delayed bombs
