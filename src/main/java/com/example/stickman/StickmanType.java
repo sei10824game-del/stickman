@@ -178,14 +178,26 @@ public enum StickmanType {
     EMBER("ember", Team.ANIMATOR, 0xFF8A65, 28, 0.35, 5, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.NONE, 10, 0, Perk.FIRE, Perk.LEAP, Perk.WHIRL, Perk.DASH),
     TIDE("tide", Team.ANIMATOR, 0x1E88E5, 30, 0.32, 4, 0.0, 0.0, 1.0, Atk.FIREBALL, Wpn.STAFF, 8, 34, Perk.ICE, Perk.MASS_HEAL, Perk.SHOCKWAVE, Perk.GLIDE),
     ZENITH("zenith", Team.ANIMATOR, 0xFAFAFA, 60, 0.38, 9, 0.4, 0.4, 1.2, Atk.MELEE, Wpn.SWORD, 2, 0, Perk.LIGHTNING, Perk.GLIDE, Perk.DASH, Perk.WHIRL, Perk.TELEPORT),
+    GRAPPLER("grappler", Team.ORDER, 0x6D4C41, 34, 0.28, 5, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.SPEAR, 6, 0, Perk.PULL, Perk.DASH, Perk.SHIELD),
+    BLOOD_KNIGHT("blood_knight", Team.ORDER, 0x8E0000, 46, 0.26, 7, 0.3, 0.3, 1.15, Atk.MELEE, Wpn.SWORD, 4, 0, Perk.LIFESTEAL, Perk.GUARD, Perk.HASTE),
+    THORNBACK("thornback", Team.ORDER, 0x33691E, 70, 0.16, 5, 0.2, 0.8, 1.3, Atk.MELEE, Wpn.NONE, 4, 0, Perk.THORNS, Perk.GUARD, Perk.SHOCKWAVE),
+    WINDRUNNER("windrunner", Team.ORDER, 0xB3E5FC, 20, 0.40, 3, 0.0, 0.0, 1.0, Atk.ARROW, Wpn.BOW, 8, 24, Perk.GUST, Perk.GLIDE, Perk.RING),
+    SPLITTER("splitter", Team.CHAOS, 0x9CCC65, 40, 0.24, 4, 0.0, 0.0, 1.2, Atk.MELEE, Wpn.NONE, 8, 0, Perk.SPLIT, Perk.LEAP),
+    PHANTOM("phantom", Team.CHAOS, 0x5C6BC0, 24, 0.36, 6, 0.0, 0.0, 1.0, Atk.MELEE, Wpn.NONE, 6, 0, Perk.STEALTH, Perk.TELEPORT, Perk.CURSE),
+    PYROMANCER("pyromancer", Team.CHAOS, 0xFF3D00, 28, 0.24, 3, 0.0, 0.0, 1.05, Atk.FIREBALL, Wpn.STAFF, 4, 38, Perk.METEOR, Perk.FIREBALLS, Perk.FIRE),
+    HEXER("hexer", Team.CHAOS, 0x6A1B9A, 26, 0.26, 3, 0.0, 0.0, 1.0, Atk.FIREBALL, Wpn.STAFF, 6, 42, Perk.CURSE, Perk.GAZE, Perk.CHAIN),
+    TESLA("tesla", Team.ANIMATOR, 0x40C4FF, 26, 0.30, 4, 0.0, 0.0, 1.0, Atk.FIREBALL, Wpn.STAFF, 8, 36, Perk.CHAIN, Perk.LIGHTNING, Perk.GUST),
+    TROLL("troll", Team.ANIMATOR, 0x558B2F, 90, 0.20, 10, 0.9, 0.6, 1.7, Atk.MELEE, Wpn.CLUB, 3, 0, Perk.REGEN, Perk.SHOCKWAVE, Perk.PULL),
+    POWDER_KEG("powder_keg", Team.ANIMATOR, 0x795548, 18, 0.34, 3, 0.0, 0.0, 0.95, Atk.MELEE, Wpn.NONE, 10, 0, Perk.DEATHBLAST, Perk.DASH, Perk.BLAST),
+    ORBIT("orbit", Team.ANIMATOR, 0x7C4DFF, 24, 0.30, 4, 0.0, 0.0, 1.0, Atk.ARROW, Wpn.BOW, 8, 22, Perk.RING, Perk.TRIPLE, Perk.GUARD, Perk.HASTE),
     CHOSEN_ONE("chosen_one", Team.ANIMATOR, 0xFF8000, 80, 0.34, 9, 0.8, 0.5, 1.3, Atk.MELEE, Wpn.STAFF, 2, 0, Perk.FIRE, Perk.LEAP, Perk.SHOCKWAVE, Perk.FIREBALLS, Perk.SUMMON, Perk.HEAL, Perk.EXPLODE);
 
     public enum Team { ORDER, ANIMATOR, CHAOS }
     public enum Atk { MELEE, ARROW, FIREBALL }
     public enum Wpn { NONE, SWORD, BOW, SPEAR, STAFF, CLUB }
-    public enum Perk { RAGE, SHIELD, LEAP, GLIDE, FIRE, VENOM, BOSS,
+    public enum Perk { RAGE, SHIELD, LEAP, GLIDE, FIRE, VENOM, BOSS, LIFESTEAL, THORNS, STEALTH, SPLIT, REGEN, DEATHBLAST,
         // active skills (random, cooldown based)
-        DASH, SHOCKWAVE, TRIPLE, POISON, LIGHTNING, ICE, TELEPORT, WHIRL, SUMMON, EXPLODE, FIREBALLS, HEAL, MASS_HEAL, BLAST, GAZE;
+        DASH, SHOCKWAVE, TRIPLE, POISON, LIGHTNING, ICE, TELEPORT, WHIRL, SUMMON, EXPLODE, FIREBALLS, HEAL, MASS_HEAL, BLAST, GAZE, PULL, GUST, METEOR, CURSE, CHAIN, RING, GUARD, HASTE;
         public boolean skill() { return ordinal() >= DASH.ordinal(); } }
 
     public final String id;
