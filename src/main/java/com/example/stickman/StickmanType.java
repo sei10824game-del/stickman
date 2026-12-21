@@ -251,7 +251,7 @@ public enum StickmanType {
     CHOIR("choir|ANIMATOR|0xF8BBD0|28|0.28|2|0.0|0.0|1.0|FIREBALL|STAFF|4|45|CLEANSE,HOWL,MASS_HEAL"),
     DRONE_MASTER("drone_master|ANIMATOR|0x455A64|30|0.28|3|0.0|0.0|1.0|ARROW|BOW|4|28|TURRET,SUMMON,HASTE"),
     DRAGOON("dragoon|ORDER|0x3949AB|46|0.28|7|0.4|0.3|1.15|MELEE|SPEAR|4|0|SKYDIVE,GUARD,DASH"),
-    BALLISTA("ballista|ORDER|0x6D4C41|30|0.14|8|0.0|0.5|1.3|ARROW|BOW|3|50|PUNCHSHOT,SNIPE,BARRAGE"),
+    BOLT_THROWER("bolt_thrower|ORDER|0x6D4C41|30|0.14|8|0.0|0.5|1.3|ARROW|BOW|3|50|PUNCHSHOT,SNIPE,BARRAGE"),
     TORCHER("torcher|ORDER|0xFF8F00|24|0.30|4|0.0|0.0|1.0|ARROW|BOW|6|24|FLAMEARROW,IMMOLATE,FIRE"),
     COURIER("courier|ORDER|0xAED581|20|0.30|4|0.0|0.0|0.95|MELEE|SWORD|7|0|MOMENTUM,DASH,LEAP"),
     STORMLORD("stormlord|CHAOS|0x283593|48|0.24|5|0.0|0.3|1.2|FIREBALL|STAFF|3|40|STORM,LIGHTNING,GUARD"),
@@ -934,6 +934,21 @@ public enum StickmanType {
     ROTREAPER("rotreaper|ANIMATOR|0x4E342E|36|0.27|5|0.0|0.1|1.05|MELEE|SWORD|4|0|DECAYBANE,RENDING,DASH"),
     QUICKSTEPPER("quickstepper|ANIMATOR|0xFFB74D|30|0.3|4|0.0|0.1|1.0|MELEE|SWORD|5|0|MIREBANE,EVASION,DASH"),
     RENDMONK("rendmonk|ANIMATOR|0xE57373|34|0.27|4|0.0|0.1|1.0|MELEE|STAFF|4|0|RENDING,CONTAGION,HEAL"),
+    THE_ANIMATOR("the_animator|ANIMATOR|0xE0B890|120|0.3|8|0.6|0.6|1.2|MELEE|NONE|1|0|BOSS,SUMMON,TELEPORT,BLAST,SNARE,SWAP"),
+    VICTIM_H4CK3R("victim_h4ck3r|ANIMATOR|0x555555|34|0.34|5|0.0|0.1|1.0|MELEE|NONE|3|0|TELEPORT,SWAP,REWIND,STUN,SKYDIVE"),
+    AGENT("agent|ANIMATOR|0x444444|40|0.32|6|0.0|0.2|1.15|MELEE|NONE|3|0|TELEPORT,SNARE,DECOY,STASIS,CHAIN"),
+    HAZARD("hazard|ANIMATOR|0xFFC400|36|0.28|5|0.0|0.2|1.0|MELEE|NONE|3|0|SPIKES,TAUNT,DEFLECT,WARD"),
+    PRIMAL("primal|ANIMATOR|0x8B5A2B|52|0.3|7|0.4|0.3|1.25|MELEE|SPEAR|3|0|LEAP,SPEARTHROW,CHARGE,HOWL,HASTE"),
+    BALLISTA("ballista|ANIMATOR|0x55AAFF|30|0.34|6|0.0|0.1|0.8|MELEE|NONE|4|0|RAGE,DASH,BLITZ,EXPLODE"),
+    VIRABOT("virabot|CHAOS|0xCC1111|14|0.4|3|0.0|0.0|0.7|MELEE|NONE|12|0|CLIMBER,SPLIT,POISON"),
+    MITSI("mitsi|ANIMATOR|0xEEEEEE|28|0.28|2|0.0|0.1|1.0|MELEE|NONE|3|0|HEAL,CLEANSE,WARD,MASS_HEAL"),
+    CORN_DOG_GUY("corn_dog_guy|ANIMATOR|0x9A6A3A|26|0.24|2|0.0|0.0|1.0|MELEE|NONE|3|0|HEAL,FORTUNE,LOOTY,DECOY"),
+    HENRY_STICKMIN("henry_stickmin|ANIMATOR|0x4A6FA5|30|0.36|4|0.0|0.1|1.0|MELEE|NONE|4|0|DASH,SMOKE,SWAP,DECOY,GLIDE"),
+    CHARLES_CALVIN("charles_calvin|ANIMATOR|0xB22222|28|0.3|4|0.0|0.1|1.0|MELEE|NONE|3|0|SMOKE,STEALTH,MINE,BOMB"),
+    ELLIE_ROSE("ellie_rose|ANIMATOR|0xD2691E|28|0.38|4|0.0|0.1|0.95|MELEE|NONE|3|0|DASH,FLASH,SKYDIVE,EVASION"),
+    REGINALD_COPPERBOTTOM("reginald_copperbottom|CHAOS|0x2F2F2F|44|0.26|6|0.2|0.3|1.15|ARROW|BOW|2|40|SUMMON,BARRAGE,GUARD"),
+    RIGHT_HAND_MAN("right_hand_man|CHAOS|0x666655|46|0.28|7|0.3|0.3|1.1|MELEE|SWORD|3|0|BASH,DASH,GUARD"),
+    MINER("miner|ORDER|0xDAA520|18|0.26|2|0.0|0.0|0.9|MELEE|CLUB|8|0|LOOTY,FORTUNE"),
     CHOSEN_ONE("chosen_one|ANIMATOR|0xFF8000|80|0.34|9|0.8|0.5|1.3|MELEE|STAFF|2|0|FIRE,LEAP,SHOCKWAVE,FIREBALLS,SUMMON,HEAL,EXPLODE");
 
     public enum Team { ORDER, ANIMATOR, CHAOS }
@@ -945,7 +960,7 @@ public enum StickmanType {
         public boolean skill() { return ordinal() >= DASH.ordinal(); } }
 
     /** ids of types based on existing (non-original) characters; they go in the "Existing" creative tab. */
-    private static final java.util.Set<String> EXISTING = java.util.Set.of("swordwrath", "archidon", "spearton", "magikill", "giant", "meric", "shadowrath", "juggerknight", "bomber", "dead", "skelator", "medusa", "kytchu", "marrowkai", "eclipsor", "griffon", "chaos_giant", "albowtross", "crawler", "toxic_dead", "red", "blue", "green", "yellow", "purple", "chosen_one", "second_coming", "dark_lord", "statue_guardian");
+    private static final java.util.Set<String> EXISTING = java.util.Set.of("swordwrath", "archidon", "spearton", "magikill", "giant", "meric", "shadowrath", "juggerknight", "bomber", "dead", "skelator", "medusa", "kytchu", "marrowkai", "eclipsor", "griffon", "chaos_giant", "albowtross", "crawler", "toxic_dead", "red", "blue", "green", "yellow", "purple", "chosen_one", "second_coming", "dark_lord", "statue_guardian", "the_animator", "victim_h4ck3r", "agent", "hazard", "primal", "ballista", "virabot", "mitsi", "corn_dog_guy", "henry_stickmin", "charles_calvin", "ellie_rose", "reginald_copperbottom", "right_hand_man", "miner");
     public boolean existing() { return EXISTING.contains(id); }
     public final String id;
     public final Team team;
