@@ -817,6 +817,78 @@
    "weight": 8,
    "minCount": 1,
    "maxCount": 2
+  },
+  {
+   "type": "stickman:zealot",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:seer",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bulwark",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marksman",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:werewolf",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:siren",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tomb_guard",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blight",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:coral",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:slate",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mauve",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stickman:solar",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
