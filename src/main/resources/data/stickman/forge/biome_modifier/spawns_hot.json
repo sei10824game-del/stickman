@@ -2461,6 +2461,24 @@
    "weight": 10,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_caravan_guard_dnc",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_caravan_raider_dnc",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_caravan_sandlord_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

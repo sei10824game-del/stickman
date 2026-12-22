@@ -1039,6 +1039,18 @@
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:frozen_lake_angler_flk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frozen_lake_wraith_flk",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

@@ -3289,6 +3289,18 @@
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:scarecrow_keeper_rch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:poultry_farmer_rch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

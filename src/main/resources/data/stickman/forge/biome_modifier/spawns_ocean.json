@@ -3007,6 +3007,18 @@
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:pearl_diver_hbr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fish_monger_hbr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

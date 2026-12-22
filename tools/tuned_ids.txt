@@ -1013,6 +1013,7 @@ bakeapple_peat_mage
 bakeapple_scrub_mage
 bakeapple_thicket_mage
 bakeapple_tundra_mage
+baker_bkr
 baker_guild_archer_gld
 baker_guild_brute_gld
 baker_vlg
@@ -1131,6 +1132,7 @@ bardiche_raider_c
 bardock
 bardock_db
 barioth_mh
+barista_bkr
 barley_knight
 barley_lancer
 barnaby_brooks_tnb
@@ -1365,6 +1367,7 @@ bee_queen_ins2
 beehive_herbalist_farm
 beehive_hexweaver_grv
 beehive_witch_farm
+beekeeper_rch
 beelzebub_demon_ang
 beelzebub_pl
 beelzemon_dg
@@ -1892,6 +1895,7 @@ bremen_dog_ft
 bremen_donkey_ft
 bremen_musicians_gm
 bremen_rooster_ft
+brewer_bkr
 brewer_fd
 brewer_guild_guard_gld
 brewer_guild_rogue_gld
@@ -2049,6 +2053,7 @@ bushinyan_ykw
 bushman_hunter_af
 buster_blader_ygm
 butch_cassidy_us
+butcher_bkr
 butcher_dia
 butcher_vlg
 butler_gst
@@ -3078,6 +3083,7 @@ conductor_boss
 conductor_gx
 conductor_ins
 conductor_rwy
+conductor_thr
 conduit_ap
 conduit_intake_summoner
 conehead_zombie_pvz
@@ -3204,6 +3210,7 @@ cowardly_lion_ph
 cowberry_hexer
 cowberry_tyrant_boss
 cowboy_mod
+cowhand_rch
 coyolxauhqui_azt
 coyote_cowboy_na
 coyote_nam
@@ -3273,6 +3280,7 @@ crimson_peak_ranger_geo
 crimson_peak_shadow_geo
 crimson_ward_keeper
 crimson_warlord_boss
+critic_thr
 croak_piper
 crobat
 croc_warlord_rep
@@ -3589,6 +3597,7 @@ daijin_msk
 daikokuten_sf
 dainichi_bd
 dairanger_ss
+dairymaid_rch
 daisuke_jigen_lup
 daisy
 daisy_mario_sm
@@ -3991,6 +4000,7 @@ dock_kraken_cult_boss
 dock_overlord_boss
 dock_shade_trs2
 dock_wrecker_port
+dockhand_hbr
 doctor_ark
 doctor_doom
 doctor_dw
@@ -4302,6 +4312,9 @@ dun_horse_knight
 dunban_xc
 duncan_idaho
 duncan_idaho_dsc
+dune_caravan_guard_dnc
+dune_caravan_raider_dnc
+dune_caravan_sandlord_boss
 dune_cleric
 dune_cleric_o
 dune_grave_robber_dsr
@@ -4926,6 +4939,7 @@ farinata_dnt
 farmer_sdv
 farmer_stardew
 farnese_brk
+farrier_rch
 fatalis_mh
 father_brown_ph
 father_fma
@@ -5113,11 +5127,13 @@ fischl
 fish_glue_spitter
 fish_market_bouncer_town
 fish_market_messenger_town
+fish_monger_hbr
 fisher_boat_trn
 fisher_guild_guard_gld
 fisher_guild_rogue_gld
 fisher_king_arth
 fisher_tiger_op
+fisherman_hbr
 fisherman_vlg
 fishmonger_fd
 fishstick_fn
@@ -5388,8 +5404,10 @@ frostline_scout
 frozen_champion_adj
 frozen_hunter_adj
 frozen_infiltrator_adj
+frozen_lake_angler_flk
 frozen_lake_raider_snw
 frozen_lake_sentry_snw
+frozen_lake_wraith_flk
 frozone
 frozone_pix
 fry_fu
@@ -6444,6 +6462,7 @@ harbor_chaplain_loc
 harbor_flaregun_port
 harbor_lookout_cst2
 harbor_marshal
+harbor_master_hbr
 harbor_mole_gunner
 harbor_smuggler_cst2
 harbor_smuggler_port
@@ -6462,6 +6481,7 @@ harp_priestess_hh
 harpoon_archer_lgt
 harpoon_leviathan_boss
 harpoon_shade_lgt
+harpooner_hbr
 harpy
 harpy_gr
 harrier_rider
@@ -6551,6 +6571,7 @@ hawkweed_warlord
 hawthorn_mage
 hawthorn_ranger
 haxorus_pkmn
+hay_baler_rch
 hay_loft_raider_brn
 hay_loft_scarecrow_boss
 hay_loft_sentry_brn
@@ -6971,6 +6992,7 @@ hornfels_sentry
 horntail_ms
 horrorman_ap
 horrorman_apm
+horse_breaker_rch
 horse_cavalier_mm
 horse_face_cx
 horse_latitude_ship_gunner
@@ -7777,6 +7799,7 @@ judy_hopps
 juggerknight
 juggernaut
 juggler_cr2
+juggler_thr
 juggling_brawler
 jujutsu_mar
 julia_bbp
@@ -10181,6 +10204,7 @@ milly_dq6
 milo_ssy
 milotic
 mime_cr2
+mime_thr
 mimi_tachikawa
 mimic
 mimic_chest_elm
@@ -10915,6 +10939,7 @@ nessa_pkmn
 nessie_uma
 nestor_gr
 net_master_wpn
+net_mender_hbr
 netero_hxh
 netman
 netrunner_cyb
@@ -11342,6 +11367,7 @@ opera_diva_ins
 opera_general_cx
 opera_house_raider_thr
 opera_house_sentry_thr
+opera_singer_thr
 opera_vectra_so
 ophanimon_dg
 ophelia_shk
@@ -11615,6 +11641,7 @@ partisan_guard
 passimian_pkmn
 pastel_ninja
 pasteur_sci
+pastry_chef_bkr
 pasture_monk
 pasture_pest_farm
 pasture_tender_farm
@@ -11661,6 +11688,7 @@ peach_mb
 peacock_queen_skb
 pearl
 pearl_channeler_gem4
+pearl_diver_hbr
 pearl_diver_sky
 pearl_fey
 pearl_hexer_sea
@@ -11955,6 +11983,7 @@ platinum_foundryknight_m
 plato_hs
 platypus_oddity_mm
 playwright_art2
+playwright_thr
 plesiosaur_tr
 plinth_guard
 plover_scout
@@ -12075,6 +12104,7 @@ potions_prof_ma
 potter_art2
 potter_guild_healer_gld
 potter_guild_hexer_gld
+poultry_farmer_rch
 pounceshot
 powder_blaster
 powder_bomber
@@ -12162,6 +12192,7 @@ promised_land_shade_old
 promised_land_tyrant_boss
 prompto_ff15
 prop_golem
+prop_master_thr
 prospera_mercury_wfm
 prospero_shk
 proto_man
@@ -12532,6 +12563,7 @@ ramza_ff_tactics
 ran_mouri_dc
 ran_mouri_dcn
 ran_yakumo_th
+rancher_rch
 rand_al_thor_wot
 rand_althor_wot2
 randall_boggs
@@ -13666,6 +13698,7 @@ scarab_swarm_af
 scaramouche_gi
 scarecrow_dc
 scarecrow_elm
+scarecrow_keeper_rch
 scarecrow_king_boss
 scarecrow_oz
 scarecrow_oz_lit
@@ -14095,6 +14128,7 @@ shenron_db
 sheogorath_tes
 shepard_mef
 shepherd_of_bells
+shepherd_rch
 shepherd_vlg
 sherardizing_tank
 sherb_acnh
@@ -14177,6 +14211,7 @@ shion_sonozaki_hig
 shion_tensura
 shion_ttr
 shion_xs
+ship_carpenter_hbr
 ship_logbook_assassin
 shippo_iy
 shipwreck_admiral_boss
@@ -14589,6 +14624,7 @@ smough_ds
 smuggler_boss_vlg
 smuggler_cls
 smuggler_cutpurse_grp
+smuggler_hbr
 smuggler_master_gd
 smuggler_pilot_trn
 smuggler_quartermaster_grp
@@ -14702,6 +14738,7 @@ soma_cruz_cv
 sombra
 sombron_fee
 something_omr
+sommelier_bkr
 sommelier_fd
 son_gohan_db
 son_goku_db
@@ -14972,6 +15009,7 @@ stag_tracker_ani
 stage_curtain_archer_thr
 stage_curtain_phantom_boss
 stage_curtain_shade_thr
+stagehand_thr
 staging_knight
 stahn_aileron_tales
 stain_hero_killer
@@ -15422,6 +15460,7 @@ swiss_pikeman_mil
 sword_immortal_cx
 sword_master_wpn
 sword_rb
+sword_swallower_thr
 swordfish_lancer_sea3
 swordsman_ro
 swordwrath
@@ -16704,6 +16743,7 @@ uryu_ishida_bl
 usagi_tsukino_sm
 usapyon_ykw
 usapyon_yw
+usher_thr
 ushi_no_koku_mairi_ul
 ushijima_haikyu
 ushijima_hq
@@ -16955,6 +16995,7 @@ violet_renegade_clr
 violetta_opr
 violin_phantom_hh
 violin_spirit_ins
+violinist_thr
 viper_assassin_rep
 viper_val
 viper_valorant
