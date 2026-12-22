@@ -9877,3 +9877,16 @@ y_ddraig_goch_wls
 owain_glyndwr_wls
 robert_the_bruce_sct
 highland_wee_sct
+sebastian_moran_ldn
+mrs_hudson_ldn
+hound_of_baskervilles_ldn
+inspector_ganimard_fr
+captain_hastings_ac
+jack_the_ripper_ldn
+sweeney_todd_ldn
+raoul_ldn
+cosette_fr
+professor_lidenbrock_fr
+the_fox_lp_fr
+the_rose_lp_fr
+the_snake_lp_fr
