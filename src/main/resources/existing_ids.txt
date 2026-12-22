@@ -10154,3 +10154,15 @@ tang_long_sh
 du_xing_sh
 zou_yuan_sh
 zou_run_sh
+sassa_narimasa_sg
+hachisuka_koroku_sg
+ukita_hideie_sg
+shimazu_toshihisa_sg
+tachibana_muneshige_sg
+oda_nobutada_sg
+asakura_yoshikage_sg
+matsunaga_hisahide_sg
+yamagata_masakage_sg
+sanada_nobushige_sg
+date_shigezane_sg
+katakura_kagetsuna_sg
