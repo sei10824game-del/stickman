@@ -47,7 +47,7 @@ public class StickmanMod {
                 .title(Component.translatable("itemGroup.stickman." + group + "_" + role))
                 .icon(() -> new ItemStack(EGGS.entrySet().stream().filter(en -> en.getKey().existing() == existing && en.getKey().role().equals(role))
                         .findFirst().orElse(EGGS.entrySet().iterator().next()).getValue().get()))
-                .displayItems((params, out) -> EGGS.forEach((k, i) -> { if (k.existing() == existing && k.role().equals(role)) out.accept(i.get()); }))
+                .displayItems((params, out) -> { for (boolean f : new boolean[]{true, false}) EGGS.forEach((k, i) -> { if (k.featured() == f && k.existing() == existing && k.role().equals(role)) out.accept(i.get()); }); })
                 .build());
     }
 
@@ -58,7 +58,7 @@ public class StickmanMod {
                             .sized((float) (0.5 * k.scale), (float) (1.8 * k.scale)).clientTrackingRange(10).build(ID + ":" + k.id));
             TYPES.put(k, t);
             EGGS.put(k, ITEMS.register(k.id + "_spawn_egg", () ->
-                    new ForgeSpawnEggItem(t, k.color, 0xFFFFFF, new Item.Properties())));
+                    new ForgeSpawnEggItem(t, k.color, Appearance.of(k).accent, new Item.Properties())));
         }
     }
 

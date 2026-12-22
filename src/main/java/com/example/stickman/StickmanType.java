@@ -54,6 +54,18 @@ public final class StickmanType {
         } catch (java.io.IOException e) { throw new IllegalStateException(e); }
         return s;
     }
+    /** hand-built characters (tools/canon.txt, hand-written looks) are listed first in the creative tabs */
+    private static final java.util.Set<String> FEATURED = loadList("/featured_ids.txt");
+    private static java.util.Set<String> loadList(String res) {
+        java.util.Set<String> s = new java.util.HashSet<>();
+        var in = StickmanType.class.getResourceAsStream(res);
+        if (in == null) return s;
+        try (BufferedReader r = new BufferedReader(new InputStreamReader(in, StandardCharsets.UTF_8))) {
+            String l; while ((l = r.readLine()) != null) if (!l.isBlank()) s.add(l.trim());
+        } catch (java.io.IOException e) { throw new IllegalStateException(e); }
+        return s;
+    }
+    public boolean featured() { return FEATURED.contains(id); }
     public boolean existing() { return EXISTING.contains(id); }
     public static final String[] ROLES = {"boss", "magic", "ranged", "heavy", "melee", "fighter"};
     /** creative-tab category */
