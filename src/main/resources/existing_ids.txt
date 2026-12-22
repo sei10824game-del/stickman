@@ -8984,3 +8984,13 @@ warden_da
 sten_da
 loghain_da
 guilty_spark_halo
+honda_tadakatsu_hst
+akechi_mitsuhide_hst
+ishida_mitsunari_hst
+kaguya_hime_mth
+issun_boshi_mth
+tamamo_no_mae_mth
+amaterasu_omikami_mth
+tsukuyomi_mth
+susanoo_no_mikoto_mth
+gashadokuro_yk
