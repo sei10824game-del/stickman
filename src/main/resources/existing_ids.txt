@@ -8611,3 +8611,15 @@ cobra_space_cbr
 conductor_gx
 count_mecha_gx
 tetsujin_28_tj
+morgan_le_fay_arth
+roland_cf
+oliver_cf
+queen_medb_celt
+ilya_muromets_slv
+baba_yaga_slv
+sadko_slv
+gilgamesh_mes
+enkidu_mes
+marduk_mes
+ishtar_mes
+humbaba_mes
