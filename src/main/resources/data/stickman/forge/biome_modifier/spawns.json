@@ -101821,6 +101821,276 @@
    "weight": 1,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:griot_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sangoma_af",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tuareg_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:berber_raider_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ashanti_warrior_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dahomey_amazon_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:benin_bronze_guard_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:zulu_shaman_af",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bushman_hunter_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:himba_herder_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kikuyu_elder_af",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tokoloshe_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:impundulu_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mokele_hunter_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:adze_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ninki_nanka_af",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mngwa_af",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:grootslang_af",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:queen_nzinga_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:queen_amina_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mansa_guard_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sphinx_keeper_af",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pharaoh_guard_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mummy_priest_af",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:scarab_swarm_af",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nile_sailor_af",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aboriginal_dreamer_oc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yowie_oc",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:boomerang_hunter_oc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:maori_tohunga_oc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taniwha_oc",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:patupaiarehe_oc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hawaiian_kahuna_oc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hula_dancer_oc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:night_marchers_oc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:menehune_oc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:polynesian_navigator_oc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:samoan_warrior_oc",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fijian_warrior_oc",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:inuit_hunter_arc",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:island_beach_sentry_trp",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:island_beach_raider_trp",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:savanna_village_archer_trp",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:savanna_village_shade_trp",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:savanna_village_beast_boss",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
