@@ -30328,5 +30328,17 @@
  "entity.stickman.battlement_shade_ctl": "胸壁の影",
  "item.stickman.battlement_shade_ctl_spawn_egg": "胸壁の影のスポーンエッグ",
  "entity.stickman.battlement_captain_boss": "胸壁の隊長",
- "item.stickman.battlement_captain_boss_spawn_egg": "胸壁の隊長のスポーンエッグ"
+ "item.stickman.battlement_captain_boss_spawn_egg": "胸壁の隊長のスポーンエッグ",
+ "entity.stickman.maria_renard_cv": "マリア・ラーネッド",
+ "item.stickman.maria_renard_cv_spawn_egg": "マリア・ラーネッドのスポーンエッグ",
+ "entity.stickman.dungeon_stair_sentry_dgn": "地下階段の見張り",
+ "item.stickman.dungeon_stair_sentry_dgn_spawn_egg": "地下階段の見張りのスポーンエッグ",
+ "entity.stickman.dungeon_stair_raider_dgn": "地下階段の襲撃者",
+ "item.stickman.dungeon_stair_raider_dgn_spawn_egg": "地下階段の襲撃者のスポーンエッグ",
+ "entity.stickman.torture_chamber_archer_dgn": "拷問室の射手",
+ "item.stickman.torture_chamber_archer_dgn_spawn_egg": "拷問室の射手のスポーンエッグ",
+ "entity.stickman.torture_chamber_shade_dgn": "拷問室の影",
+ "item.stickman.torture_chamber_shade_dgn_spawn_egg": "拷問室の影のスポーンエッグ",
+ "entity.stickman.torture_chamber_warden_boss": "拷問室の看守長",
+ "item.stickman.torture_chamber_warden_boss_spawn_egg": "拷問室の看守長のスポーンエッグ"
 }

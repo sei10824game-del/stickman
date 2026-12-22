@@ -30328,5 +30328,17 @@
  "entity.stickman.battlement_shade_ctl": "Battlement Shade",
  "item.stickman.battlement_shade_ctl_spawn_egg": "Battlement Shade Spawn Egg",
  "entity.stickman.battlement_captain_boss": "Battlement Captain",
- "item.stickman.battlement_captain_boss_spawn_egg": "Battlement Captain Spawn Egg"
+ "item.stickman.battlement_captain_boss_spawn_egg": "Battlement Captain Spawn Egg",
+ "entity.stickman.maria_renard_cv": "Maria Renard",
+ "item.stickman.maria_renard_cv_spawn_egg": "Maria Renard Spawn Egg",
+ "entity.stickman.dungeon_stair_sentry_dgn": "Dungeon Stair Sentry",
+ "item.stickman.dungeon_stair_sentry_dgn_spawn_egg": "Dungeon Stair Sentry Spawn Egg",
+ "entity.stickman.dungeon_stair_raider_dgn": "Dungeon Stair Raider",
+ "item.stickman.dungeon_stair_raider_dgn_spawn_egg": "Dungeon Stair Raider Spawn Egg",
+ "entity.stickman.torture_chamber_archer_dgn": "Torture Chamber Archer",
+ "item.stickman.torture_chamber_archer_dgn_spawn_egg": "Torture Chamber Archer Spawn Egg",
+ "entity.stickman.torture_chamber_shade_dgn": "Torture Chamber Shade",
+ "item.stickman.torture_chamber_shade_dgn_spawn_egg": "Torture Chamber Shade Spawn Egg",
+ "entity.stickman.torture_chamber_warden_boss": "Torture Chamber Warden",
+ "item.stickman.torture_chamber_warden_boss_spawn_egg": "Torture Chamber Warden Spawn Egg"
 }
