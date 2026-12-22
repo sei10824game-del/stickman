@@ -9398,3 +9398,9 @@ tanaka_shinbei_mj
 nakamura_hanjiro_mj
 napoleon_fr2
 robespierre_fr2
+weregarurumon_dgm
+machinedramon_dgm
+fatalis_mh
+mizutsune_mh
+palamute_mh
+handler_mh
