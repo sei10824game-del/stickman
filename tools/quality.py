@@ -260,7 +260,7 @@ for i, a in enumerate(rows):
         # spawn weight: x5 resolution, bosses and elites rare
         w = int(a[11]) * 5
         a[11] = str(2 if boss else 8 if float(a[3]) >= 100 else w)
-        ps = a[13].split(',') if a[13] else []
+        ps = list(dict.fromkeys(a[13].split(','))) if a[13] else []
         for p in theme_perks(a, f, ja, en):
             if p not in ps and len(ps) < 7: ps.append(p)
         a[13] = ','.join(ps)
