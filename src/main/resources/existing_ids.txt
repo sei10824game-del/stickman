@@ -8920,3 +8920,15 @@ lu_xiaofeng_gl
 ximen_chuixue_gl
 hua_manlou_gl
 sikong_zhaixing_gl
+claudius_shk
+desdemona_shk
+tybalt_shk
+mercutio_shk
+cordelia_shk
+falstaff_shk
+shylock_shk
+evil_queen_grm
+pied_piper_grm
+tin_soldier_and
+anansi_afr
+sunjata_afr
