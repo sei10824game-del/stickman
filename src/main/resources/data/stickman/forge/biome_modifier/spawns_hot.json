@@ -489,19 +489,7 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:powder_bomber",
-   "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:pyro_effects_bomber",
-   "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cask_bomber_c",
    "weight": 25,
    "minCount": 1,
    "maxCount": 1
@@ -538,12 +526,6 @@
   },
   {
    "type": "stickman:flint_brute",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:powder_brute",
    "weight": 8,
    "minCount": 1,
    "maxCount": 1
@@ -669,12 +651,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:powder_blaster",
-   "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:candle_flame_cleric",
    "weight": 15,
    "minCount": 1,
@@ -719,12 +695,6 @@
   {
    "type": "stickman:liquid_snake_mgs",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:bangle_blaster",
-   "weight": 25,
    "minCount": 1,
    "maxCount": 1
   },

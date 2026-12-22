@@ -1359,6 +1359,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:crystal",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:strobe",
    "weight": 6,
    "minCount": 1,
@@ -5505,6 +5511,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:quake_brute",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:glimmer_trickster",
    "weight": 4,
    "minCount": 1,
@@ -5608,6 +5620,12 @@
   },
   {
    "type": "stickman:temple_sentry",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bog_witch",
    "weight": 3,
    "minCount": 1,
    "maxCount": 1
@@ -5853,6 +5871,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:quartz_channeler",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:dust_devil",
    "weight": 5,
    "minCount": 1,
@@ -6053,6 +6077,12 @@
   {
    "type": "stickman:static_dancer",
    "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_hound_master",
+   "weight": 3,
    "minCount": 1,
    "maxCount": 1
   },
@@ -6399,6 +6429,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:gutter_knifeman",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:spore_cultist",
    "weight": 4,
    "minCount": 1,
@@ -6437,6 +6473,12 @@
   {
    "type": "stickman:sanctum_lancer",
    "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mudslide_ogre",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -6725,6 +6767,12 @@
   {
    "type": "stickman:spectral_courier",
    "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:outpost_captain",
+   "weight": 3,
    "minCount": 1,
    "maxCount": 1
   },
@@ -14883,6 +14931,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:lichen_sentry",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cobalt_fencer",
    "weight": 20,
    "minCount": 1,
@@ -18027,6 +18081,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:witch_of_waste",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:jiji_cat",
    "weight": 20,
    "minCount": 1,
@@ -19011,6 +19071,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:paddock_ranger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:quilt_monk",
    "weight": 20,
    "minCount": 1,
@@ -19037,6 +19103,12 @@
   {
    "type": "stickman:turret_keeper",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_runner",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -22125,6 +22197,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:fell_sentinel",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:vesper_cleric",
    "weight": 15,
    "minCount": 1,
@@ -22193,6 +22271,12 @@
   {
    "type": "stickman:umbra_assassin",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:powder_bomber",
+   "weight": 25,
    "minCount": 1,
    "maxCount": 1
   },
@@ -22312,6 +22396,12 @@
   },
   {
    "type": "stickman:director_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fell_warlord",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -22823,6 +22913,12 @@
   {
    "type": "stickman:wraith_assassin_c",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cask_bomber_c",
+   "weight": 25,
    "minCount": 1,
    "maxCount": 1
   },
@@ -24111,6 +24207,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:oubliette_keeper",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:streamer_ghost",
    "weight": 20,
    "minCount": 1,
@@ -24687,6 +24789,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:hollow_scout",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:baluster_guard",
    "weight": 8,
    "minCount": 1,
@@ -24694,6 +24802,12 @@
   },
   {
    "type": "stickman:tuck_duelist",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:down_ranger",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -26507,6 +26621,12 @@
   {
    "type": "stickman:umber_assassin",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:powder_brute",
+   "weight": 8,
    "minCount": 1,
    "maxCount": 1
   },
@@ -29265,6 +29385,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:fen_hexer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:nettle_stalker",
    "weight": 20,
    "minCount": 1,
@@ -31084,6 +31210,12 @@
   },
   {
    "type": "stickman:calcifer_gh",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:witch_of_waste_gh",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -33051,6 +33183,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:powder_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:geyser_ninja",
    "weight": 20,
    "minCount": 1,
@@ -34834,6 +34972,12 @@
   },
   {
    "type": "stickman:minako_aino_sm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mamoru_chiba_sm",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -36765,6 +36909,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:bangle_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sulfur_spring_ninja",
    "weight": 20,
    "minCount": 1,
@@ -37953,6 +38103,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:globe_walker_brawler",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crucible_steel_tank",
    "weight": 8,
    "minCount": 1,
@@ -38986,6 +39142,12 @@
   },
   {
    "type": "stickman:raven_conclave_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lichen_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -41691,6 +41853,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:fen_pit_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagewort_howler",
    "weight": 10,
    "minCount": 1,
@@ -42249,6 +42417,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:fen_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagewort_moor_howler",
    "weight": 10,
    "minCount": 1,
@@ -42513,6 +42687,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:koishi_komeiji_th",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:satori_komeiji_th",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:utsuho_reiuji_th",
    "weight": 15,
    "minCount": 1,
@@ -42742,6 +42928,12 @@
   },
   {
    "type": "stickman:crow_assize_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swamp_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -43234,6 +43426,12 @@
   },
   {
    "type": "stickman:crow_hustings_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -43773,6 +43971,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_pitfall_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:brimstone_vent_steam_ninja",
    "weight": 20,
    "minCount": 1,
@@ -44241,6 +44445,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:heath_marsh_hexer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:aconite_gorse_stalker",
    "weight": 20,
    "minCount": 1,
@@ -44248,6 +44458,12 @@
   },
   {
    "type": "stickman:crow_hustings_stand_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_snare_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -44327,6 +44543,12 @@
   {
    "type": "stickman:chimney_hearth_summoner",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:heath_marsh_tyrant_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -44698,6 +44920,12 @@
   },
   {
    "type": "stickman:crow_hustings_dais_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_noose_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -45207,6 +45435,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_gin_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagebrush_veldt_howler",
    "weight": 10,
    "minCount": 1,
@@ -45263,6 +45497,12 @@
   {
    "type": "stickman:chromizing_kiln_tank",
    "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:list_of_maps_bomber",
+   "weight": 25,
    "minCount": 1,
    "maxCount": 1
   },
@@ -45862,6 +46102,12 @@
   },
   {
    "type": "stickman:crow_hustings_pulpit_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_leg_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -46503,6 +46749,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_deadfall_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sagebrush_mesa_howler",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:brimstone_fissure_ninja",
    "weight": 20,
    "minCount": 1,
@@ -47008,6 +47266,12 @@
   },
   {
    "type": "stickman:crow_hustings_stump_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_bear_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -47565,6 +47829,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_spring_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sagebrush_badland_howler",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:brimstone_mofette_ninja",
    "weight": 20,
    "minCount": 1,
@@ -48063,6 +48339,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_snare_wire_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagebrush_playa_howler",
    "weight": 10,
    "minCount": 1,
@@ -48544,6 +48826,12 @@
   },
   {
    "type": "stickman:aconite_glen_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_wire_snare_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -49077,6 +49365,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_coil_snare_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:brimstone_bubbling_pool_ninja",
    "weight": 20,
    "minCount": 1,
@@ -49545,8 +49839,20 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_spiral_snare_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagebrush_gulch_howler",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brimstone_geothermal_ninja",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -50031,7 +50337,19 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_hollow_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crow_hustings_cart_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_loop_snare_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -50487,6 +50805,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:yarrow_ley_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_ferry_landing_guard",
    "weight": 20,
    "minCount": 1,
@@ -50511,6 +50835,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:bakeapple_fen_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:aconite_combe_stalker",
    "weight": 20,
    "minCount": 1,
@@ -50518,6 +50848,12 @@
   },
   {
    "type": "stickman:crow_hustings_wagon_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_figure_four_trap_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -50841,6 +51177,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:yarrow_pasture_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_ferry_slip_guard",
    "weight": 20,
    "minCount": 1,
@@ -50884,6 +51226,12 @@
   },
   {
    "type": "stickman:crow_hustings_dray_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_paiute_deadfall_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -51369,6 +51717,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:yarrow_croft_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_foot_ferry_guard",
    "weight": 20,
    "minCount": 1,
@@ -51393,13 +51747,31 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:bakeapple_moss_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:barren_esker_ridge_brute",
    "weight": 8,
    "minCount": 1,
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_swale_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crow_hustings_tumbril_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_pit_deadfall_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -51819,6 +52191,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:yarrow_paddock_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_horse_ferry_guard",
    "weight": 20,
    "minCount": 1,
@@ -51861,6 +52239,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_clough_hollow_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sagebrush_wadi_howler",
    "weight": 10,
    "minCount": 1,
@@ -51880,6 +52264,12 @@
   },
   {
    "type": "stickman:subtropic_horse_subsidence_gunner",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:captains_roads_log_assassin",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -52455,7 +52845,19 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_gill_hollow_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crow_hustings_gig_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_log_deadfall_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -52917,7 +53319,19 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_ghyll_hollow_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crow_hustings_trap_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_net_deadfall_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -53337,6 +53751,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:bakeapple_barren_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:kimberlite_sentry",
    "weight": 8,
    "minCount": 1,
@@ -53349,7 +53769,19 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aconite_ghyll_dell_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:crow_hustings_buggy_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_cage_deadfall_archer",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -56307,6 +56739,24 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:mesa_prowler_ter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mesa_lancer_ter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mesa_shieldmaiden_ter",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:fjord_witch_ter",
    "weight": 15,
    "minCount": 1,
@@ -59259,12 +59709,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:amakusa_sam",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:ryo_sakazaki_aof",
    "weight": 20,
    "minCount": 1,
@@ -59673,6 +60117,24 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:crystal_sneak_mat",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_cavalry_mat",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_thrower_mat",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:ceramic_mystic_mat",
    "weight": 15,
    "minCount": 1,
@@ -59920,6 +60382,12 @@
   },
   {
    "type": "stickman:markl_ghb",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:witch_of_the_waste_ghb",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -60459,7 +60927,31 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:catacomb_archer_loc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:catacomb_pickpocket_loc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:catacomb_steward_loc",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:arena_champion_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:catacomb_lord_boss",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -61059,7 +61551,31 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:dungeon_crossbow_fort",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_spy_fort",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_sapper_fort",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:citadel_warden_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_overseer_boss",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -62961,6 +63477,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:cartography_renegade_craft",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cartography_apprentice_craft",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:astronomy_zealot_craft",
    "weight": 10,
    "minCount": 1,
@@ -63329,6 +63857,18 @@
   {
    "type": "stickman:granary_bully_vil",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cellar_hexer_vil",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cellar_nurse_vil",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -64227,6 +64767,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:pasture_pest_farm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pasture_tender_farm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:greenhouse_brute_farm",
    "weight": 8,
    "minCount": 1,
@@ -64529,6 +65081,18 @@
   {
    "type": "stickman:coffin_stalker_grv",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_ghoul_grv",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_gravekeeper_grv",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -68247,6 +68811,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:crystal_cave_guide_cv",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_cave_lurker_cv",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sunken_ruin_brute_cv",
    "weight": 10,
    "minCount": 1,
@@ -68662,12 +69238,6 @@
   },
   {
    "type": "stickman:motoyasu_kitamura_shr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ren_amaki_shr",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -69341,6 +69911,18 @@
   {
    "type": "stickman:gust_ward_el",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tremor_phantom_el",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tremor_lancer_el",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -70605,6 +71187,30 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:heath_marauder_land",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:heath_defender_land",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:badlands_hexer_land",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:badlands_chaplain_land",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:atoll_defender_land",
    "weight": 8,
    "minCount": 1,
@@ -70613,6 +71219,24 @@
   {
    "type": "stickman:atoll_marauder_land",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:highlands_skirmisher_land",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:highlands_skulker_land",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:badlands_wyrm_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -72831,6 +73455,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:alley_surgeon_vic",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:alley_mesmerist_vic",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:lamplight_cutpurse_vic",
    "weight": 20,
    "minCount": 1,
@@ -73065,6 +73701,30 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:amethyst_sentinel_gem2",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:amethyst_breaker_gem2",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:citrine_spearman_gem2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:citrine_prowler_gem2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:aquamarine_healer_gem2",
    "weight": 15,
    "minCount": 1,
@@ -73121,6 +73781,12 @@
   {
    "type": "stickman:agate_prowler_gem2",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:amethyst_dragon_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -74583,6 +75249,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:marsh_warden_fk",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:ruins_slinger_fk",
    "weight": 20,
    "minCount": 1,
@@ -74626,6 +75298,12 @@
   },
   {
    "type": "stickman:barrow_king_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marsh_hag_queen_boss",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -75663,6 +76341,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:chapel_crypt_archer_cst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chapel_crypt_jailer_cst",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:throne_room_tyrant_boss",
    "weight": 2,
    "minCount": 1,
@@ -76019,6 +76709,18 @@
   {
    "type": "stickman:archive_archivist_lib",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:map_scribe_lib",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:map_forger_lib",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -76997,6 +77699,12 @@
   {
    "type": "stickman:onizuka_eikichi_gto",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kikuchi_yoshito_gto",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -80601,6 +81309,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:dungeon_stair_sentry_dgn",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_stair_raider_dgn",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:torture_chamber_archer_dgn",
    "weight": 20,
    "minCount": 1,
@@ -80799,6 +81519,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:cellar_sentry_cel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cellar_raider_cel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:wine_cask_archer_cel",
    "weight": 20,
    "minCount": 1,
@@ -80807,6 +81539,12 @@
   {
    "type": "stickman:wine_cask_shade_cel",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cellar_horror_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -80992,6 +81730,12 @@
   },
   {
    "type": "stickman:kannon_bd",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jizo_bd",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -81729,6 +82473,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:alley_sentry_cty",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:alley_raider_cty",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:rooftop_garden_archer_cty",
    "weight": 20,
    "minCount": 1,
@@ -81737,6 +82493,12 @@
   {
    "type": "stickman:rooftop_garden_shade_cty",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:alley_kingpin_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -81929,6 +82691,18 @@
   {
    "type": "stickman:kindaichi_kosuke_jlt",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:subway_sentry_urb",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:subway_raider_urb",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -85695,6 +86469,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:foggy_alley_sentry_vct",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:foggy_alley_raider_vct",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:clock_tower_archer_vct",
    "weight": 20,
    "minCount": 1,
@@ -86327,6 +87113,18 @@
   {
    "type": "stickman:kamaitachi_jp2",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:edo_alley_sentry_edo",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:edo_alley_raider_edo",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -87615,6 +88413,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:cartographer_vlg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:alchemist_apprentice_vlg",
    "weight": 15,
    "minCount": 1,
@@ -87975,6 +88779,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:subway_phantom_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:star_captain_sf",
    "weight": 20,
    "minCount": 1,
@@ -88175,6 +88985,18 @@
   {
    "type": "stickman:bone_dragon_und",
    "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:moon_base_sentry_spc",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:moon_base_raider_spc",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -88408,6 +89230,12 @@
   },
   {
    "type": "stickman:shadow_dragon_drg",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_dragon_drg",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -88919,6 +89747,12 @@
   {
    "type": "stickman:ghost_ship_captain_sky",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_miner_sky",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -90867,6 +91701,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:dwarf_hold_archer_rce",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dwarf_hold_shade_rce",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:mech_pilot_mch",
    "weight": 15,
    "minCount": 1,
@@ -91101,6 +91947,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:vault_dweller_pst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:mutant_brute_pst",
    "weight": 8,
    "minCount": 1,
@@ -91121,6 +91973,18 @@
   {
    "type": "stickman:steam_factory_raider_stm",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:neon_alley_archer_stm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:neon_alley_shade_stm",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -92103,6 +92967,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:dungeon_keeper_cst2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prisoner_cst2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:castle_cook_cst2",
    "weight": 20,
    "minCount": 1,
@@ -92297,6 +93173,24 @@
   {
    "type": "stickman:dungeon_demon_lord_dg",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_boss_ogre_dg",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_boss_chimera_dg",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_boss_cyclops_dg",
+   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -93831,6 +94725,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:gem_quartz_gm2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:metal_gold_mt",
    "weight": 8,
    "minCount": 1,
@@ -93975,8 +94875,26 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:crystal_cavern_sentry_gmf",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_cavern_raider_gmf",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:flower_field_shade_gmf",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_cavern_heart_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -94293,6 +95211,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:training_base_archer_acd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:training_base_shade_acd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:academy_library_archivist_boss",
    "weight": 2,
    "minCount": 1,
@@ -94493,6 +95423,18 @@
   {
    "type": "stickman:kaji_geo",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:northern_lights_sentry_nor",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:northern_lights_raider_nor",
+   "weight": 8,
    "minCount": 1,
    "maxCount": 1
   },
@@ -95085,6 +96027,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:secret_base_sentry_hro",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:secret_base_raider_hro",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:hp_leader_isk",
    "weight": 20,
    "minCount": 1,
@@ -95513,6 +96467,24 @@
   {
    "type": "stickman:ark_deck_raider_old",
    "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:promised_land_archer_old",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:promised_land_shade_old",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:promised_land_tyrant_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -97695,6 +98667,18 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:burrow_archer_ank",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burrow_shade_ank",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:animal_kingdom_beast_emperor_boss",
    "weight": 2,
    "minCount": 1,
@@ -97943,6 +98927,24 @@
   {
    "type": "stickman:wizard_academy_raider_mag",
    "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:guild_hall_cellar_archer_mag",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:guild_hall_cellar_shade_mag",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:guild_cellar_master_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -98415,6 +99417,36 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:graveyard_sentry_ghs",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:graveyard_raider_ghs",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_archer_ghs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_shade_ghs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crypt_ghost_lord_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:eustace_nrn",
    "weight": 20,
    "minCount": 1,
@@ -98747,6 +99779,24 @@
   {
    "type": "stickman:freak_show_cr2",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carnival_archer_fes",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carnival_shade_fes",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carnival_funhouse_king_boss",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -99615,6 +100665,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:subway_driver_trn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:station_ghost_trn",
    "weight": 15,
    "minCount": 1,
@@ -99742,6 +100798,12 @@
   },
   {
    "type": "stickman:ruin_golem_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crystal_dragon_bsx",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1

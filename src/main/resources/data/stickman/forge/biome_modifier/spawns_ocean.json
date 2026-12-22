@@ -3,12 +3,6 @@
  "biomes": "#minecraft:is_ocean",
  "spawners": [
   {
-   "type": "stickman:crystal",
-   "weight": 6,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sponge",
    "weight": 5,
    "minCount": 1,
@@ -35,12 +29,6 @@
   {
    "type": "stickman:ripple_monk",
    "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:quartz_channeler",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1485,24 +1473,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:crystal_sneak_mat",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_cavalry_mat",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_thrower_mat",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sebastian_crab_dsn",
    "weight": 20,
    "minCount": 1,
@@ -1881,18 +1851,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:crystal_cave_guide_cv",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_cave_lurker_cv",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:itsuki_kawasumi_shr",
    "weight": 20,
    "minCount": 1,
@@ -2117,36 +2075,6 @@
   {
    "type": "stickman:ami_kawashima_td",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:amethyst_sentinel_gem2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:amethyst_breaker_gem2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:citrine_spearman_gem2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:citrine_prowler_gem2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:amethyst_dragon_boss",
-   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2535,12 +2463,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:crystal_golem_elm",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:river_spirit_elm",
    "weight": 15,
    "minCount": 1,
@@ -2548,12 +2470,6 @@
   },
   {
    "type": "stickman:sea_dragon_drg",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_dragon_drg",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -2615,12 +2531,6 @@
   {
    "type": "stickman:mermaid_warrior_sky",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_miner_sky",
-   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2817,32 +2727,8 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:gem_quartz_gm2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:metal_mercury_mt",
    "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_cavern_sentry_gmf",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_cavern_raider_gmf",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_cavern_heart_boss",
-   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2873,12 +2759,6 @@
   {
    "type": "stickman:tokugawa_yoshinobu_jp3",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cave_crystal_bio",
-   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -3100,12 +2980,6 @@
   },
   {
    "type": "stickman:abyss_kraken_bsx",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crystal_dragon_bsx",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1

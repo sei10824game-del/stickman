@@ -267,6 +267,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:pasture_monk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:futaba_sakura",
    "weight": 15,
    "minCount": 1,
@@ -329,6 +335,12 @@
   {
    "type": "stickman:hawkweed_warlord",
    "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:meadow_monk",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -963,6 +975,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:yarrow_meadow_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:kaka_quill_archer",
    "weight": 20,
    "minCount": 1,
@@ -971,6 +989,12 @@
   {
    "type": "stickman:gorilla_grodd_dc",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yarrow_lea_healer",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1036,6 +1060,12 @@
   },
   {
    "type": "stickman:rikka_takarada_ic",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bakeapple_scrub_mage",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -1347,6 +1377,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:amakusa_sam",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:tachibana_ginchiyo_nioh",
    "weight": 20,
    "minCount": 1,
@@ -1469,6 +1505,18 @@
   {
    "type": "stickman:orchard_pest_farm",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:meadow_herbalist_farm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:meadow_witch_farm",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1630,6 +1678,12 @@
   },
   {
    "type": "stickman:momiji_ng",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ren_amaki_shr",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1

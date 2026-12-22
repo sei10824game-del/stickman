@@ -35,8 +35,8 @@ ELEM = [  # name, JA keys, EN keys, top, accent, hair
     ('thunder', ('雷', '電', '稲妻', 'サンダー'), ('thunder', 'lightning', 'electric', 'spark'), 'E8C21A', '3A3A8F', 'F6E27A'),
     ('wind', ('風', '嵐', '疾風'), ('wind', 'storm', 'gale', 'tempest', 'tornado'), '7FD3B4', 'E8FFF5', 'CFF5E6'),
     ('water', ('水', '海', '波', '潮', '湖', '滝', '雨', '川'), ('water', 'sea', 'ocean', 'tide', 'wave', 'lake', 'rain', 'river'), '2F7FC1', '8FD0F0', '3E6FB8'),
-    ('earth', ('岩', '石', '土', '山', '砂', '鉱', '地'), ('earth', 'stone', 'rock', 'mountain', 'sand', 'mineral', 'ground'), '8B6B3E', 'C9A66B', '6B4F2B'),
-    ('light', ('光', '聖', '陽', '天', '輝'), ('light', 'holy', 'sun', 'radiant', 'divine', 'celestial'), 'F1E9C6', 'F2C230', 'F2E6A0'),
+    ('earth', ('岩', '石', '土', '山', '砂', '鉱', '大地', '地震'), ('earth', 'stone', 'rock', 'mountain', 'sand', 'mineral', 'ground'), '8B6B3E', 'C9A66B', '6B4F2B'),
+    ('light', ('光', '聖', '陽', '天空', '輝'), ('light', 'holy', 'sun', 'radiant', 'divine', 'celestial'), 'F1E9C6', 'F2C230', 'F2E6A0'),
     ('dark', ('闇', '影', '暗', '夜', '亡', '呪', '死'), ('dark', 'shadow', 'night', 'curse', 'death', 'dead'), '2E2440', '8A4FD0', '4A3A6A'),
     ('poison', ('毒', '疫', '腐'), ('poison', 'venom', 'toxic', 'plague', 'rot'), '6C8E2B', 'A56BD0', '7B4FB0'),
     ('blood', ('血', '吸血'), ('blood', 'vampire'), '8E1B1B', 'D63A3A', '5A0F0F'),
@@ -46,7 +46,7 @@ ELEM = [  # name, JA keys, EN keys, top, accent, hair
 COLORS = [  # explicit colour words
     (('赤', '紅'), ('red', 'crimson', 'scarlet'), 'B83228'), (('青', '蒼'), ('blue',), '2A5CAA'), (('緑',), ('green',), '3E8E41'),
     (('黄',), ('yellow',), 'E0C030'), (('白',), ('white',), 'ECECEC'), (('黒',), ('black',), '222222'), (('紫',), ('purple', 'violet'), '7A3FA8'),
-    (('桃', 'ピンク'), ('pink',), 'E88FB4'), (('金',), ('golden', 'gold'), 'D9A82B'), (('橙',), ('orange',), 'E8791F'),
+    (('桃', 'ピンク'), ('pink',), 'E88FB4'), (('黄金', '金色', '金の'), ('golden', 'gold'), 'D9A82B'), (('橙',), ('orange',), 'E8791F'),
 ]
 # species: ja keys, en keys, skin, hair/fur, head, extra flags
 SPECIES = [
@@ -107,8 +107,9 @@ def detect(i, ja, en):
         if has(ja, *sp[1]) or has(en.lower(), *sp[2]): f['sp'] = sp; break
     for c in COLORS:
         if has(ja, *c[0]) or any(re.search(r'(?<![a-z])' + w + r'(?![a-z])', en.lower()) for w in c[1]): f['color'] = c[2]; break
+    ja_e = ja.replace('水晶', '').replace('路地', '').replace('火薬', '').replace('土産', '')
     for e in ELEM:
-        if has(ja, *e[1]) or has(en.lower(), *e[2]): f['elem'] = e; break
+        if has(ja_e, *e[1]) or has(en.lower(), *e[2]): f['elem'] = e; break
     core_ja, core_en = ja.split('の')[-1], ' '.join(en.split()[-2:])
     for src in ((core_ja, core_en), (ja, en)):
         f['roles'] = [r for r in ROLE if has(src[0], *r[1]) or has(src[1], *r[2])]
