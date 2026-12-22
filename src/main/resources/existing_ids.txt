@@ -8686,3 +8686,14 @@ onizuka_eikichi_gto
 kikuchi_yoshito_gto
 genji_takiya_crw
 bouya_serizawa_crw
+hatori_sohma_frb
+ayame_sohma_frb
+haru_sohma_frb
+kisa_sohma_frb
+kodachi_kuno_rnm
+bankotsu_iny
+kouga_iny
+rin_iny
+totosai_iny
+katsura_kogoro_bkm
+takasugi_shinsaku_bkm
