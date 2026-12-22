@@ -8573,3 +8573,5 @@ anivia_lol2
 tryndamere_lol2
 axe_dota
 lion_dota
+takao_kazunari_kbs
+oliver_aiku_blk
