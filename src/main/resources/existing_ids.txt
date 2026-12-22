@@ -8998,3 +8998,9 @@ cure_peach_pc
 cure_berry_pc
 cure_universe_pc
 kamen_rider_faiz_kr4
+kabaoku_apm
+sazae_san_szs
+tarao_cmk
+moomin_mmn
+little_my_mmn
+snufkin_mmn
