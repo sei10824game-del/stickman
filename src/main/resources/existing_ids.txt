@@ -9130,3 +9130,17 @@ njord_nrs
 skadi_nrs
 sif_nrs
 hel_nrs
+hathor_egy
+nephthys_egy
+ptah_egy
+lakshmi_ind
+agni_ind
+varuna_ind
+yama_ind
+garuda_ind
+nagaraja_ind
+queen_mother_chn
+guan_di_chn
+mazu_chn
+gong_gong_chn
+xingtian_chn
