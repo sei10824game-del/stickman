@@ -101449,6 +101449,234 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:class_rep_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gym_teacher_sch",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:principal_sch",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chemistry_teacher_sch",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nurse_office_sch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:librarian_sch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:club_captain_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cheer_leader_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:exchange_student_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:delinquent_sch",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:honor_student_sch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:art_club_sch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brass_band_sch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:archery_club_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kendo_club_sch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:night_guard_sch",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:knife_thrower_cir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:strongman_cir",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magician_cir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tightrope_cir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ferris_park",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:haunted_house_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mascot_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:roller_coaster_park",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ticket_taker_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:balloon_seller_park",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:popcorn_vendor_park",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mirror_maze_park",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shooting_gallery_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fortune_teller_park",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bumper_car_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:parade_dancer_park",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:stilt_walker_cir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:star_hill_sentry_cel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:star_hill_raider_cel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:glass_harbor_archer_cel",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:glass_harbor_shade_cel",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:star_hill_comet_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

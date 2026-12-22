@@ -3001,6 +3001,12 @@
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:water_slide_park",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

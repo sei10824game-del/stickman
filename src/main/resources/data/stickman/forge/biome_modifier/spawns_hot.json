@@ -2449,6 +2449,12 @@
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_eater_cir",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

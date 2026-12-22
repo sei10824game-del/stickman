@@ -2509,6 +2509,12 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:carousel_park",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

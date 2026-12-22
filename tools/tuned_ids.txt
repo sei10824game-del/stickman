@@ -651,6 +651,7 @@ archer_emiya_fate
 archer_gst
 archer_olympic_spt
 archer_ro
+archery_club_sch
 archidon
 archidon_sniper
 archie_pkmn
@@ -714,6 +715,7 @@ arrietty_gh
 arrietty_ghb
 arsene_lupin
 arsene_lupin_ph
+art_club_sch
 artanis_sc
 artanis_sc2
 artea_lufia
@@ -1035,6 +1037,7 @@ ball_walker_brawler
 ballistic_ap
 balloon_boy_fnaf
 balloon_gunner
+balloon_seller_park
 baloo_jb
 balor_clt
 balrog
@@ -1845,6 +1848,7 @@ brand_mage_c
 brand_tyrant
 brandistock_guard
 branwen_wls
+brass_band_sch
 brass_bannerman
 brass_beast_mch
 brass_crossbowman_m
@@ -2015,6 +2019,7 @@ bulwark
 bulwark_guard_o
 bumblebee
 bumblebee_tf
+bumper_car_park
 bumper_car_runner
 bune_goe
 bunker_pit_archer
@@ -2317,6 +2322,7 @@ carol_peletier_wd
 carousel_archer_fun
 carousel_cr2
 carousel_horror_boss
+carousel_park
 carousel_runner
 carousel_shade_fun
 carranger_ss
@@ -2573,6 +2579,7 @@ chat_monk
 chaucer_ct
 cheep_cheep
 cheep_cheep_mbm
+cheer_leader_sch
 cheerleader_spt
 cheetah_dc
 cheetah_runner_mm
@@ -2592,6 +2599,7 @@ chef_tempura_fd
 chef_tofu_fd
 chekov_st
 chell_pt
+chemistry_teacher_sch
 chen_ak
 chen_da_sh
 cheren
@@ -2864,6 +2872,7 @@ clash_prince
 clash_valkyrie
 clash_witch
 clash_wizard
+class_rep_sch
 claude_faustus_ksj
 claude_fe
 claude_kenny_so
@@ -2960,6 +2969,7 @@ clover_medic
 clow_reed_ccs
 clown_gst
 cloyster_pkmn
+club_captain_sch
 club_juggler_brawler
 clyde_nm
 clyde_us
@@ -3754,6 +3764,7 @@ deirdre_irl
 deis_bof
 dekisugi_dor
 delilah_bib
+delinquent_sch
 delirium_snd
 delita_ff_tactics
 delita_heiral_fft
@@ -4800,6 +4811,7 @@ ewe_sentinel
 ewer_oracle
 exaggeration_bomber
 excadrill_pkmn
+exchange_student_sch
 exclamation_bomber
 exdeath
 exdeath_ff5
@@ -4967,6 +4979,7 @@ fern_pit_archer
 fern_witch_flr
 fernbrake_hexer
 fernbrake_tyrant_boss
+ferris_park
 ferris_runner
 ferris_wheel_raider_fun
 ferris_wheel_sentry_fun
@@ -5028,6 +5041,7 @@ fir_greenwarden_o
 fir_shadeprowler_o
 fire_breather_cr2
 fire_eater_an
+fire_eater_cir
 fire_elemental_elm
 fire_emperor_bsx
 fire_giant
@@ -5249,6 +5263,7 @@ fortress_watchman_loc
 fortuna_rm2
 fortune_parlor_raider_div
 fortune_parlor_sentry_div
+fortune_teller_park
 fortune_teller_vlg
 forty_thieves_an
 forum_raider_ant
@@ -5849,6 +5864,8 @@ glass_artist_art2
 glass_craftsman_mat
 glass_crusher_mat
 glass_dancer
+glass_harbor_archer_cel
+glass_harbor_shade_cel
 glass_marble_curator_trk
 glass_marble_thief_trk
 glass_regent
@@ -6277,6 +6294,7 @@ gwynevere_ds
 gyaos_gmr
 gyarados
 gyebaek_kr
+gym_teacher_sch
 gymnast_spt
 gyokko_ds
 gyomei_himejima
@@ -6490,6 +6508,7 @@ hattori_masashige_th
 hatz_tog
 hau_pkmn
 haunted_house_archer_fn2
+haunted_house_park
 haunted_house_shade_fn2
 haunted_theater_raider_crc
 haunted_theater_sentry_crc
@@ -6895,6 +6914,7 @@ honey_smuggler_trade
 hong_gildong_kr
 hong_qigong_jy
 honoka_kosaka_ll
+honor_student_sch
 hooded_crow_raider
 hooded_flock_raider
 hook_archer
@@ -8119,6 +8139,7 @@ ken_masters_sf2
 ken_wakashimazu_ctb
 ken_washio_gcm
 kendama_brawler
+kendo_club_sch
 kendo_master_mar
 kendo_monk
 kendogarurumon_dg
@@ -8371,6 +8392,7 @@ klefki_pkmn
 klein_sao
 klug_puyo
 knapweed_howler
+knife_thrower_cir
 knight
 knight_castle_cst2
 knight_errant_rk
@@ -8970,6 +8992,7 @@ liara_tsoni
 liara_tsoni_me
 liara_tsoni_mef
 librarian_ma
+librarian_sch
 librarian_vlg
 library_brawler_loc
 library_censor_lib
@@ -9431,6 +9454,7 @@ maggot
 magic_trick_archer_shw
 magic_trick_shade_shw
 magical_girl_summoner
+magician_cir
 magikarp
 magikill
 magikoopa
@@ -9748,6 +9772,7 @@ masamichi_yaga_jjk
 masao_sato_cs
 masaomi_kida_drr
 masaru_kato_gnt
+mascot_park
 mascot_spt
 mash_brute
 mash_burnedead
@@ -10224,6 +10249,7 @@ mirror_dancer_hh
 mirror_gst
 mirror_knight
 mirror_layer_mage
+mirror_maze_park
 mirror_maze_phantom_boss
 mirror_maze_raider_fn2
 mirror_maze_sentry_fn2
@@ -10930,6 +10956,7 @@ night_bazaar_fortune_teller_town
 night_bazaar_hexer_town
 night_bazaar_kingpin_boss
 night_crawler_c
+night_guard_sch
 night_king
 night_king_got
 night_marchers_oc
@@ -11071,6 +11098,7 @@ nurikabe_gkr
 nuriko_fy
 nurse_joy_pt
 nurse_mod
+nurse_office_sch
 nutcracker_blt
 nutcracker_emperor_boss
 nutcracker_knight
@@ -11535,6 +11563,7 @@ paperfold_knight
 paptimus_scirocco
 papyrus
 papyrus_ut
+parade_dancer_park
 paraffin_fang_hound
 paraffin_wax_hound
 paragraph_mark_bomber
@@ -11990,6 +12019,7 @@ poo_earthbound
 poo_eb
 poochy_mario
 pooka_irl
+popcorn_vendor_park
 popeye
 popo_ice_climbers
 popp_dq
@@ -12070,6 +12100,7 @@ princess_leia
 princess_luna_mlp
 princess_pea_ft
 princess_peach
+principal_sch
 principality_ang
 prinny_dg
 prinny_dsg
@@ -12950,6 +12981,7 @@ roll_exe
 roll_megaman
 roll_mmx
 roll_rm
+roller_coaster_park
 roller_coaster_runner
 rollerblade_runner
 rollerskate_runner
@@ -14181,6 +14213,7 @@ shokuhou_misaki_toa
 shokupanman_ap
 shokupanman_apm
 shonen_brute
+shooting_gallery_park
 shooting_star_blaster
 short_round_ij
 shoto_todoroki
@@ -14934,6 +14967,9 @@ star_gemini_zd
 star_healer_cos
 star_herdsman_zd
 star_hill_archer_geo2
+star_hill_comet_boss
+star_hill_raider_cel
+star_hill_sentry_cel
 star_hill_skulker_geo2
 star_knight_cos
 star_knight_sky
@@ -15070,6 +15106,7 @@ stilgar_dsc
 stilicho_anc
 stilt_brawler
 stilt_juggler_brawler
+stilt_walker_cir
 stilt_walker_cr2
 sting_eucliffe_ft
 stingmon_dg
@@ -15134,6 +15171,7 @@ streamer_mod
 street_samurai_cyb
 street_vendor_fd
 striker_spt
+strongman_cir
 strongman_cr2
 student_gst
 student_mod
@@ -15909,6 +15947,7 @@ tiamat_fgo
 tiamat_mes
 tibby_rh
 ticket_ghost_trn
+ticket_taker_park
 tide
 tide_corsair_sea
 tide_cove_guardian_geo2
@@ -15951,6 +15990,7 @@ tiger_tamer_clan
 tiger_warlord_boss
 tigger
 tighnari
+tightrope_cir
 tightrope_cr2
 tigress
 tigress_dw
@@ -17081,6 +17121,7 @@ water_betony_healer
 water_elemental_elm
 water_mint_healer
 water_novice_mgc
+water_slide_park
 watercolor_mage
 watercolor_spitter
 waterfall_hermit_cv
