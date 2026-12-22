@@ -9627,3 +9627,16 @@ shiranui_kbk
 dojoji_noh
 hagoromo_noh
 aoi_no_ue_noh
+rene_belloq_ij
+mola_ram_ij
+short_round_ij
+alien_queen_aln
+skynet_trm
+ellie_sattler_jp
+john_hammond_jp
+t_rex_jp
+will_turner_potc
+elizabeth_swann_potc
+barbossa_potc
+davy_jones_potc
+tia_dalma_potc
