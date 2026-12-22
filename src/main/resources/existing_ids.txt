@@ -11717,3 +11717,11 @@ cixi_cn
 puyi_cn
 sun_yat_sen_cn
 lin_zexu_cn
+soga_umako_jp3
+nakatomi_kamatari_jp3
+prince_naka_jp3
+sakanoue_tamuramaro_jp3
+aterui_jp3
+oda_nobunaga_jp3
+tokugawa_yoshinobu_jp3
+nitobe_jp3
