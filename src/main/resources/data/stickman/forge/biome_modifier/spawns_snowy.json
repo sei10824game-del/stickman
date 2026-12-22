@@ -1027,6 +1027,12 @@
    "weight": 8,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:figure_skater_spt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

@@ -2995,6 +2995,12 @@
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:surfer_spt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

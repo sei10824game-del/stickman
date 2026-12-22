@@ -649,6 +649,7 @@ archer_athlete_mod
 archer_castle_cst2
 archer_emiya_fate
 archer_gst
+archer_olympic_spt
 archer_ro
 archidon
 archidon_sniper
@@ -1209,6 +1210,7 @@ basil_hawkins
 basil_hawkins_op2
 basil_omr
 basilisk_hp
+basketball_ace_spt
 bass_exe
 bass_megaman
 bassline_brute
@@ -1810,6 +1812,7 @@ bowser_jr_mk
 bowser_koopalings
 bowser_mb
 boxer_mod
+boxer_spt
 boxing_champ_mar
 boyakki_yat
 boysen_thicket_mage
@@ -2391,6 +2394,7 @@ catapult_cst2
 catbus
 catbus_gh
 catbus_ghb
+catcher_spt
 caterpillar_sage_ins2
 caterpillar_wl
 cathedral_gst
@@ -2457,6 +2461,7 @@ cementation_steel_tank
 cementation_tank
 cementite_tank
 censer_deacon
+center_spt
 centipede_lord_ins2
 centurion_mil
 ceramic_mystic_mat
@@ -2499,6 +2504,7 @@ chamber_val
 chameleon_spy_rep
 chamomile_cleric
 chamoro_dq6
+champion_spt
 chamuel_ang
 chandelure_pkmn
 chandra_nalaar_mtg
@@ -2567,6 +2573,7 @@ chat_monk
 chaucer_ct
 cheep_cheep
 cheep_cheep_mbm
+cheerleader_spt
 cheetah_dc
 cheetah_runner_mm
 cheetara_tc
@@ -2890,6 +2897,7 @@ cliff_monastery_abbot_boss
 cliff_monastery_archer_mon
 cliff_monastery_shade_mon
 cliffhanger_golem
+climber_spt
 clinic_archer_sch2
 clinic_shade_sch2
 clinker_brute
@@ -2956,6 +2964,7 @@ club_juggler_brawler
 clyde_nm
 clyde_us
 cnut_the_great_vik
+coach_spt
 coachman_trn
 coal_miner_mch
 coast_smuggler_pir
@@ -3435,6 +3444,7 @@ cure_white_pc
 cure_wing_pc
 cure_wonderful_pc
 cure_yell_pc
+curler_spt
 curlew_archer
 curlew_sandpiper_archer
 curry_panman_ap
@@ -3498,6 +3508,7 @@ cyborg_003_cb
 cyborg_009_cb
 cyborg_dc
 cycle_golem
+cyclist_road_spt
 cyclist_trn
 cyclone
 cyclone_emperor_boss
@@ -3922,6 +3933,7 @@ dither_assassin
 ditto
 div_e_sepid_prs
 diver_rb
+diver_spt
 divination_prof_ma
 divine_dragon_sek
 dixie_kong
@@ -4925,6 +4937,7 @@ fen_ranger
 fen_trap_archer
 fen_warlord
 fencer_mod
+fencer_spt
 fencing_master_mar
 fenfire_archer
 fenix_sc2
@@ -4983,6 +4996,7 @@ fight_arena_archer_mrt
 fight_arena_champion_boss
 fight_arena_shade_mrt
 fighter_master_gd
+figure_skater_spt
 fijian_warrior_oc
 filler_arc_knight
 film_reel_raider_flm
@@ -5958,6 +5972,7 @@ golem_dqm
 golem_of_prague_czc
 golem_pkmn
 golett_pkmn
+golfer_spt
 goliath_bib
 gollum
 gollum_lotr
@@ -6262,6 +6277,7 @@ gwynevere_ds
 gyaos_gmr
 gyarados
 gyebaek_kr
+gymnast_spt
 gyokko_ds
 gyomei_himejima
 gyomei_himejima_ds
@@ -7032,6 +7048,7 @@ huntsman_ft
 hurdle_cane_runner
 hurdle_hobby_runner
 hurdle_horse_runner
+hurdler_spt
 hurdy_gurdy_emperor_boss
 hurricane_ship_gunner
 hurricanger_ss
@@ -7488,6 +7505,7 @@ jasper_smasher_gem3
 jasper_su
 jatayu_ram
 javelin_azl
+javelin_spt
 javert_lit
 javier_escuella_rdr
 jax_briggs
@@ -7715,6 +7733,7 @@ judith_bib
 judith_tls
 judo_master_mar
 judoka_mod
+judoka_spt
 judy_acnh
 judy_alvarez
 judy_alvarez_cp
@@ -8065,6 +8084,7 @@ keening_tyrant
 keep_chaplain_cst
 keep_guard_o
 keep_sorcerer_cst
+keeper_spt
 kefka
 kefka_ff6
 kefla_db
@@ -9037,6 +9057,7 @@ lin_zexu_cn
 lina_inverse
 linda_belcher_bbg
 lineart_assassin
+linebacker_spt
 linebeck
 ling_heath_hexer
 ling_heath_tyrant_boss
@@ -9581,6 +9602,7 @@ maple_warlord
 maple_warrior_monk_flw
 mara_bud
 marat_eu
+marathoner_spt
 marax_goe
 marbas_goe
 marble_archon
@@ -9726,6 +9748,7 @@ masamichi_yaga_jjk
 masao_sato_cs
 masaomi_kida_drr
 masaru_kato_gnt
+mascot_spt
 mash_brute
 mash_burnedead
 mash_kyrielight
@@ -11850,6 +11873,7 @@ pitch_bomber_c
 pitch_fang_hound
 pitch_mage
 pitch_stalker
+pitcher_spt
 pitfall_archer
 pixel_archer_a
 pixel_art_knight
@@ -11907,6 +11931,7 @@ poison_ivy
 poison_ivy_dc
 poison_novice_mgc
 poison_queen_bsx
+pole_vaulter_spt
 police_officer_mod
 police_rb
 poliwrath_pkmn
@@ -12212,6 +12237,7 @@ quarry_medic_cave
 quarry_overseer_boss
 quarry_scout
 quarry_shade_hro
+quarterback_spt
 quartz_channeler
 quartz_cursecaller_s
 quartz_defender_gem4
@@ -12613,6 +12639,7 @@ reel_emperor
 reepicheep_nar
 reepicheep_nrn
 reeve_ff7
+referee_spt
 reference_mark_bomber
 refiner_glass_mage
 reg_mia
@@ -12951,6 +12978,7 @@ rook_flock_raider
 rook_murder_raider
 rook_raider
 rookery_summoner
+rookie_spt
 rooster_general_skb
 root_archer_flo
 root_gardener_flo
@@ -12996,6 +13024,7 @@ rowan_leafgunner_o
 rowan_mage
 rowan_sapphealer_o
 rowen_j_ilbert_txl
+rower_spt
 rowlet
 rowlet_pkmn
 roxas
@@ -14157,6 +14186,7 @@ short_round_ij
 shoto_todoroki
 shoto_todoroki_mha
 shotoku_taishi_hs
+shotput_spt
 shoutmon_dg
 shovel_knight
 shovel_knight_sk
@@ -14355,6 +14385,7 @@ skadi_ak
 skadi_nrs
 skald_vik
 skateboard_runner
+skater_spt
 skelator
 skeledirge_pkmn
 skeleton_ava
@@ -14369,6 +14400,7 @@ sketch_ninja
 sketch_summoner
 sketchbook_hero
 skewbald_knight
+skier_spt
 skinwalker_nat
 skips_rs2
 skrelp_pkmn
@@ -14456,6 +14488,7 @@ sloth_monk_mm
 slow_in_cleric
 slowbro_pkmn
 slug_alchemist_ins2
+slugger_spt
 sluice_gate_gunner
 sluice_raider
 sluice_summoner
@@ -14541,6 +14574,7 @@ snow_villiers_ff13
 snow_white
 snow_white_fy
 snow_wolf_rider_sky
+snowboarder_spt
 snowdrop_sentinel
 snowdrop_warlord
 snowfall_bowman_sea2
@@ -14815,6 +14849,7 @@ spring_tinker_mech
 spring_warden_sea2
 spring_weatherwitch_sea2
 springtrap_fnaf
+sprinter_spt
 sprite_flicker_assassin
 sprite_runner
 sprite_sheet_healer
@@ -14860,6 +14895,9 @@ stable_hexer_vil
 stable_nurse_vil
 stable_summoner
 staccato_knight
+stadium_phantom_boss
+stadium_raider_ath
+stadium_sentry_ath
 staff_master_wpn
 stag_beetle_ins2
 stag_brute_ani
@@ -15095,6 +15133,7 @@ streamer_ghost
 streamer_mod
 street_samurai_cyb
 street_vendor_fd
+striker_spt
 strongman_cr2
 student_gst
 student_mod
@@ -15258,6 +15297,7 @@ superman
 superman_dc
 supreme_kai_db
 supreme_leader_snoke
+surfer_spt
 surgeon_mod
 surtur_mc
 susan_pevensie_nrn
@@ -15301,7 +15341,9 @@ swan_quill_archer
 swarm_rb
 swat_member_mod
 sweeney_todd_ldn
+sweeper_spt
 swift_archer_o
+swimmer_spt
 swirlix_pkmn
 swiss_pikeman_mil
 sword_immortal_cx
@@ -15649,6 +15691,7 @@ tengen_uzui_ds
 tengri_mng
 tengu_ghost_jp2
 tengu_yk
+tennis_spt
 tentacle_alien_sf
 tentacruel
 tenten
@@ -16246,6 +16289,8 @@ traffic_cop_trn
 train_driver_trn
 training_base_archer_acd
 training_base_shade_acd
+training_camp_archer_ath
+training_camp_shade_ath
 training_yard_archer_trn
 training_yard_master_boss
 training_yard_shade_trn
@@ -16744,6 +16789,7 @@ vesper_cleric
 vesta_rm2
 vestal_dd
 vetala_in
+veteran_player_spt
 veteran_rk
 vexen
 vexen_kh
@@ -17327,6 +17373,7 @@ wrathnar
 wreck_diver_sea3
 wreck_it_ralph
 wren_archer
+wrestler_spt
 wrestling_champ_mar
 wretch_piper
 wrex_me
