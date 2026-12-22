@@ -9087,3 +9087,15 @@ porky_pig_lt
 jessie_ts
 fiona_sk
 tigress_kfp
+april_oneil_tmnt
+casey_jones_tmnt
+galvatron_tf
+she_ra_mtu
+battle_cat_mtu
+man_at_arms_mtu
+teela_mtu
+orko_mtu
+evil_lyn_mtu
+beast_man_mtu
+dream_snd
+death_snd
