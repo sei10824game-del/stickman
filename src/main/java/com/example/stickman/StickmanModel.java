@@ -18,8 +18,11 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
     private Appearance ap;
     /** true when a custom skin texture is bound: tint white and hide the procedural decor. */
     public boolean skinned;
-    private final java.util.Map<ModelPart, Integer> childColor = new java.util.HashMap<>();
-    private final java.util.Set<ModelPart> on = new java.util.HashSet<>();
+    private java.util.Map<ModelPart, Integer> childColor = new java.util.HashMap<>();
+    private java.util.Set<ModelPart> on = new java.util.HashSet<>();
+    /** per-type decor selection is built once; each frame only swaps references (no allocation, no locking) */
+    private record Look(Appearance ap, java.util.Set<ModelPart> on, java.util.Map<ModelPart, Integer> col) { }
+    private final java.util.Map<StickmanType, Look> lookProc = new java.util.IdentityHashMap<>(), lookSkin = new java.util.IdentityHashMap<>();
     private final java.util.Map<ModelPart, ModelPart[]> kids = new java.util.HashMap<>();
 
     public StickmanModel(ModelPart root) {
@@ -101,9 +104,15 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
 
     /** Applies the character's look: which decor parts show and which colour each pass uses. */
     private void look(StickmanEntity e) {
-        StickmanType k = e.kind;
+        var cache = skinned ? lookSkin : lookProc;
+        Look l = cache.get(e.kind);
+        if (l == null) { buildLook(e.kind); cache.put(e.kind, l = new Look(ap, on, childColor)); }
+        ap = l.ap; on = l.on; childColor = l.col;
+    }
+
+    private void buildLook(StickmanType k) {
         ap = Appearance.of(k);
-        on.clear(); childColor.clear();
+        on = new java.util.HashSet<>(); childColor = new java.util.HashMap<>();
         int metal = 0xC4CAD4, wood = 0x8B5A2B;
         sword.visible = k.weapon == Wpn.SWORD; spear.visible = k.weapon == Wpn.SPEAR;
         staff.visible = k.weapon == Wpn.STAFF; club.visible = k.weapon == Wpn.CLUB;
