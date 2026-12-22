@@ -195,7 +195,10 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         float t = this.attackTime;
         if (t > 0) {
             float sw = Mth.sin(Mth.sqrt(t) * Mth.PI);
-            switch (k.weapon) {
+            if (ranged) { // swing() fires with every shot: bow = release recoil, staff = forward flick
+                if (k.weapon == Wpn.BOW) { rArm.xRot = lArm.xRot = -1.45F + head.xRot; rArm.yRot = 0.2F + 0.7F * (1F - t); lArm.yRot = -0.2F; body.xRot -= sw * 0.25F; }
+                else { rArm.xRot = -2.3F + sw * 1.0F; rArm.zRot = 0.2F; lArm.xRot = -1.2F; body.xRot += sw * 0.25F; }
+            } else switch (k.weapon) {
                 case SPEAR -> { rArm.xRot = -1.45F - sw * 0.35F; lArm.xRot = -1.0F; rArm.zRot = 0; body.xRot += sw * 0.3F; body.yRot = -0.3F * sw; }
                 case STAFF -> { rArm.xRot = -1.3F; rArm.yRot = 1.1F - sw * 2.3F; rArm.zRot = 0.1F; body.yRot = -0.5F + sw * 1.0F; }
                 case NONE -> { rArm.xRot = -1.6F * sw; lArm.xRot = -1.6F * Mth.sin(t * Mth.TWO_PI) * 0.8F; rArm.zRot = 0.1F; lArm.zRot = -0.1F; body.yRot = Mth.sin(t * Mth.TWO_PI) * 0.3F; }
