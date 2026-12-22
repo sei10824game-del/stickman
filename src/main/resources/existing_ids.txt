@@ -8672,3 +8672,17 @@ neru_akita_vcl
 haku_yowane_vcl
 yuzuki_yukari_vcl
 kafu_vcl
+shin_hkn
+bat_hkn
+amiba_hkn
+kaioh_hkn
+hyoh_hkn
+jyuuza_hkn
+ryuken_hkn
+yuria_hkn
+carlos_rivera_asj
+jose_mendoza_asj
+onizuka_eikichi_gto
+kikuchi_yoshito_gto
+genji_takiya_crw
+bouya_serizawa_crw
