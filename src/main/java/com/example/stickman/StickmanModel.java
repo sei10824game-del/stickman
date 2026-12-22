@@ -13,7 +13,7 @@ import com.example.stickman.StickmanType.Wpn;
 public class StickmanModel extends EntityModel<StickmanEntity> {
     private final ModelPart head, body, rArm, lArm, rLeg, lLeg, sword, bow, spear, staff, club, shield;
     private final ModelPart eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony;
-    private final ModelPart hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout;
+    private final ModelPart hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout, hStraw, hCap, hGoggles;
     private final ModelPart cape, skirt, wingR, wingL, tail;
     private Appearance ap;
     /** true when a custom skin texture is bound: tint white and hide the procedural decor. */
@@ -32,9 +32,9 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         hairSpiky = head.getChild("hairSpiky"); hairTwin = head.getChild("hairTwin"); hairPony = head.getChild("hairPony");
         hWitch = head.getChild("hWitch"); hHelm = head.getChild("hHelm"); hCrown = head.getChild("hCrown"); hHorns = head.getChild("hHorns");
         hCat = head.getChild("hCat"); hRabbit = head.getChild("hRabbit"); hHalo = head.getChild("hHalo"); hHood = head.getChild("hHood"); hBand = head.getChild("hBand");
-        hElf = head.getChild("hElf"); hBear = head.getChild("hBear"); hAntenna = head.getChild("hAntenna"); hVisor = head.getChild("hVisor"); hSnout = head.getChild("hSnout");
+        hElf = head.getChild("hElf"); hBear = head.getChild("hBear"); hAntenna = head.getChild("hAntenna"); hVisor = head.getChild("hVisor"); hSnout = head.getChild("hSnout"); hStraw = head.getChild("hStraw"); hCap = head.getChild("hCap"); hGoggles = head.getChild("hGoggles");
         cape = body.getChild("cape"); skirt = body.getChild("skirt"); wingR = body.getChild("wingR"); wingL = body.getChild("wingL"); tail = body.getChild("tail");
-        kids.put(head, new ModelPart[]{eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony, hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout});
+        kids.put(head, new ModelPart[]{eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony, hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout, hStraw, hCap, hGoggles});
         kids.put(body, new ModelPart[]{cape, skirt, wingR, wingL, tail});
         kids.put(rArm, new ModelPart[]{sword, spear, staff, club});
         kids.put(lArm, new ModelPart[]{bow, shield});
@@ -79,6 +79,9 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         head.addOrReplaceChild("hAntenna", cb().addBox(-3F, -13F, -3F, 1, 5, 1).addBox(2F, -13F, -3F, 1, 5, 1).addBox(-3.5F, -14F, -3.5F, 2, 2, 2).addBox(1.5F, -14F, -3.5F, 2, 2, 2), PartPose.ZERO);
         head.addOrReplaceChild("hVisor", cb().addBox(-4.6F, -5.5F, -4.8F, 9.2F, 2.5F, 1).addBox(4F, -12F, 0F, 1, 4, 1).addBox(3.5F, -13.5F, -0.5F, 2, 2, 2), PartPose.ZERO);
         head.addOrReplaceChild("hSnout", cb().addBox(-2F, -3F, -6.5F, 4, 3, 2.5F).addBox(-1F, -3.8F, -7F, 2, 1.2F, 1), PartPose.ZERO);
+        head.addOrReplaceChild("hStraw", cb().addBox(-8F, -9F, -8F, 16, 1, 16).addBox(-4.5F, -12F, -4.5F, 9, 3, 9), PartPose.ZERO);
+        head.addOrReplaceChild("hCap", cb().addBox(-4.6F, -10F, -4.6F, 9.2F, 3, 9.2F).addBox(-4F, -8.2F, -8.5F, 8, 1, 4), PartPose.ZERO);
+        head.addOrReplaceChild("hGoggles", cb().addBox(-4.6F, -9F, -4.6F, 9.2F, 1, 9.2F).addBox(-4F, -8.5F, -5.4F, 3, 3, 1.5F).addBox(1F, -8.5F, -5.4F, 3, 3, 1.5F), PartPose.ZERO);
         // body extras
         body.addOrReplaceChild("cape", cb().addBox(-4F, 0.5F, 0F, 8, 17, 1), PartPose.offset(0, 0, 2.2F));
         body.addOrReplaceChild("skirt", cb().addBox(-5F, 9F, -3F, 10, 6, 6), PartPose.ZERO);
@@ -121,6 +124,7 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         switch (ap.head) {
             case WITCH -> add(hWitch, ap.accent); case HELM -> add(hHelm, 0xB8BEC8); case CROWN -> add(hCrown, 0xF2C230);
             case HORNS -> add(hHorns, 0xE8E0D0); case CAT -> add(hCat, ap.hair); case RABBIT -> add(hRabbit, ap.hair);
+            case STRAW -> add(hStraw, ap.accent); case CAP -> add(hCap, ap.accent); case GOGGLES -> add(hGoggles, ap.accent);
             case ELF -> add(hElf, ap.skin); case BEAR -> add(hBear, ap.hair); case ANTENNA -> add(hAntenna, ap.accent);
             case VISOR -> add(hVisor, 0x3FD0E0); case SNOUT -> add(hSnout, Appearance.shade(ap.skin, 0.85F));
             case HALO -> add(hHalo, 0xFFE680); case HOOD -> add(hHood, ap.bottom); case BAND -> add(hBand, ap.accent); default -> { }
@@ -165,7 +169,9 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         rArm.yRot = lArm.yRot = 0;
 
         if (aggro) { // combat stance
-            if (ranged) {
+            if (ranged && k.weapon == Wpn.STAFF) {
+                rArm.xRot = -2.3F + Mth.sin(age * 0.2F) * 0.08F; rArm.zRot = 0.2F; lArm.xRot = -1.2F; lArm.zRot = -0.1F; lArm.yRot = -0.3F;
+            } else if (ranged) {
                 rArm.xRot = lArm.xRot = -Mth.HALF_PI + head.xRot;
                 rArm.yRot = k.weapon == Wpn.BOW ? 0.6F : 0; lArm.yRot = k.weapon == Wpn.BOW ? -0.2F : 0;
                 rArm.zRot = lArm.zRot = 0;

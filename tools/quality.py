@@ -89,6 +89,9 @@ ROLE = [  # name, ja, en, head, flags(+/-), hair override
     ('brute', ('暴れ者', '襲撃者', '略奪', '破壊', '荒', '蛮', '重戦', '砕き', '剣闘'), ('raider', 'brute', 'berserk', 'marauder', 'gladiator', 'smasher'), 'BAND', 'sleeves-', 'SPIKY'),
     ('runner', ('走者', '決闘', '剣豪', '侍', '剣士', '競技'), ('runner', 'duelist', 'samurai', 'swordsman'), 'BAND', 'sleeves', None),
     ('maid', ('メイド', '給仕', '姫', '令嬢'), ('maid', 'princess', 'lady'), 'BAND', 'skirt', 'LONG'),
+    ('farmer', ('農', '漁', '船頭', '筏', '麦わら'), ('farmer', 'fisher', 'raft', 'straw', 'boatman'), 'STRAW', 'sleeves', None),
+    ('engineer', ('技師', '整備', '工兵', '工', '鍛冶', '機関士'), ('engineer', 'mechanic', 'smith', 'driver', 'miner'), 'GOGGLES', 'sleeves', None),
+    ('courier', ('配達', '車掌', '運転', '御者', '船長', '水兵', '警官', '探検', '飛行'), ('postman', 'conductor', 'coachman', 'captain', 'sailor', 'officer', 'pilot', 'explorer'), 'CAP', 'sleeves', None),
     ('bard', ('笛吹き', '吟遊', '楽', '歌'), ('piper', 'bard', 'musician', 'singer'), 'BAND', 'sleeves', None),
 ]
 

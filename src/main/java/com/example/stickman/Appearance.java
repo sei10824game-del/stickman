@@ -9,7 +9,7 @@ import java.util.Map;
 /** Per-character look. Explicit rows in appearance.txt win; anything missing is derived from id keywords, archetype and a stable hash. */
 public final class Appearance {
     public enum Hair { BALD, SHORT, LONG, SPIKY, TWIN, PONY }
-    public enum Head { NONE, WITCH, HELM, CROWN, HORNS, CAT, RABBIT, HALO, HOOD, BAND, ELF, BEAR, ANTENNA, VISOR, SNOUT }
+    public enum Head { NONE, WITCH, HELM, CROWN, HORNS, CAT, RABBIT, HALO, HOOD, BAND, ELF, BEAR, ANTENNA, VISOR, SNOUT, STRAW, CAP, GOGGLES }
 
     public int skin, hair, top, bottom, accent;
     public Hair hairStyle;
