@@ -8579,3 +8579,17 @@ suki_atla
 runaan_tdp
 soren_tdp
 claudia_tdp
+jean_valjean_lit
+javert_lit
+edmond_dantes_lit
+dartagnan_lit
+athos_lit
+porthos_lit
+aramis_lit
+cardinal_richelieu_lit
+milady_de_winter_lit
+friar_tuck_lit
+captain_ahab_lit
+long_john_silver_lit
+mad_hatter_lit
+scarecrow_oz_lit
