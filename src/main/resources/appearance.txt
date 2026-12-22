@@ -35,3 +35,9 @@ shulk_xc|FAD7B8|D8B45A|SHORT|B5452D|3E3E3E|-|BAND|sleeves
 melia_xc|FAD7B8|D8B45A|LONG|4FA35B|4FA35B|F2C230|CROWN|skirt,sleeves
 pyra_xc2|FAD7B8|B5452D|PONY|B5452D|B5452D|-|NONE|skirt,sleeves
 mythra_xc2|FAD7B8|D8B45A|PONY|EDEDED|EDEDED|-|NONE|skirt,sleeves
+louise_vallire_znt|FAD7B8|E88FB4|LONG|E8E8F0|2B2B2B|B5452D|NONE|cape,skirt,sleeves
+rias_gremory_dxd|FAD7B8|B5452D|LONG|E8E8F0|B5452D|-|NONE|skirt,sleeves
+koneko_toujou_dxd|FAD7B8|EDEDED|SHORT|E8E8F0|2B2B2B|-|CAT|tail,skirt,sleeves
+moka_akashiya_rsv|FAD7B8|E88FB4|LONG|E8E8F0|B5452D|-|NONE|skirt,sleeves
+yukina_himeragi_stb|FAD7B8|2B2118|PONY|E8E8F0|2B2B2B|-|NONE|skirt,sleeves
+chitoge_kirisaki_nsk|FAD7B8|D8B45A|LONG|E8E8F0|2B2B2B|-|BAND|skirt,sleeves
