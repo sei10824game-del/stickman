@@ -1,0 +1,2586 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#minecraft:is_forest",
+ "spawners": [
+  {
+   "type": "stickman:abyssalstick",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:echo_duelist",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_guard",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ironwood_champion",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sage_of_roots",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:canopy_leaper",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sorrel_ranger",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:thyme_herbalist",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charcoal_witch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:linden_sentry",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_slinger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:monkey_d_luffy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rukia_kuchiki",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:byakuya_kuchiki",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kenpachi_zaraki",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saruman",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sakura_kinomoto",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kaguya",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:unohana",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sasaki_kojiro",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sakuragi_hanamichi",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kyo_kusanagi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ip_man",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ridge_skyrider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:plume_duelist",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:clover_medic",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gloomcap_shaman",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:motoko_kusanagi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:makoto_naegi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:raidou_kuzunoha",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quill_scribe_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:splinter_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:godrick",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_man",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:suzaku_kururugi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kanao_tsuyuri",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hanami_jjk",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nezu_mha",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:konohamaru",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hiruzen_sarutobi",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lumber_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charcoal_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:garp_op",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:borsalino_kizaru",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saisyu_kusanagi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kaedehara_kazuha",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:futaba_sakura",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bluebell_ranger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:itsuki_koizumi",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:laurel_sentinel",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:laurel_warlord",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shinra_kusakabe",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ken_kaneki",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_monk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rush_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hawkweed_sentinel",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hawkweed_warlord",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:coppice_ranger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:loft_summoner",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rhythm_heaven_monkey",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:judy_acnh",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:grove_monk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:holt_ranger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rocking_horse_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:monkey_fist",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kyo_sohma",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yuki_sohma",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shigure_sohma",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:akito_sohma",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:koyomi_araragi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rikka_takanashi",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chika_fujiwara",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rush_candle_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:asuma_sarutobi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_monk_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:weald_ranger",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rillaboom_pkmn",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wooden_doll_knight",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carousel_runner",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charcoal_ninja",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:suzaku_kururugi_cg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ken_kaneki_tg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rocking_horse_knight",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rocking_horse_emperor_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kazuha_gi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:goose_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taiju_ds",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:reed_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aoshi_shinomori_rk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:assassin_sasaki_fate",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swan_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:makoto_kino_sm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sayaka_miki_pmm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sakura_kinomoto_ccs",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:heron_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crane_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ibis_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:futaba_sakura_p5",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dwale_stalker",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spoonbill_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:naegi_makoto_dr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_sage_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flamingo_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saruman_lotr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_sandpiper_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pelican_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ostrich_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hobbyhorse_derby_runner",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:toy_xylophone_knight",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:emu_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:xylophone_emperor_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutobi_sasuke_sb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cassowary_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rhea_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rukia_kuchiki_bl",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:byakuya_kuchiki_bl",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kenpachi_zaraki_bl",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kaguya_otsutsuki_nr",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:luffy_op",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_fat_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kiwi_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kakyoin_jj",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shinra_kusakabe_ff",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_lard_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hurdle_horse_runner",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:moa_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sakuragi_hanamichi_sd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:akagi_takenori_sd",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sasaki_kojiro_vb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:curlew_sandpiper_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_suet_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:takahe_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_dripping_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kakapo_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:maki_nishikino_ll",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_droplet_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hobbyhorse_hurdle_runner",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:weka_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_beading_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kea_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:clary_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sagebrush_steppe_howler",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_dew_hound",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:toy_psaltery_knight",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kokako_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:psaltery_emperor_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sagebrush_prairie_howler",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flower_stick_juggler_brawler",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:huia_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:motoko_kusanagi_gis",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:clary_hedge_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:stitchbird_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lacquer_sap_spitter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tui_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lac_resin_spitter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bellbird_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:passimian_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:grookey_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_betony_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:damar_resin_spitter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saddleback_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_man_rm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tieke_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hihi_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:torrent_er",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pukeko_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crow_hustings_crate_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:takahe_chick_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:julius_caesar_hs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kusunoki_masashige_hs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:list_of_woodcuts_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kereru_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kaka_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gorilla_grodd_dc",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kokako_chick_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:list_of_woodblocks_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:korimako_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tieke_chick_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:styrax_spitter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:korimako_chick_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crow_hustings_hay_wain_raider",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hihi_chick_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yarrow_orchard_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:korimako_fledgling_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rikka_takarada_ic",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:korimako_nestling_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kizaru_op",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:peregrine_block_lancer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tui_nestling_quill_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shuhei_hisagi_bl",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:momo_hinamori_bl",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:unohana_retsu_bl",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:konohamaru_nr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:asuma_sarutobi_nr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hiruzen_sarutobi_nr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ash_rootbrute_o",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_barkarcher_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cedar_sapphealer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elder_leafgunner_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hazel_barkarcher_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ivy_leafgunner_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ivy_sapphealer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:juniper_rootbrute_o",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:larch_barkarcher_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:maple_sapphealer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nettle_rootbrute_o",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nettle_branchpuppeteer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:oak_leafgunner_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quince_barkarcher_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rowan_leafgunner_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rowan_sapphealer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spruce_rootbrute_o",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:thorn_barkarcher_o",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:willow_sapphealer_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yew_rootbrute_o",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kanao_tsuyuri_ds",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mashirao_ojiro_mha",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:toru_hagakure_mha",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutobi_ayame_gt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_man_mmx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prairie_ranger_ter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prairie_raider_ter",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prairie_witch_ter",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pollen_creeper_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pollen_knight_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pollen_archer_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:root_gardener_flo",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:root_archer_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:root_thrasher_flo",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:petal_defender_flo",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:petal_thrasher_flo",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sap_archer_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sap_creeper_flo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sap_gardener_flo",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:petal_empress_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kyo_kusanagi_kof",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tachibana_ginchiyo_nioh",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:guardian_ape_sek",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wooden_thrower_mat",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wooden_sneak_mat",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wooden_craftsman_mat",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mei_kusakabe_ghb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:satsuki_kusakabe_ghb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:autumn_herbalist_sea2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:typhoon_herbalist_sea2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taiju_oki_drs",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ritsuko_akagi_eva",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sayaka_miki_mmm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rika_furude_hig",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kotetsu_kaburagi_tnb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:herbalism_warlock_craft",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:herbalism_healer_craft",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:caesar_fo",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quill_illuminator_art2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quill_vandal_art2",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tyson_granger_bey",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_tender_farm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_pest_farm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beehive_herbalist_farm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shinra_ffs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wraithwood_exorcist_grv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wraithwood_banshee_grv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kyoka_izumi_bsd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yuki_sohma_fb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kyo_sohma_fb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shigure_sohma_fb",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:akito_sohma_fb",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:haru_sohma_fb",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ironwood_warden_for",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ironwood_axeman_for",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ashgrove_druid_for",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ashgrove_witch_for",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elm_hollow_druid_for",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_glade_warden_for",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_glade_axeman_for",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ironwood_treant_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hanawa_cm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dekisugi_dor",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vanilla_courier_trade",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vanilla_collector_trade",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rooftop_bouncer_town",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rooftop_messenger_town",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shiho_hinomori_pjs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nene_kusanagi_pjs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:momiji_ng",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:miki_chh",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aoki_masaru_hip",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kimura_tatsuya_hip",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taki_tachibana_msk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hodaka_morishima_msk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:souta_munakata_msk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hana_ookami_hsd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tin_man_ph",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ironbark_vanguard_clan2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taiga_skulker_land",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:taiga_skirmisher_land",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hua_rong_wm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nezu_jinpachi_sn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mori_ranmaru_th",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kiso_yoshinaka_th",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kusunoki_masashige_th",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ibaraki_doji_yk",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kodama_yk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cypress_herbalist_flr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fern_herbalist_flr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:oreki_houtarou_hy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ibara_mayaka_hy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:itsuki_koizumi_hr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ononoki_yotsugi_mnt",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shichika_yasuri_ktg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:akiha_tohno_tsk",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nagisa_hazuki_fre",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:citadel_gate_hedge_healer_fk",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:barrow_hedge_healer_fk",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quill_forger_lib",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hiroshi_tachibana_kr1",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hinata_hideki_ab",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kakine_teitoku_toa",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_gardener_grv",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orchard_poacher_grv",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mushroom_grove_poacher_grv",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mushroom_grove_gardener_grv",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cave_pool_herbalist_grv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mushroom_grove_sovereign_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hatori_sohma_frb",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ayame_sohma_frb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:haru_sohma_frb",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kisa_sohma_frb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:erika_chiba_mhk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kiba_yuuto_dxd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chiho_sasaki_hmd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:marika_tachibana_nsk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pine_needle_ranger_frs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pine_needle_trapper_frs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dew_treewarden_frs",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sap_trapper_frs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sap_ranger_frs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:root_logger_frs",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:root_treewarden_frs",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:seedling_blighter_frs",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:seedling_dryad_healer_frs",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:canopy_ranger_frs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hollow_log_treewarden_frs",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hollow_log_logger_frs",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hollow_log_horror_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hua_manlou_gl",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:steppe_sentry_stp",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:steppe_raider_stp",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:steppe_khan_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hay_loft_sentry_brn",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hay_loft_raider_brn",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutahiko_jp",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:attic_archer_att",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:attic_horror_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kido_takayoshi_mj",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kiso_yoshinaka_hk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carousel_archer_fun",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carousel_horror_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mahakasyapa_bud",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kazuki_sorimachi_ctb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hanako_san_ul",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:skunk_ape_uma",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_ruins_archer_rn2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_ruins_shade_rn2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_ruins_idol_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sargon_mes",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:oiran_jp2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ittan_momen_jp2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tachibana_muneshige_sg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:woodcutter_vlg",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:herbalist_vlg",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:witch_villager_vlg",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_golem_elm",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:forest_spirit_elm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dryad_elm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fungus_man_elm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ancient_grove_archer_spr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ancient_grove_shade_spr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ancient_grove_guardian_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beast_monkey_anm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beast_gorilla_anm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:huntsman_ft",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sleeping_beauty_ft",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jack_beanstalk_ft",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:giant_beanstalk_ft",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mushroom_witch_sky",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flower_fairy_sky",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mokele_hunter_af",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:savanna_village_archer_trp",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:savanna_village_beast_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wood_elf_ranger_rc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elven_forest_sentry_rce",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elven_forest_raider_rce",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:trilobite_knight_tr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:konohanasakuya_kj",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutahiko_kj",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:zodiac_monkey_zd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elem_wood_zd",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:toy_block_golem_gm",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flower_field_archer_gmf",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_forest_archer_nor",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_forest_shade_nor",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:birch_forest_elder_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:steppe_yurt_sentry_stp",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:steppe_yurt_raider_stp",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prairie_archer_fnt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:prairie_stampede_king_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:julius_caesar_anc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_tiger_bio",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_ape_bio",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_shaman_bio",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_blowgun_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_leopard_bio",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cave_mushroom_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gorilla_chief_mm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:monkey_king_mm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orangutan_sage_mm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:herbology_prof_ma",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gamekeeper_ma",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flying_monkey_oz",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wardrobe_forest_sentry_chl",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wardrobe_forest_raider_chl",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hanami_spirit_hd2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:carousel_cr2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:monkey_style_mar",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nature_novice_mgc",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nature_adept_mgc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:nature_arch_mgc",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:forest_lord_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_king_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

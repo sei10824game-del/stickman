@@ -1,0 +1,2544 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#forge:is_hot/overworld",
+ "spawners": [
+  {
+   "type": "stickman:sandwraith",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fortifier",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firework",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firebreather",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sparkler",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sanctifier",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:emberwalker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:campfireman",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:embercoat",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blazemantle",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:embertreader",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blazebreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:embersnuffer",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blazebow",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blazeblaster",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wildfirepriest",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_skirmisher",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_monk",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_bruiser",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_oracle",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wildfire_dancer",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_runner",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:scorch_raider",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_priest",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper_acolyte",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_scout",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:trick_lantern",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_sentinel",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_colossus",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tinder_imp",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:razor_wisp",
+   "weight": 7,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beacon_archer",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_cultist",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gravel_marauder",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper_slinger",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_giant",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_dead",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_ava",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charizard",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orochimaru",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shoto_todoroki",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:roy_fe",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mugman",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:solid_snake",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:liquid_snake",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charmander",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sasori",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kagami_taiga",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:heavy_tf2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyro_tf2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mai_shiranui",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ozai",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:starfire",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper_valorant",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wisp_thief",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gravel_titan",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_juggler",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_oracle",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:claude_fe",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:robin_fe",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_whelp",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fenfire_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_duke",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_piranha",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_man",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:espio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vector_croc",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_cat",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_cleric",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_cutlass",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beacon_scribe",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandbar_lancer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_hexer_c",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crocodile_op",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firebrand",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sparkle_hsr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lizard_marvel",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brazier_mage",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fuse_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_cleric_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beacon_summoner",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_mage_o",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:powder_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyro_effects_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cask_bomber_c",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tinder_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pitch_bomber_c",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_mage_o2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gradius_vic_viper",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fuse_brute_c",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:powder_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:karen_araragi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tsukihi_araragi",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flask_bomber_c",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magmar_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hanabi_bomber",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dust_devil_ninja",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:talonflame_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beacon_priest",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_sentry",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gravel_brute",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_king_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_cat_sonic",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:haze_ninja",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mugman_cup",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ozai_atla",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quicksand_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flash_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fuse_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:powder_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:candle_flame_cleric",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_trap_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tinder_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_pit_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:quick_match_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rei_hino_sm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:solid_snake_mgs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:liquid_snake_mgs",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bangle_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firebird_slav",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_lightning_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:orochimaru_nr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:shoto_todoroki_mha",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rushlight_lamp_cleric",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bolide_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bolide_flare_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_flare_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinnabar_ninja",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_mc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:barren_gravel_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_burst_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vermilion_cinnabar_ninja",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_scatter_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_shower_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:misa_amane_dn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_days_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_spatter_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rush_taper_flame_cleric",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:starfire_tt",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_week_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:barren_shingle_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_sprinkle_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rush_taper_candle_cleric",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_fast_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:barren_gravel_bed_brute",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_drizzle_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:silicobra_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_vigil_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_mist_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_man_rm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vic_viper_gd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_fielding_sr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ordination_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_haze_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper_val",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_consecration_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_vapor_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_dedication_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_steam_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cactuar_ffm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_benediction_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_cloud_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_oblation_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sagebrush_arroyo_howler",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_plume_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lizard_mc",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_votive_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_column_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:starfire_dc",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_thanksgiving_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_pillar_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_pentecost_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_tower_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kagami_taiga_kb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hinomaru_ushio_hs",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_whitsun_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_spire_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_trinity_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_steeple_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_corpus_christi_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_belfry_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ascension_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_minaret_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_lent_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_campanile_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_advent_deacon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireball_pagoda_blaster",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sasori_nr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_crusher_s",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_chiseler_s",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rikido_sato_mha",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kagami_kb",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstone_stalker_st",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstone_paladin_st",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstone_slinger_st",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_shaman_st",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_caster_st",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flint_paladin_st",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_man_mmx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_sth",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:espio_sth",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vector_sth",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_warden_vol",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_scorcher_vol",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_warlock_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_forgehand_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_priest_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_warlock_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_cavalier_vol",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ash_forgehand_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:caldera_forgehand_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_cavalier_vol",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_priest_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blaze_skulker_vol",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_warden_vol",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_scorcher_vol",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_warlock_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:smolder_forgehand_vol",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_titan_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pyre_king_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_shieldmaiden_ter",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_prowler_ter",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_smithy_ter",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_sultan_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:thorn_wyrm_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mugman_ch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burning_necromancer_adj",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burning_vanguard_adj",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burning_cleric_adj",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burning_tyrant_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mai_shiranui_kof",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burnt_bulwark_trb",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burnt_smasher_trb",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:burnt_sorcerer_trb",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:copperhead_guard_clan",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:copperhead_mauler_clan",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:copperhead_hexer_clan",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_stalker_clan",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_rider_clan",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_hunter_clan",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_queen_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flame_princess_at",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_miner_cave",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_medic_cave",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gravel_hexer_cave",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gravel_driller_cave",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_colossus_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sapphire_tzk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:phoenix_tzk",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:solid_snake_mgs2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:liquid_snake_mgs2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hourglass_astrologer_tool",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hourglass_doctor_tool",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hourglass_reaper_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:watchfire_medic_port",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:watchfire_siren_port",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gouenji_shuuya_ie",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_vale_guardian_geo2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_vale_raider_geo2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snake_eyes_gij",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cobra_commander_gij",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sunakake_babaa_gkr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sugar_apothecary_trade",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sugar_poisoner_trade",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wildfire_seer_wx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wildfire_stormcaster_wx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstorm_stormcaster_wx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstorm_seer_wx",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wildfire_tyrant_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_tube_shaman_cv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_tube_hermit_cv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_tube_dragon_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lizard_priest_gbs",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kid_cobra_arms",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ward_el",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ravager_el",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_oracle_el",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_conjurer_el",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rainbow_serpent_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:emberglade_windrunner_clan2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:emberglade_warbringer_clan2",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:emberglade_wyrm_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firebird_slv",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_defender_land",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_marauder_land",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_tyrant_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:inferno_raider_rift",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:inferno_bulwark_rift",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:inferno_colossus_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kasha_yk",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yamata_no_orochi_yk",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tongs_saboteur_smy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tongs_slinger_smy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandworm_dsc",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jiyan_ww2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dust_storm_weaver_wx2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dust_storm_shaman_wx2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cobra_space_cbr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bellows_tender_smt",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chisel_tender_smt",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandbar_siren_cst2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandbar_mender_cst2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kanzaki_kaori_toa",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_shapeshifter_ani",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_beastmender_ani",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:serpent_matriarch_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_warder_vol2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cinder_scavenger_vol2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:soot_pyromancer_vol2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_scavenger_vol2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_warder_vol2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:obsidian_pyromancer_vol2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pumice_warder_vol2",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:pumice_scavenger_vol2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_guide_dsr",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_grave_robber_dsr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstorm_pass_water_bearer_dsr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandstorm_pass_sand_mage_dsr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bone_field_sand_mage_dsr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ryu_bof",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:delta_serpent_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brazier_archer_fir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brazier_shade_fir",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:brazier_warlord_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lantern_light_sentry_lgt",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lantern_light_raider_lgt",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:rainbow_serpent_abo",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:will_o_wisp_eur",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandcastle_sentry_bch",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sandcastle_raider_bch",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dojoji_noh",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bonfire_sentry_sls",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bonfire_raider_sls",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_tomb_archer_dst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_tomb_shade_dst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_tomb_pharaoh_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:the_snake_lp_fr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fjord_sea_serpent_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kitsune_bi_jp2",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:huyan_zhuo_sh",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jiao_ting_sh",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_elemental_elm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_golem_elm",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_golem_elm",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_giant_elm",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:will_o_wisp_elm",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hydra_five_drg",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_rim_archer_dgn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_rim_shade_dgn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_rim_wyrm_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beast_snake_anm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beast_lizard_anm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:beast_croc_anm",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sand_dancer_sky",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dune_stalker_sky",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_priest_sky",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_nomad_an",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:camel_rider_an",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snake_charmer_an",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_eater_an",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flamenco_dancer_sa",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:genasi_fire_rc",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lizardfolk_hunter_rc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:eurypterid_tr",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:giant_scorpion_tr",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:izumo_shrine_serpent_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_lizard_knight_dg",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dungeon_boss_hydra_dg",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:zodiac_snake_zd",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elem_fire_zd",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gem_sapphire_gm2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lotus_pond_naga_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tk_kaiju_fire_tk",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swamp_lizard_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swamp_wisp_bio",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swamp_croc_bio",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_scorpion_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_mummy_bio",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_sandworm_bio",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_djinn_bio",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_bandit_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_cactus_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:jungle_snake_bio",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_imp_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_golem_bio",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_phoenix_bio",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_smith_bio",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_cultist_bio",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_cave_archer_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_cave_shade_bio",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lava_cave_overlord_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sea_snake_sea3",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:scorpion_king_ins2",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:cobra_priest_rep",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:viper_assassin_rep",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:python_wrestler_rep",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:chameleon_spy_rep",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:iguana_shaman_rep",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:komodo_hunter_rep",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:croc_warlord_rep",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:camel_nomad_mm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mongoose_hunter_mm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:firewall_rb",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:crocodile_pp",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fireworks_hd2",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_breather_cr2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snake_style_mar",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_novice_mgc",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_adept_mgc",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_arch_mgc",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:camel_driver_trn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fire_emperor_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ocean_serpent_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:desert_sphinx_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:volcano_golem_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:world_tree_serpent_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:magma_serpent_bsx",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

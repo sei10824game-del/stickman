@@ -176,13 +176,17 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
             body.xRot += 0.15F;
         }
 
-        // melee swing: wind-up overhead then slam
+        // melee swing, shaped by weapon: sword = overhead cut, spear = thrust, staff = sweep, club = heavy slam, unarmed = one-two punch
         float t = this.attackTime;
         if (t > 0) {
             float sw = Mth.sin(Mth.sqrt(t) * Mth.PI);
-            rArm.xRot = -2.6F + (1F - Mth.sin(t * Mth.PI)) * 0.3F + sw * 1.8F;
-            rArm.zRot = 0.2F; body.yRot = Mth.sin(Mth.sqrt(t) * Mth.TWO_PI) * 0.4F;
-            body.xRot += sw * 0.4F;
+            switch (k.weapon) {
+                case SPEAR -> { rArm.xRot = -1.45F - sw * 0.35F; lArm.xRot = -1.0F; rArm.zRot = 0; body.xRot += sw * 0.3F; body.yRot = -0.3F * sw; }
+                case STAFF -> { rArm.xRot = -1.3F; rArm.yRot = 1.1F - sw * 2.3F; rArm.zRot = 0.1F; body.yRot = -0.5F + sw * 1.0F; }
+                case NONE -> { rArm.xRot = -1.6F * sw; lArm.xRot = -1.6F * Mth.sin(t * Mth.TWO_PI) * 0.8F; rArm.zRot = 0.1F; lArm.zRot = -0.1F; body.yRot = Mth.sin(t * Mth.TWO_PI) * 0.3F; }
+                case CLUB -> { rArm.xRot = -3.0F + (1F - Mth.sin(t * Mth.PI)) * 0.4F + sw * 2.4F; lArm.xRot = rArm.xRot * 0.8F; rArm.zRot = 0.1F; body.xRot += sw * 0.65F - 0.15F; }
+                default -> { rArm.xRot = -2.6F + (1F - Mth.sin(t * Mth.PI)) * 0.3F + sw * 1.8F; rArm.zRot = 0.2F; body.yRot = Mth.sin(Mth.sqrt(t) * Mth.TWO_PI) * 0.4F; body.xRot += sw * 0.4F; }
+            }
         }
 
         // skill cast: both arms thrown up, trembling
