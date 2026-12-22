@@ -1853,8 +1853,6 @@
  "item.stickman.quickstepper_spawn_egg": "Quickstepper Spawn Egg",
  "entity.stickman.rendmonk": "Rendmonk",
  "item.stickman.rendmonk_spawn_egg": "Rendmonk Spawn Egg",
- "itemGroup.stickman.original": "Stickman: Original",
- "itemGroup.stickman.existing": "Stickman: Existing Characters",
  "entity.stickman.bolt_thrower": "Ballista",
  "item.stickman.bolt_thrower_spawn_egg": "Ballista Spawn Egg",
  "entity.stickman.the_animator": "The Animator",
@@ -37723,5 +37721,17 @@
  "entity.stickman.titan_ruins_shade_tit": "Titan Ruins Shade",
  "item.stickman.titan_ruins_shade_tit_spawn_egg": "Titan Ruins Shade Spawn Egg",
  "entity.stickman.titan_ruins_colossus_boss": "Titan Ruins Colossus",
- "item.stickman.titan_ruins_colossus_boss_spawn_egg": "Titan Ruins Colossus Spawn Egg"
+ "item.stickman.titan_ruins_colossus_boss_spawn_egg": "Titan Ruins Colossus Spawn Egg",
+ "itemGroup.stickman.original_boss": "Original: Boss",
+ "itemGroup.stickman.original_magic": "Original: Magic",
+ "itemGroup.stickman.original_ranged": "Original: Ranged",
+ "itemGroup.stickman.original_heavy": "Original: Heavy",
+ "itemGroup.stickman.original_melee": "Original: Melee",
+ "itemGroup.stickman.original_fighter": "Original: Brawler",
+ "itemGroup.stickman.existing_boss": "Existing: Boss",
+ "itemGroup.stickman.existing_magic": "Existing: Magic",
+ "itemGroup.stickman.existing_ranged": "Existing: Ranged",
+ "itemGroup.stickman.existing_heavy": "Existing: Heavy",
+ "itemGroup.stickman.existing_melee": "Existing: Melee",
+ "itemGroup.stickman.existing_fighter": "Existing: Brawler"
 }

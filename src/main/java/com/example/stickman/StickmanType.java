@@ -55,6 +55,16 @@ public final class StickmanType {
         return s;
     }
     public boolean existing() { return EXISTING.contains(id); }
+    public static final String[] ROLES = {"boss", "magic", "ranged", "heavy", "melee", "fighter"};
+    /** creative-tab category */
+    public String role() {
+        if (has(Perk.BOSS)) return "boss";
+        if (attack == Atk.FIREBALL) return "magic";
+        if (attack == Atk.ARROW) return "ranged";
+        if (weapon == Wpn.CLUB || scale >= 1.3) return "heavy";
+        if (weapon == Wpn.SWORD || weapon == Wpn.SPEAR) return "melee";
+        return "fighter";
+    }
     private final int ord;
     public int ordinal() { return ord; }
     public String name() { return id.toUpperCase(); }

@@ -36,16 +36,18 @@ public class StickmanMod {
     static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, ID);
     static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ID);
     static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
-    public static final RegistryObject<CreativeModeTab> TAB_ORIGINAL = tab("original", false);
-    public static final RegistryObject<CreativeModeTab> TAB_EXISTING = tab("existing", true);
+    static { for (String g : new String[]{"original", "existing"}) for (String r : StickmanType.ROLES) tab(g, r); }
     public static final Map<StickmanType, RegistryObject<EntityType<StickmanEntity>>> TYPES = new java.util.LinkedHashMap<>();
     public static final Map<StickmanType, RegistryObject<Item>> EGGS = new java.util.LinkedHashMap<>();
 
-    private static RegistryObject<CreativeModeTab> tab(String name, boolean existing) {
-        return TABS.register(name, () -> CreativeModeTab.builder()
-                .title(Component.translatable("itemGroup.stickman." + name))
-                .icon(() -> new ItemStack(EGGS.get(java.util.Arrays.stream(StickmanType.values()).filter(k -> k.existing() == existing).findFirst().orElse(StickmanType.values()[0])).get()))
-                .displayItems((params, out) -> EGGS.forEach((k, i) -> { if (k.existing() == existing) out.accept(i.get()); }))
+    /** one creative tab per (original|existing) x role, items in registration (= themed batch) order */
+    private static void tab(String group, String role) {
+        boolean existing = group.equals("existing");
+        TABS.register(group + "_" + role, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.stickman." + group + "_" + role))
+                .icon(() -> new ItemStack(EGGS.entrySet().stream().filter(en -> en.getKey().existing() == existing && en.getKey().role().equals(role))
+                        .findFirst().orElse(EGGS.entrySet().iterator().next()).getValue().get()))
+                .displayItems((params, out) -> EGGS.forEach((k, i) -> { if (k.existing() == existing && k.role().equals(role)) out.accept(i.get()); }))
                 .build());
     }
 
@@ -95,24 +97,37 @@ public class StickmanMod {
 
         @SubscribeEvent
         public static void renderers(EntityRenderersEvent.RegisterRenderers e) {
-            TYPES.values().forEach(t -> e.registerEntityRenderer(t.get(), Renderer::new));
+            // one renderer (and one baked model) shared by all types: per-type instances meant ~19k model trees
+            TYPES.values().forEach(t -> e.registerEntityRenderer(t.get(), Renderer::shared));
         }
 
         static class Renderer extends MobRenderer<StickmanEntity, StickmanModel> {
+            private static Renderer shared;
+            private static EntityRendererProvider.Context sharedCtx;
+            static synchronized Renderer shared(EntityRendererProvider.Context c) {
+                if (shared == null || sharedCtx != c) { shared = new Renderer(c); sharedCtx = c; SKINS = null; }
+                return shared;
+            }
             Renderer(EntityRendererProvider.Context c) { super(c, new StickmanModel(c.bakeLayer(LAYER)), 0.3F); }
-            private static final java.util.Map<String, ResourceLocation> SKINS = new java.util.HashMap<>();
+            /** ids that have a custom skin PNG; listed once per resource reload instead of probing per entity. */
+            private static java.util.Set<String> SKINS;
+            private static final java.util.Map<StickmanType, ResourceLocation> SKIN_LOC = new java.util.IdentityHashMap<>();
             /** textures/entity/skins/<id>.png replaces the procedural look entirely (TEX = none). */
-            private static ResourceLocation skin(String id) {
-                return SKINS.computeIfAbsent(id, i -> {
-                    ResourceLocation l = new ResourceLocation(ID, "textures/entity/skins/" + i + ".png");
-                    return net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(l).isPresent() ? l : TEX;
-                });
+            private static ResourceLocation skin(StickmanType k) {
+                if (SKINS == null) {
+                    SKIN_LOC.clear();
+                    SKINS = new java.util.HashSet<>();
+                    net.minecraft.client.Minecraft.getInstance().getResourceManager()
+                            .listResources("textures/entity/skins", l -> l.getNamespace().equals(ID) && l.getPath().endsWith(".png"))
+                            .keySet().forEach(l -> { String n = l.getPath(); SKINS.add(n.substring(n.lastIndexOf('/') + 1, n.length() - 4)); });
+                }
+                return SKIN_LOC.computeIfAbsent(k, t -> SKINS.contains(t.id) ? new ResourceLocation(ID, "textures/entity/skins/" + t.id + ".png") : TEX);
             }
             @Override public void render(StickmanEntity e, float yaw, float pt, PoseStack ps, net.minecraft.client.renderer.MultiBufferSource b, int light) {
-                getModel().skinned = skin(e.kind.id) != TEX;
+                getModel().skinned = skin(e.kind) != TEX;
                 super.render(e, yaw, pt, ps, b, light);
             }
-            @Override public ResourceLocation getTextureLocation(StickmanEntity e) { return skin(e.kind.id); }
+            @Override public ResourceLocation getTextureLocation(StickmanEntity e) { return skin(e.kind); }
             @Override protected void scale(StickmanEntity e, PoseStack ps, float pt) {
                 float s = (float) e.kind.scale * 0.9F; // model is 32px (2 blocks) tall -> 1.8
                 ps.scale(s, s, s);

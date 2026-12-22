@@ -13,7 +13,7 @@ import com.example.stickman.StickmanType.Wpn;
 public class StickmanModel extends EntityModel<StickmanEntity> {
     private final ModelPart head, body, rArm, lArm, rLeg, lLeg, sword, bow, spear, staff, club, shield;
     private final ModelPart eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony;
-    private final ModelPart hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand;
+    private final ModelPart hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout;
     private final ModelPart cape, skirt, wingR, wingL, tail;
     private Appearance ap;
     /** true when a custom skin texture is bound: tint white and hide the procedural decor. */
@@ -32,8 +32,9 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         hairSpiky = head.getChild("hairSpiky"); hairTwin = head.getChild("hairTwin"); hairPony = head.getChild("hairPony");
         hWitch = head.getChild("hWitch"); hHelm = head.getChild("hHelm"); hCrown = head.getChild("hCrown"); hHorns = head.getChild("hHorns");
         hCat = head.getChild("hCat"); hRabbit = head.getChild("hRabbit"); hHalo = head.getChild("hHalo"); hHood = head.getChild("hHood"); hBand = head.getChild("hBand");
+        hElf = head.getChild("hElf"); hBear = head.getChild("hBear"); hAntenna = head.getChild("hAntenna"); hVisor = head.getChild("hVisor"); hSnout = head.getChild("hSnout");
         cape = body.getChild("cape"); skirt = body.getChild("skirt"); wingR = body.getChild("wingR"); wingL = body.getChild("wingL"); tail = body.getChild("tail");
-        kids.put(head, new ModelPart[]{eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony, hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand});
+        kids.put(head, new ModelPart[]{eyes, hairShort, hairLong, hairSpiky, hairTwin, hairPony, hWitch, hHelm, hCrown, hHorns, hCat, hRabbit, hHalo, hHood, hBand, hElf, hBear, hAntenna, hVisor, hSnout});
         kids.put(body, new ModelPart[]{cape, skirt, wingR, wingL, tail});
         kids.put(rArm, new ModelPart[]{sword, spear, staff, club});
         kids.put(lArm, new ModelPart[]{bow, shield});
@@ -73,6 +74,11 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         head.addOrReplaceChild("hHalo", cb().addBox(-4F, -13F, -4F, 8, 1, 8), PartPose.ZERO);
         head.addOrReplaceChild("hHood", cb().addBox(-5F, -9F, -5F, 10, 3, 10).addBox(-5F, -9F, 3.5F, 10, 11, 2).addBox(-5F, -9F, -5F, 1, 11, 10).addBox(4F, -9F, -5F, 1, 11, 10), PartPose.ZERO);
         head.addOrReplaceChild("hBand", cb().addBox(-4.4F, -7F, -4.4F, 8.8F, 1.5F, 8.8F).addBox(4.2F, -6.5F, 2F, 2, 1, 6), PartPose.ZERO);
+        head.addOrReplaceChild("hElf", cb().addBox(-7.5F, -5.5F, -0.5F, 3.5F, 1.5F, 1).addBox(4F, -5.5F, -0.5F, 3.5F, 1.5F, 1).addBox(-8.5F, -6.5F, -0.5F, 1.5F, 1.5F, 1).addBox(7F, -6.5F, -0.5F, 1.5F, 1.5F, 1), PartPose.ZERO);
+        head.addOrReplaceChild("hBear", cb().addBox(-5F, -10.5F, -1.5F, 3, 3, 2).addBox(2F, -10.5F, -1.5F, 3, 3, 2), PartPose.ZERO);
+        head.addOrReplaceChild("hAntenna", cb().addBox(-3F, -13F, -3F, 1, 5, 1).addBox(2F, -13F, -3F, 1, 5, 1).addBox(-3.5F, -14F, -3.5F, 2, 2, 2).addBox(1.5F, -14F, -3.5F, 2, 2, 2), PartPose.ZERO);
+        head.addOrReplaceChild("hVisor", cb().addBox(-4.6F, -5.5F, -4.8F, 9.2F, 2.5F, 1).addBox(4F, -12F, 0F, 1, 4, 1).addBox(3.5F, -13.5F, -0.5F, 2, 2, 2), PartPose.ZERO);
+        head.addOrReplaceChild("hSnout", cb().addBox(-2F, -3F, -6.5F, 4, 3, 2.5F).addBox(-1F, -3.8F, -7F, 2, 1.2F, 1), PartPose.ZERO);
         // body extras
         body.addOrReplaceChild("cape", cb().addBox(-4F, 0.5F, 0F, 8, 17, 1), PartPose.offset(0, 0, 2.2F));
         body.addOrReplaceChild("skirt", cb().addBox(-5F, 9F, -3F, 10, 6, 6), PartPose.ZERO);
@@ -105,7 +111,7 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         if (club.visible) { on.add(club); childColor.put(club, 0x7A5230); }
         if (bow.visible) { on.add(bow); childColor.put(bow, wood); }
         if (shield.visible) { on.add(shield); childColor.put(shield, ap.accent); }
-        for (ModelPart w : new ModelPart[]{sword, spear, staff, club, bow, shield}) w.visible = false; // drawn by the multi-pass renderer
+        sword.visible = spear.visible = staff.visible = club.visible = bow.visible = shield.visible = false; // drawn by the multi-pass renderer
         if (skinned) return;
         add(eyes, 0x181818);
         switch (ap.hairStyle) {
@@ -115,6 +121,8 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         switch (ap.head) {
             case WITCH -> add(hWitch, ap.accent); case HELM -> add(hHelm, 0xB8BEC8); case CROWN -> add(hCrown, 0xF2C230);
             case HORNS -> add(hHorns, 0xE8E0D0); case CAT -> add(hCat, ap.hair); case RABBIT -> add(hRabbit, ap.hair);
+            case ELF -> add(hElf, ap.skin); case BEAR -> add(hBear, ap.hair); case ANTENNA -> add(hAntenna, ap.accent);
+            case VISOR -> add(hVisor, 0x3FD0E0); case SNOUT -> add(hSnout, Appearance.shade(ap.skin, 0.85F));
             case HALO -> add(hHalo, 0xFFE680); case HOOD -> add(hHood, ap.bottom); case BAND -> add(hBand, ap.accent); default -> { }
         }
         if (ap.cape) add(cape, ap.accent);
@@ -129,6 +137,7 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
     public void setupAnim(StickmanEntity e, float swing, float amount, float age, float yaw, float pitch) {
         StickmanType k = e.kind;
         look(e);
+        age += (e.getId() & 63) * 3.7F; // de-sync idle breathing/tail/wing motion between neighbours
         sword.visible = k.weapon == Wpn.SWORD; spear.visible = k.weapon == Wpn.SPEAR;
         staff.visible = k.weapon == Wpn.STAFF; club.visible = k.weapon == Wpn.CLUB;
         bow.visible = k.weapon == Wpn.BOW; shield.visible = k.has(StickmanType.Perk.SHIELD);
@@ -205,10 +214,11 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
 
     private void paint(ModelPart p, int c, PoseStack ps, VertexConsumer vc, int light, int overlay, float a) {
         float r = (c >> 16 & 255) / 255F, g = (c >> 8 & 255) / 255F, b = (c & 255) / 255F;
-        for (ModelPart[] ks : new ModelPart[][]{kids.get(p)}) for (ModelPart q : ks) q.visible = false;
+        ModelPart[] ks = kids.get(p);
+        for (ModelPart q : ks) q.visible = false;
         p.render(ps, vc, light, overlay, r, g, b, a);
         p.skipDraw = true;
-        for (ModelPart q : kids.get(p)) {
+        for (ModelPart q : ks) {
             if (!on.contains(q)) continue;
             q.visible = true;
             int cc = childColor.get(q);
