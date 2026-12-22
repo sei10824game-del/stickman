@@ -8650,3 +8650,10 @@ sebas_ovl
 narberal_ovl
 hakurou_ttr
 gobuta_ttr
+hades_lord_hds
+kuro_ori
+plague_doctor_dd
+highwayman_dd
+vestal_dd
+grave_robber_dd
+the_ancestor_dd
