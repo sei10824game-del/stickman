@@ -3277,6 +3277,18 @@
    "weight": 8,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:amber_mine_archer_mst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:amber_mine_shade_mst",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

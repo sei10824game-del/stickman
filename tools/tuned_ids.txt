@@ -391,6 +391,8 @@ amber_lancer_clr
 amber_lurker_s
 amber_marauder_clr
 amber_marksman_col
+amber_mine_archer_mst
+amber_mine_shade_mst
 amber_quartermaster_col
 amber_slinger_s
 amber_vanguard
@@ -477,6 +479,7 @@ anduin_wrynn_hs
 anduin_wrynn_wow
 andy_bogard
 andy_bogard_kof
+anesthetist_hos
 angakkuq_inu
 ange_ushiromiya_umn
 angeal_hewley_ff7
@@ -1525,6 +1528,7 @@ billy_mandy
 binacle_pkmn
 bing_bong
 bio_hacker_cyb
+bio_hazard_lab
 bioman_ss
 birch
 birch_barkarcher_o
@@ -1634,6 +1638,7 @@ blizzard_tyrant_boss
 blizzard_wyrm_boss
 bloater_tlou
 blodeuwedd_wls
+blood_bank_hos
 blood_bay_knight
 blood_knight
 blood_lord_bsx
@@ -2012,6 +2017,7 @@ bullet_bill
 bullet_bill_banzai
 bullet_bill_mb
 bullet_hell_gunner
+bullet_pilot_rwy
 bullfrog_tank_rep
 bulma
 bulma_db
@@ -2646,6 +2652,7 @@ chie_satonaka
 chie_satonaka_p4
 chief_bogo
 chief_mangaka_boss
+chief_physician_hos
 chief_prosecutor_boss
 chief_wiggum_sim
 chien_pao_pkmn
@@ -2887,6 +2894,7 @@ clay_puppeteer
 clay_summoner
 clayface
 clayface_dc
+clean_room_lab
 cleanup_cleric
 cleave_duelist
 cleaver_marauder
@@ -3069,6 +3077,7 @@ condor_king_skb
 conductor_boss
 conductor_gx
 conductor_ins
+conductor_rwy
 conduit_ap
 conduit_intake_summoner
 conehead_zombie_pvz
@@ -3343,6 +3352,7 @@ crumbled_ruin
 crusader
 crush_brute
 crush_turtle
+cryo_tech_lab
 cryogonal_pkmn
 crypt_archer_ghs
 crypt_ghost_lord_boss
@@ -3801,9 +3811,11 @@ denken_frn
 denki_kaminari_mha
 denki_kaminarimon_nr
 denna_kc
+dentist_hos
 denziman_ss
 deoxys
 dephlegmator_glass_mage
+depot_mechanic_rwy
 descole
 desdemona_shk
 desert_bandit_bio
@@ -3902,6 +3914,7 @@ dimitri_fe
 dimple_mp
 ding_desun_sh
 dingodile_cb
+dining_car_rwy
 dino_rider_tr
 dio_brando
 dio_brando_jj
@@ -4691,6 +4704,7 @@ engineer_mod
 engineer_rb
 engineer_rk
 engineer_ror
+engineer_rwy
 engineer_tf2
 english_longbowman_mil
 enishi_yukishiro_rk
@@ -5320,6 +5334,7 @@ frederick_douglass_us
 frederick_fea
 frederick_great_eu
 freeze_frame_golem
+freight_loader_rwy
 fresco_spitter
 freya
 freya_crescent_ff9
@@ -5745,6 +5760,7 @@ ghost_rider_mc
 ghost_ship_captain_sky
 ghost_town_raider_wst
 ghost_town_sentry_wst
+ghost_train_rwy
 ghost_whale_sea3
 ghostbuster_venkman
 ghostface
@@ -8654,8 +8670,10 @@ l_lawliet_dn
 la_calavera_sa
 la_llorona_sa
 lab_assistant_hsp
+lab_assistant_lab
 lab_coat_raider_sct2
 lab_coat_sentry_sct2
+lab_researcher_lab
 labdanum_spitter
 labradorite_overseer_boss
 labradorite_sentry
@@ -10270,6 +10288,9 @@ miss_trunchbull_dhl
 mist
 mist_archer_sky
 mist_assassin
+mist_lighthouse_phantom_boss
+mist_lighthouse_raider_mst
+mist_lighthouse_sentry_mst
 mist_marsh_healer_geo2
 mist_marsh_hexer_geo2
 mist_marsh_hydra_boss
@@ -10956,6 +10977,7 @@ night_bazaar_fortune_teller_town
 night_bazaar_hexer_town
 night_bazaar_kingpin_boss
 night_crawler_c
+night_express_rwy
 night_guard_sch
 night_king
 night_king_got
@@ -11771,6 +11793,7 @@ phantump_pkmn
 pharah
 pharaoh_exodus_bib
 pharaoh_guard_af
+pharmacist_hos
 phenex_goe
 phi_greek_gk
 phileas_fogg_ph
@@ -11926,6 +11949,7 @@ plasma_engineer_sf
 plasma_hacker_sf
 plasma_sniper_sf
 plasma_trooper_sf
+platform_guard_rwy
 platinum_corroder_m
 platinum_foundryknight_m
 plato_hs
@@ -12258,6 +12282,7 @@ quantum_psyker_sf
 quantum_trooper_sf
 quanxi_csm
 quaquaval_pkmn
+quarantine_lab
 quarrel_gunner
 quarry_archer_hro
 quarry_brute_o
@@ -12404,6 +12429,7 @@ radiance
 radiant_builder_trb
 radiant_bulwark_trb
 radiant_smasher_trb
+radiologist_hos
 raditz
 raditz_db
 radroach_rider_pst
@@ -12966,6 +12992,7 @@ rodin_by
 rogation_deacon
 rogationtide_deacon
 rogue_ai_cyb
+rogue_ai_lab
 rogue_cyberpunk
 rogue_mc
 rogue_xmen
@@ -14294,7 +14321,9 @@ sigma_mmx
 sigma_rmx
 signal_keeper_port
 signal_rk
+signal_tower_rwy
 signal_wrecker_port
+signalman_rwy
 signora_gi
 signpost_bandit_road
 signpost_guard_road
@@ -14486,6 +14515,7 @@ slate_overseer_boss
 slate_sentry
 slate_shaman_st
 slayn_rol
+sleeper_porter_rwy
 sleeping_beauty_ft
 sleeping_beauty_gm
 sleeve_puppeteer
@@ -14778,6 +14808,7 @@ spearton
 spearton_commander
 speartonlord
 special_week_um
+specimen_lab
 spectacle_mage
 specter
 specter_ak
@@ -15008,6 +15039,7 @@ starscream
 starscream_tf
 static_brute
 station_ghost_trn
+station_master_rwy
 station_master_trn
 statue_guardian
 stay_puft
@@ -15120,6 +15152,7 @@ stiyl_magnus
 stockade_gunner
 stockade_keeper
 stocks_keeper
+stoker_rwy
 stolas
 stolas_hlv
 stone_bridge_archer_cn3
@@ -15164,6 +15197,7 @@ stormtrooper
 storyboard_archer
 storyboard_knight
 stoutland_pkmn
+stowaway_rwy
 strahd_dnd
 straight_ahead_runner
 streamer_ghost
@@ -15336,6 +15370,7 @@ superman_dc
 supreme_kai_db
 supreme_leader_snoke
 surfer_spt
+surgeon_hos
 surgeon_mod
 surtur_mc
 susan_pevensie_nrn
@@ -15763,6 +15798,7 @@ tesla_trooper_mch
 tess_tlou
 tessa_testarossa
 tessai_tsukabishi
+test_subject_lab
 testament_gg
 tet_ngnl
 tether_keeper
@@ -15946,6 +15982,7 @@ tiamat_dnd
 tiamat_fgo
 tiamat_mes
 tibby_rh
+ticket_gate_rwy
 ticket_ghost_trn
 ticket_taker_park
 tide
@@ -16320,6 +16357,7 @@ tracer
 tracer_bullet_gunner
 tracing_assassin
 tracing_paper_assassin
+track_worker_rwy
 tracker_hound
 tracking_gunner
 trade_wind_ship_gunner
@@ -16327,6 +16365,7 @@ trafalgar_law
 trafalgar_law_op
 traffic_cop_trn
 train_driver_trn
+train_robber_rwy
 training_base_archer_acd
 training_base_shade_acd
 training_camp_archer_ath
@@ -17064,6 +17103,7 @@ war_machine
 war_machine_mc
 war_scythe_raider
 warchief
+ward_nurse_hos
 warden
 warden_ava
 warden_da
@@ -17435,6 +17475,7 @@ x_drake
 x_drake_op2
 x_megaman
 x_mmx
+x_ray_hos
 x_rmx
 xaldin
 xander_fef
