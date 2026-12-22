@@ -1,0 +1,24 @@
+# id|skin|hair|hairStyle|top|bottom|accent|head|flags     ('-' = derive automatically)
+# hairStyle: BALD SHORT LONG SPIKY TWIN PONY   head: NONE WITCH HELM CROWN HORNS CAT RABBIT HALO HOOD BAND
+# flags (comma list): cape,skirt,wings,tail,sleeves
+# A full custom skin: put a 64x64 (Alex layout) PNG at assets/stickman/textures/entity/skins/<id>.png
+squall_leonhart_ff8|F2C9A0|5A3825|SHORT|2B2B2B|2B2B2B|EDEDED|NONE|sleeves
+rinoa_heartilly_ff8|FAD7B8|2B2118|LONG|3A5FA8|3A5FA8|B5452D|NONE|skirt,sleeves
+selphie_tilmitt_ff8|FAD7B8|5A3825|SHORT|E8C040|E8C040|B5452D|NONE|skirt,sleeves
+irvine_kinneas_ff8|F2C9A0|5A3825|LONG|6B4A2B|3E3E3E|B5452D|HELM|cape,sleeves
+zidane_tribal_ff9|F2C9A0|E8D060|PONY|E8D060|3E5FB8|B5452D|BAND|tail,sleeves
+vivi_ornitier_ff9|1A1A1A|-|BALD|3A5FA8|3A5FA8|3A5FA8|WITCH|sleeves
+kuja_ff9|F2C9A0|EDEDED|LONG|7B4FB0|3E3E3E|B5452D|NONE|cape,sleeves
+freya_crescent_ff9|F2C9A0|D8B45A|LONG|8D5A3B|8D5A3B|C4CAD4|NONE|tail,sleeves
+eiko_carol_ff9|FAD7B8|4FA35B|PONY|E88FB4|E88FB4|E8E8F0|BAND|skirt,sleeves
+tidus_ff10|E8B88A|D8B45A|SPIKY|F2C230|1F3A6B|B5452D|NONE|sleeves
+yuna_ffx|FAD7B8|5A3825|SHORT|E8E8F0|3A5FA8|B5452D|NONE|skirt,sleeves
+lulu_ffx|FAD7B8|111111|LONG|111111|111111|B5452D|NONE|skirt,sleeves
+auron_ff10|D9A073|111111|SHORT|B5452D|3E3E3E|EDEDED|NONE|cape,sleeves
+rikku_ffx|F2C9A0|D8B45A|SHORT|4FA35B|6B4A2B|E8D060|BAND|sleeves
+lightning_ff13|FAD7B8|E88FB4|SHORT|-|-|-|NONE|sleeves
+vanille_ff13|E8B88A|B5452D|PONY|E8D060|4FA35B|-|NONE|skirt,sleeves
+sazh_katzroy_ff13|8D5A3B|111111|BALD|6B4A2B|3E3E3E|-|NONE|sleeves
+hope_estheim_ff13|FAD7B8|EDEDED|SHORT|E8E8F0|6B4A2B|-|NONE|sleeves
+fang_ff13|D9A073|111111|LONG|B5452D|3E3E3E|-|NONE|sleeves
+zell_dincht_ff8|F2C9A0|D8B45A|SPIKY|-|-|-|NONE|sleeves

@@ -100,9 +100,21 @@ public class StickmanMod {
 
         static class Renderer extends MobRenderer<StickmanEntity, StickmanModel> {
             Renderer(EntityRendererProvider.Context c) { super(c, new StickmanModel(c.bakeLayer(LAYER)), 0.3F); }
-            @Override public ResourceLocation getTextureLocation(StickmanEntity e) { return TEX; }
+            private static final java.util.Map<String, ResourceLocation> SKINS = new java.util.HashMap<>();
+            /** textures/entity/skins/<id>.png replaces the procedural look entirely (TEX = none). */
+            private static ResourceLocation skin(String id) {
+                return SKINS.computeIfAbsent(id, i -> {
+                    ResourceLocation l = new ResourceLocation(ID, "textures/entity/skins/" + i + ".png");
+                    return net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(l).isPresent() ? l : TEX;
+                });
+            }
+            @Override public void render(StickmanEntity e, float yaw, float pt, PoseStack ps, net.minecraft.client.renderer.MultiBufferSource b, int light) {
+                getModel().skinned = skin(e.kind.id) != TEX;
+                super.render(e, yaw, pt, ps, b, light);
+            }
+            @Override public ResourceLocation getTextureLocation(StickmanEntity e) { return skin(e.kind.id); }
             @Override protected void scale(StickmanEntity e, PoseStack ps, float pt) {
-                float s = (float) e.kind.scale * 1.2F; // model is 24px (1.5 blocks) tall -> 1.8
+                float s = (float) e.kind.scale * 0.9F; // model is 32px (2 blocks) tall -> 1.8
                 ps.scale(s, s, s);
             }
         }
