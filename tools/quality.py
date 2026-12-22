@@ -23,6 +23,8 @@ def has(s, *ks):
         if k.isascii():
             k = k.lower().strip()
             if re.search(r'(?<![a-z])' + re.escape(k) + (r'(?![a-z])' if len(k) <= 4 else ''), low): return True
+        elif re.fullmatch(r'[ぁ-んァ-ヶー]{1,3}', k):   # short kana keys must stand alone ('サル' != 'サルタリー')
+            if re.search(r'(?<![ぁ-んァ-ヶー])' + re.escape(k) + r'(?![ぁ-んァ-ヶー])', s): return True
         elif k in s: return True
     return False
 
@@ -92,6 +94,8 @@ ROLE = [  # name, ja, en, head, flags(+/-), hair override
     ('farmer', ('農', '漁', '船頭', '筏', '麦わら'), ('farmer', 'fisher', 'raft', 'straw', 'boatman'), 'STRAW', 'sleeves', None),
     ('engineer', ('技師', '整備', '工兵', '工', '鍛冶', '機関士'), ('engineer', 'mechanic', 'smith', 'driver', 'miner'), 'GOGGLES', 'sleeves', None),
     ('courier', ('配達', '車掌', '運転', '御者', '船長', '水兵', '警官', '探検', '飛行'), ('postman', 'conductor', 'coachman', 'captain', 'sailor', 'officer', 'pilot', 'explorer'), 'CAP', 'sleeves', None),
+    ('merchant', ('商人', '店員', '店主', '屋', '売り', '行商'), ('merchant', 'shopkeeper', 'vendor', 'clerk', 'trader', 'peddler'), 'CAP', 'sleeves', None),
+    ('scholar', ('学者', '博士', '教授', '教師', '研究', '司書', '賢人'), ('professor', 'scholar', 'scientist', 'teacher', 'researcher', 'librarian'), 'GOGGLES', 'sleeves', None),
     ('bard', ('笛吹き', '吟遊', '楽', '歌'), ('piper', 'bard', 'musician', 'singer'), 'BAND', 'sleeves', None),
 ]
 
@@ -117,6 +121,7 @@ def shade(c, k):
 
 ANIMAL = {'wolf', 'fox', 'cat', 'tiger', 'rabbit', 'bear', 'ape', 'pig', 'horse', 'bird', 'beast', 'lizard', 'fish', 'winged_bug', 'bug'}
 QUAD = {'wolf', 'fox', 'cat', 'tiger', 'bear', 'pig', 'horse', 'lizard', 'beast', 'bug'}
+PALETTE = ['5B7FA6', '7A9E6B', 'A6785B', '8E6FA6', 'B0905A', '5F8F8A', 'A65B5B', '6F6F8F', '8A9A5B', 'C2A25F', '4F6D8F', '9A5B7A', '6B8E7B', 'B07A4F', '5A5A6A', 'A38FBF']
 HAIRS = ['2B2118', '5A3825', 'D8B45A', 'B5452D', '3E5FB8', 'E88FB4', 'EDEDED', '4FA35B', '7B4FB0', '111111']
 SKINS = ['F2C9A0', 'E8B88A', 'D9A073', 'FAD7B8', 'C68A5E', '8D5A3B', 'F6D6C4']
 
@@ -154,7 +159,7 @@ def look(i, row, f):
         if sp[0] in ('slime', 'ghost', 'golem', 'robot', 'zombie', 'undead') and not top: top = {'slime': '5BB84E', 'ghost': 'DDEBF5', 'golem': '77776F', 'robot': '6F7B8C', 'zombie': '55664A', 'undead': '8E8A78'}[sp[0]]
         if sp[0] == 'dragon' and not top: top = '3E7A48'
         if sp[0] == 'bird' and not accent: accent = 'F2B632'
-    if not top: top = shade(rnd.choice(range(0x30, 0xE0)) << 16 | rnd.choice(range(0x30, 0xE0)) << 8 | rnd.choice(range(0x30, 0xE0)), 1.0)
+    if not top: top = rnd.choice(PALETTE)
     bottom = bottom or shade(int(top, 16), .55)
     accent = accent or shade(int(top, 16), 1.35)
     return top, [skin, hair, hs, top, bottom, accent, head, ','.join(k for k, v in fl.items() if v) or '-']

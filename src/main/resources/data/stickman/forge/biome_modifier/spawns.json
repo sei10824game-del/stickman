@@ -1779,6 +1779,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:shieldbreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:blitzer",
    "weight": 4,
    "minCount": 1,
@@ -2818,6 +2824,12 @@
   },
   {
    "type": "stickman:nightwatch",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:daybreaker",
    "weight": 4,
    "minCount": 1,
    "maxCount": 1
@@ -3993,6 +4005,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:abyssalstick",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cragbrute",
    "weight": 4,
    "minCount": 1,
@@ -4233,6 +4251,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:linebreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cautermage",
    "weight": 4,
    "minCount": 1,
@@ -4329,6 +4353,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:wardbreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:exhibitionist",
    "weight": 4,
    "minCount": 1,
@@ -4373,6 +4403,12 @@
   {
    "type": "stickman:piercingbow",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:platebreaker",
+   "weight": 4,
    "minCount": 1,
    "maxCount": 1
   },
@@ -4509,6 +4545,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:raidbreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:fusecutter",
    "weight": 4,
    "minCount": 1,
@@ -4581,6 +4623,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:rotbreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:lullabymage",
    "weight": 4,
    "minCount": 1,
@@ -4630,6 +4678,12 @@
   },
   {
    "type": "stickman:hushsinger",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hexbreaker",
    "weight": 4,
    "minCount": 1,
    "maxCount": 1
@@ -4749,6 +4803,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:guardianbreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:witherslayer",
    "weight": 3,
    "minCount": 1,
@@ -4798,6 +4858,18 @@
   },
   {
    "type": "stickman:skullbane",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:wavebreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bossbreaker",
    "weight": 3,
    "minCount": 1,
    "maxCount": 1
@@ -5187,6 +5259,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:rimebreaker",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:chainfiend",
    "weight": 4,
    "minCount": 1,
@@ -5212,6 +5290,12 @@
   },
   {
    "type": "stickman:witherhunter",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:slowbreaker",
    "weight": 4,
    "minCount": 1,
    "maxCount": 1
@@ -8907,6 +8991,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:mugman",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:iron_man",
    "weight": 20,
    "minCount": 1,
@@ -9359,6 +9449,12 @@
   {
    "type": "stickman:gollum",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saruman",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -10463,6 +10559,12 @@
   {
    "type": "stickman:ivysaur_venusaur",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:charmander",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -11753,6 +11855,12 @@
   {
    "type": "stickman:zeratul",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:heavy_tf2",
+   "weight": 8,
    "minCount": 1,
    "maxCount": 1
   },
@@ -14021,6 +14129,12 @@
   {
    "type": "stickman:reinhardt_ow",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:widowmaker",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -17188,6 +17302,12 @@
   },
   {
    "type": "stickman:ampharos",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tentacruel",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -23211,6 +23331,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:anger_insideout",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:sadness_insideout",
    "weight": 15,
    "minCount": 1,
@@ -28641,6 +28767,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:rillaboom_pkmn",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:corviknight_pkmn",
    "weight": 10,
    "minCount": 1,
@@ -30555,6 +30687,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:mugman_cup",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:devil_cup",
    "weight": 2,
    "minCount": 1,
@@ -31187,6 +31325,12 @@
   {
    "type": "stickman:godwit_archer",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mullein_healer",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -35355,6 +35499,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:tychus_sc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:arthas_wc",
    "weight": 20,
    "minCount": 1,
@@ -35447,6 +35597,12 @@
   {
    "type": "stickman:turnstone_archer",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:elsholtzia_healer",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -36251,6 +36407,12 @@
   {
    "type": "stickman:the_boss_mgs",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:otacon_mgs",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -37217,6 +37379,12 @@
   {
    "type": "stickman:boromir_lotr",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:saruman_lotr",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -41457,6 +41625,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:curlew_sandpiper_archer",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:catmint_healer",
    "weight": 15,
    "minCount": 1,
@@ -43539,6 +43713,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:clary_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_tollgate_guard",
    "weight": 20,
    "minCount": 1,
@@ -43635,6 +43815,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:toy_psaltery_knight",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:devil_stick_juggler_brawler",
    "weight": 20,
    "minCount": 1,
@@ -43660,6 +43846,12 @@
   },
   {
    "type": "stickman:heath_fen_tyrant_boss",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:psaltery_emperor_boss",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -44457,6 +44649,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:clary_hedge_healer",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:cutting_toll_bridge_guard",
    "weight": 20,
    "minCount": 1,
@@ -45177,6 +45375,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:zebstrika_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:woobat_pkmn",
    "weight": 20,
    "minCount": 1,
@@ -45801,6 +46005,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:crabrawler_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:oricorio_pkmn",
    "weight": 15,
    "minCount": 1,
@@ -45875,6 +46085,12 @@
   {
    "type": "stickman:oranguru_pkmn",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:passimian_pkmn",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -45999,6 +46215,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:grookey_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:scorbunny_pkmn",
    "weight": 20,
    "minCount": 1,
@@ -46042,6 +46264,12 @@
   },
   {
    "type": "stickman:applin_pkmn",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:silicobra_pkmn",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -48425,6 +48653,12 @@
   {
    "type": "stickman:cleopatra_hs",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:julius_caesar_hs",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -53061,6 +53295,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:ikaros_much_op",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:ivankov_op",
    "weight": 15,
    "minCount": 1,
@@ -56409,6 +56649,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:mugman_ch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:ms_chalice_ch",
    "weight": 20,
    "minCount": 1,
@@ -56560,6 +56806,12 @@
   },
   {
    "type": "stickman:dutch_van_der_linde_rdr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:micah_bell_rdr",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -60021,6 +60273,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:anger_pix",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:fear_pix",
    "weight": 15,
    "minCount": 1,
@@ -62607,6 +62865,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:tychus_findlay_sc2",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:fenix_sc2",
    "weight": 20,
    "minCount": 1,
@@ -62837,6 +63101,12 @@
   {
    "type": "stickman:ghoul_fo",
    "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:caesar_fo",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -63317,6 +63587,12 @@
   {
    "type": "stickman:meryl_silverburgh_mgs2",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:otacon_mgs2",
+   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -64373,6 +64649,12 @@
   {
    "type": "stickman:benny_bkl",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:balalaika_bkl",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -78231,6 +78513,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:aika_sk",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:fina_sk",
    "weight": 15,
    "minCount": 1,
@@ -79780,6 +80068,12 @@
   },
   {
    "type": "stickman:chekov_st",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:commander_riker_st",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -84489,6 +84783,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:rykard_er",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:gideon_ofnir_er",
    "weight": 15,
    "minCount": 1,
@@ -84982,6 +85282,12 @@
   },
   {
    "type": "stickman:ashurbanipal_mes",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sargon_mes",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -89751,6 +90057,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:buccaneer_sa",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:maroon_warrior_sa",
    "weight": 20,
    "minCount": 1,
@@ -90994,6 +91306,12 @@
   },
   {
    "type": "stickman:dunkleosteus_tr",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:eurypterid_tr",
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
@@ -96057,6 +96375,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:julius_caesar_anc",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:octavian_anc",
    "weight": 20,
    "minCount": 1,
@@ -96407,6 +96731,12 @@
   {
    "type": "stickman:swamp_hag_bio",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:swamp_croc_bio",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -96993,6 +97323,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:scorpion_king_ins2",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:centipede_lord_ins2",
    "weight": 2,
    "minCount": 1,
@@ -97053,8 +97389,20 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:python_wrestler_rep",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:gecko_climber_rep",
    "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:komodo_hunter_rep",
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -97222,6 +97570,12 @@
   },
   {
    "type": "stickman:donkey_porter_mm",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:camel_nomad_mm",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1

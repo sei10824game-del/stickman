@@ -15,85 +15,7 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:shieldbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:daybreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:linebreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:wardbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:platebreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:raidbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sharkmaw",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rotbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hexbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:guardianbreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:wavebreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:bossbreaker",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rimebreaker",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:slowbreaker",
    "weight": 4,
    "minCount": 1,
    "maxCount": 1
@@ -225,12 +147,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:widowmaker",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:cove_tideguard",
    "weight": 20,
    "minCount": 1,
@@ -298,12 +214,6 @@
   },
   {
    "type": "stickman:watercolor_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tentacruel",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -393,12 +303,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:anger_insideout",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:shunsui_kyoraku",
    "weight": 20,
    "minCount": 1,
@@ -407,12 +311,6 @@
   {
    "type": "stickman:brawl_shelly",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dota_earthshaker",
-   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -521,12 +419,6 @@
   {
    "type": "stickman:sea_kale_warden",
    "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mullein_healer",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -681,20 +573,8 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:tychus_sc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sea_rocket_warden",
    "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:elsholtzia_healer",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -724,12 +604,6 @@
   },
   {
    "type": "stickman:aqueduct_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:otacon_mgs",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -1095,12 +969,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:zebstrika_pkmn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sea_blite_flats_warden",
    "weight": 8,
    "minCount": 1,
@@ -1109,12 +977,6 @@
   {
    "type": "stickman:canal_headgate_intake_summoner",
    "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crabrawler_pkmn",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1479,12 +1341,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:ikaros_much_op",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sea_campion_bog_warden",
    "weight": 8,
    "minCount": 1,
@@ -1629,12 +1485,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:micah_bell_rdr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:crystal_sneak_mat",
    "weight": 20,
    "minCount": 1,
@@ -1649,12 +1499,6 @@
   {
    "type": "stickman:crystal_thrower_mat",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:anger_pix",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1851,12 +1695,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:tychus_findlay_sc2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:mill_slinger_vil",
    "weight": 20,
    "minCount": 1,
@@ -1875,12 +1713,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:otacon_mgs2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:king_the_conflagration_op2",
    "weight": 20,
    "minCount": 1,
@@ -1895,12 +1727,6 @@
   {
    "type": "stickman:jack_the_drought_op2",
    "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:balalaika_bkl",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2487,12 +2313,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:aika_sk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:bone_field_water_bearer_dsr",
    "weight": 15,
    "minCount": 1,
@@ -2507,12 +2327,6 @@
   {
    "type": "stickman:mill_wheel_raider_qrr",
    "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:commander_riker_st",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2656,12 +2470,6 @@
   },
   {
    "type": "stickman:fairy_siren_fry",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rykard_er",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -2848,12 +2656,6 @@
   },
   {
    "type": "stickman:pirate_caribbean_sa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:buccaneer_sa",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1

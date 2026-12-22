@@ -627,6 +627,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:dota_earthshaker",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:hollow_scout",
    "weight": 20,
    "minCount": 1,

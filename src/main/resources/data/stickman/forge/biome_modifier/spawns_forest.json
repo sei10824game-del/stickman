@@ -3,12 +3,6 @@
  "biomes": "#minecraft:is_forest",
  "spawners": [
   {
-   "type": "stickman:abyssalstick",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:echo_duelist",
    "weight": 3,
    "minCount": 1,
@@ -89,12 +83,6 @@
   {
    "type": "stickman:kenpachi_zaraki",
    "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:saruman",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -459,12 +447,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:rillaboom_pkmn",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:wooden_doll_knight",
    "weight": 20,
    "minCount": 1,
@@ -621,12 +603,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:saruman_lotr",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:wood_sandpiper_archer",
    "weight": 20,
    "minCount": 1,
@@ -777,12 +753,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:curlew_sandpiper_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:leaf_suet_hound",
    "weight": 20,
    "minCount": 1,
@@ -843,12 +813,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:clary_healer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sagebrush_steppe_howler",
    "weight": 10,
    "minCount": 1,
@@ -861,20 +825,8 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:toy_psaltery_knight",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:kokako_quill_archer",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:psaltery_emperor_boss",
-   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -899,12 +851,6 @@
   {
    "type": "stickman:motoko_kusanagi_gis",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:clary_hedge_healer",
-   "weight": 15,
    "minCount": 1,
    "maxCount": 1
   },
@@ -934,18 +880,6 @@
   },
   {
    "type": "stickman:bellbird_quill_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:passimian_pkmn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:grookey_pkmn",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -1006,12 +940,6 @@
   },
   {
    "type": "stickman:takahe_chick_quill_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:julius_caesar_hs",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -1511,12 +1439,6 @@
   {
    "type": "stickman:herbalism_healer_craft",
    "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:caesar_fo",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2193,12 +2115,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:sargon_mes",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:oiran_jp2",
    "weight": 20,
    "minCount": 1,
@@ -2441,12 +2357,6 @@
   {
    "type": "stickman:prairie_stampede_king_boss",
    "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:julius_caesar_anc",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },

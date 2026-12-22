@@ -267,12 +267,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:mugman",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:solid_snake",
    "weight": 20,
    "minCount": 1,
@@ -280,12 +274,6 @@
   },
   {
    "type": "stickman:liquid_snake",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:charmander",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -299,12 +287,6 @@
   {
    "type": "stickman:kagami_taiga",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heavy_tf2",
-   "weight": 8,
    "minCount": 1,
    "maxCount": 1
   },
@@ -657,12 +639,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:mugman_cup",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:ozai_atla",
    "weight": 2,
    "minCount": 1,
@@ -911,12 +887,6 @@
   {
    "type": "stickman:fireball_drizzle_blaster",
    "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:silicobra_pkmn",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1385,12 +1355,6 @@
   {
    "type": "stickman:thorn_wyrm_boss",
    "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mugman_ch",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2217,12 +2181,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:eurypterid_tr",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:giant_scorpion_tr",
    "weight": 2,
    "minCount": 1,
@@ -2285,12 +2243,6 @@
   {
    "type": "stickman:swamp_wisp_bio",
    "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:swamp_croc_bio",
-   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2391,12 +2343,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:scorpion_king_ins2",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:cobra_priest_rep",
    "weight": 15,
    "minCount": 1,
@@ -2405,12 +2351,6 @@
   {
    "type": "stickman:viper_assassin_rep",
    "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:python_wrestler_rep",
-   "weight": 10,
    "minCount": 1,
    "maxCount": 1
   },
@@ -2427,20 +2367,8 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:komodo_hunter_rep",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:croc_warlord_rep",
    "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:camel_nomad_mm",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
