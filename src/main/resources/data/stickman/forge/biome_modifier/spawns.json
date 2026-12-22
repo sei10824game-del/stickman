@@ -77809,6 +77809,276 @@
    "weight": 1,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:kooper_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:bombette_pm",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:parakarry_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sushie_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lakilester_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:vivian_pm",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:admiral_bobbery_pm",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ms_mowz_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:king_croacus_pm",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tubba_blubba_pm",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:count_bleck_pm",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dimentio_pm",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tippi_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:thoreau_pm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:professor_e_gadd_lm",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:polterpup_lm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gooigi_lm",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:twintelle_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spring_man_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ribbon_girl_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ninjara_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:master_mummy_arms",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:min_min_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:helix_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:lola_pop_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:dr_coyle_arms",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:kid_cobra_arms",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ward_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ember_ravager_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frost_lancer_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frost_phantom_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_oracle_el",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:spark_conjurer_el",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gust_ravager_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:gust_ward_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tremor_phantom_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tremor_lancer_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flood_conjurer_el",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flood_oracle_el",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:eclipse_ward_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:eclipse_ravager_el",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aurora_lancer_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:aurora_phantom_el",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flood_leviathan_boss",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:eclipse_devourer_boss",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }
