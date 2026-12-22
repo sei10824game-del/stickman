@@ -8994,3 +8994,7 @@ amaterasu_omikami_mth
 tsukuyomi_mth
 susanoo_no_mikoto_mth
 gashadokuro_yk
+cure_peach_pc
+cure_berry_pc
+cure_universe_pc
+kamen_rider_faiz_kr4
