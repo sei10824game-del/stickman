@@ -8771,3 +8771,5 @@ fang_ff13
 serah_farron_ff13
 barthandelus_ff13
 orphan_ff13
+vexen_kh
+mickey_kh
