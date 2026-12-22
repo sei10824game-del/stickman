@@ -14,7 +14,7 @@ public final class Appearance {
     public int skin, hair, top, bottom, accent;
     public Hair hairStyle;
     public Head head;
-    public boolean cape, skirt, wings, tail, sleeves;
+    public boolean cape, skirt, wings, tail, sleeves, floaty, quad;
 
     private static final Map<String, String[]> EXPLICIT = load();
     private static final Map<String, Appearance> CACHE = new HashMap<>();
@@ -93,6 +93,7 @@ public final class Appearance {
                 String fl = "," + f[8] + ",";
                 a.cape = fl.contains(",cape,"); a.skirt = fl.contains(",skirt,"); a.wings = fl.contains(",wings,");
                 a.tail = fl.contains(",tail,"); a.sleeves = fl.contains(",sleeves,");
+                a.floaty = fl.contains(",float,"); a.quad = fl.contains(",quad,");
             }
         }
         return a;

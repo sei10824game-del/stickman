@@ -116,6 +116,7 @@ def shade(c, k):
     return '%02X%02X%02X' % (r, g, b)
 
 ANIMAL = {'wolf', 'fox', 'cat', 'tiger', 'rabbit', 'bear', 'ape', 'pig', 'horse', 'bird', 'beast', 'lizard', 'fish', 'winged_bug', 'bug'}
+QUAD = {'wolf', 'fox', 'cat', 'tiger', 'bear', 'pig', 'horse', 'lizard', 'beast', 'bug'}
 HAIRS = ['2B2118', '5A3825', 'D8B45A', 'B5452D', '3E5FB8', 'E88FB4', 'EDEDED', '4FA35B', '7B4FB0', '111111']
 SKINS = ['F2C9A0', 'E8B88A', 'D9A073', 'FAD7B8', 'C68A5E', '8D5A3B', 'F6D6C4']
 
@@ -124,7 +125,7 @@ def look(i, row, f):
     skin = rnd.choice(SKINS); hair = rnd.choice(HAIRS)
     hs = rnd.choice(['SHORT', 'LONG', 'SPIKY', 'TWIN', 'PONY', 'SHORT', 'SPIKY', 'BALD'])
     top = bottom = accent = None
-    head = 'NONE'; fl = {'cape': False, 'skirt': False, 'wings': False, 'tail': False, 'sleeves': rnd.random() < .6}
+    head = 'NONE'; fl = {'cape': False, 'skirt': False, 'wings': False, 'tail': False, 'sleeves': rnd.random() < .6, 'float': False, 'quad': False}
     e, sp, rs, col = f['elem'], f['sp'], f['roles'], f['color']
     if e: top, accent = e[3], e[4];
     if e and rnd.random() < .7: hair = e[5]
@@ -145,6 +146,7 @@ def look(i, row, f):
         if sp[4]: hair = sp[4]
         if sp[5] != 'NONE': head = sp[5]      # species features beat job gear
         for x in filter(None, sp[6].split(',')): fl[x] = True
+        fl['float'] = sp[0] in ('ghost', 'fairy', 'winged_bug', 'angel'); fl['quad'] = sp[0] in QUAD
         if sp[0] in ('undead', 'robot', 'golem', 'slime', 'ghost'): hs = 'BALD'
         if sp[0] in ('wolf', 'fox', 'cat', 'tiger', 'rabbit', 'bear', 'ape', 'pig', 'horse', 'bird', 'beast', 'dragon', 'lizard', 'fish', 'winged_bug', 'bug'):
             hs = 'BALD'; fl['sleeves'] = False

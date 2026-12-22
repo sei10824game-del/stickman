@@ -156,7 +156,7 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
         boolean ranged = k.attack != StickmanType.Atk.MELEE || k.weapon == Wpn.BOW;
 
         // legs + torso lean + bob
-        rLeg.xRot = s; lLeg.xRot = -s; rLeg.zRot = lLeg.zRot = 0;
+        rLeg.xRot = s; lLeg.xRot = -s; rLeg.zRot = lLeg.zRot = 0; rLeg.z = lLeg.z = 0;
         body.xRot = run * 0.25F; body.zRot = Mth.cos(swing * freq) * 0.05F * run;
         body.yRot = 0;
         float bob = Math.abs(Mth.cos(swing * freq)) * run * -1F + breathe * 0.1F;
@@ -208,6 +208,18 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
             rLeg.xRot = -0.5F; lLeg.xRot = 0.5F; rLeg.zRot = 0.2F; lLeg.zRot = -0.2F;
             if (k.has(StickmanType.Perk.GLIDE)) { rArm.zRot = 1.5F; lArm.zRot = -1.5F; rArm.xRot = lArm.xRot = 0; body.xRot = 0.3F; }
             else if (e.castTicks <= 0 && t <= 0) { rArm.xRot = lArm.xRot = -2.4F; }
+        }
+
+        // body plans: ghosts/fairies/insects hover; animals go on all fours
+        if (ap.floaty) {
+            float hv = Mth.sin(age * 0.12F) * 1.2F - 2.5F;
+            head.y += hv; body.y += hv; rArm.y += hv; lArm.y += hv;
+            rLeg.xRot = 0.35F; lLeg.xRot = 0.35F; rLeg.zRot = 0.08F; lLeg.zRot = -0.08F; body.xRot += 0.15F * run;
+            if (!ap.wings) { rArm.zRot = 0.35F; lArm.zRot = -0.35F; }
+        } else if (ap.quad && t <= 0 && e.castTicks <= 0) {
+            body.xRot += 0.95F; head.xRot -= 0.3F;   // torso near-horizontal; hips move back to the torso's rear end
+            rArm.xRot = -0.65F + s * 0.9F; lArm.xRot = -0.65F - s * 0.9F; rArm.zRot = 0.05F; lArm.zRot = -0.05F;
+            body.y += 6.6F; head.y += 6.6F; rArm.y += 6.6F; lArm.y += 6.6F; rLeg.z = lLeg.z = 9F;
         }
 
         // arms follow body lean
