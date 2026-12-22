@@ -9740,3 +9740,16 @@ vecna_dnd
 strahd_dnd
 ob_nixilis_mtg
 saheeli_rai_mtg
+gwynevere_ds
+seath_ds
+manus_ds
+patches_ds
+quelaag_ds
+midir_ds
+lorian_ds
+gael_ds
+rykard_er
+gideon_ofnir_er
+lady_maria_bb
+ludwig_bb
+laurence_bb
