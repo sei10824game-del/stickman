@@ -8960,3 +8960,17 @@ baphomet_ro
 orc_hero_ro
 eddga_ro
 dark_lord_ro
+kal_tsit_ark
+mostima_ark
+doctor_ark
+ifrit_ark
+rosmontis_ark
+javelin_azl
+aris_ba
+koyuki_ba
+sensei_ba
+rapi_nkk
+anis_nkk
+dorothy_nkk
+modernia_nkk
+helm_nkk
