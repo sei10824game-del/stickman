@@ -43,11 +43,19 @@ public class StickmanMod {
     /** one creative tab per (original|existing) x role, items in registration (= themed batch) order */
     private static void tab(String group, String role) {
         boolean existing = group.equals("existing");
+        @SuppressWarnings("unchecked") java.util.List<net.minecraft.world.item.Item>[] items = new java.util.List[1];
         TABS.register(group + "_" + role, () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.stickman." + group + "_" + role))
                 .icon(() -> new ItemStack(EGGS.entrySet().stream().filter(en -> en.getKey().existing() == existing && en.getKey().role().equals(role))
                         .findFirst().orElse(EGGS.entrySet().iterator().next()).getValue().get()))
-                .displayItems((params, out) -> { for (boolean f : new boolean[]{true, false}) EGGS.forEach((k, i) -> { if (k.featured() == f && k.existing() == existing && k.role().equals(role)) out.accept(i.get()); }); })
+                .displayItems((params, out) -> {
+                    if (items[0] == null) { // ~19k eggs: filter once per tab instead of on every rebuild
+                        java.util.List<net.minecraft.world.item.Item> l = new java.util.ArrayList<>();
+                        for (boolean f : new boolean[]{true, false}) EGGS.forEach((k, i) -> { if (k.featured() == f && k.existing() == existing && k.role().equals(role)) l.add(i.get()); });
+                        items[0] = l;
+                    }
+                    items[0].forEach(out::accept);
+                })
                 .build());
     }
 
