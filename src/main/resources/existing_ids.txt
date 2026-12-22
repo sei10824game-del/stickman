@@ -9573,3 +9573,16 @@ the_grinch_dsu
 cat_in_the_hat_dsu
 horton_dsu
 the_lorax_dsu
+kevin_mask_knk
+akuma_shogun_knk
+camus_ss
+dohko_ss
+deathmask_ss
+aphrodite_ss
+shura_ss
+arale_dsl
+obotchaman_dsl
+kazuki_sorimachi_ctb
+jun_misugi_ctb
+hikaru_matsuyama_ctb
+makoto_hayata_ctb
