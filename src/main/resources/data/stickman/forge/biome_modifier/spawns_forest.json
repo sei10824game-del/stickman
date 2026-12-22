@@ -225,12 +225,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:hiruzen_sarutobi",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:lumber_brute",
    "weight": 8,
    "minCount": 1,
@@ -441,12 +435,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:asuma_sarutobi",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:orchard_monk_o",
    "weight": 20,
    "minCount": 1,
@@ -653,12 +641,6 @@
   {
    "type": "stickman:xylophone_emperor_boss",
    "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sarutobi_sasuke_sb",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1119,18 +1101,6 @@
    "maxCount": 1
   },
   {
-   "type": "stickman:asuma_sarutobi_nr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hiruzen_sarutobi_nr",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:ash_rootbrute_o",
    "weight": 8,
    "minCount": 1,
@@ -1264,12 +1234,6 @@
   },
   {
    "type": "stickman:toru_hagakure_mha",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sarutobi_ayame_gt",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1

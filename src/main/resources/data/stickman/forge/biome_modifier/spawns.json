@@ -16773,6 +16773,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:hiruzen_sarutobi",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:killer_bee",
    "weight": 20,
    "minCount": 1,
@@ -27299,6 +27305,12 @@
   {
    "type": "stickman:kurenai_yuhi",
    "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:asuma_sarutobi",
+   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   },
@@ -39280,6 +39292,12 @@
   },
   {
    "type": "stickman:maeda_keiji_sb",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutobi_sasuke_sb",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1
@@ -54021,6 +54039,12 @@
    "maxCount": 1
   },
   {
+   "type": "stickman:asuma_sarutobi_nr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "stickman:kurenai_yuhi_nr",
    "weight": 15,
    "minCount": 1,
@@ -54124,6 +54148,12 @@
   },
   {
    "type": "stickman:danzo_shimura_nr",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:hiruzen_sarutobi_nr",
    "weight": 15,
    "minCount": 1,
    "maxCount": 1
@@ -56116,6 +56146,12 @@
   },
   {
    "type": "stickman:sakamoto_tatsuma_gt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:sarutobi_ayame_gt",
    "weight": 20,
    "minCount": 1,
    "maxCount": 1

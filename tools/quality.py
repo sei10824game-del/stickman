@@ -103,8 +103,9 @@ def detect(i, ja, en):
     t = ja + ' ' + en.lower()
     f = {'elem': None, 'color': None, 'sp': None, 'roles': []}
     # species first (animal/undead/etc), longer-key hits win by scanning order
+    ja_s = re.sub('虎杖|猿飛|有馬|竜馬|馬場|鳥居|鬼火|鬼灯|馬鹿', '', ja)   # surnames / words that only look like a species
     for sp in SPECIES:
-        if has(ja, *sp[1]) or has(en.lower(), *sp[2]): f['sp'] = sp; break
+        if has(ja_s, *sp[1]) or has(en.lower(), *sp[2]): f['sp'] = sp; break
     for c in COLORS:
         if has(ja, *c[0]) or any(re.search(r'(?<![a-z])' + w + r'(?![a-z])', en.lower()) for w in c[1]): f['color'] = c[2]; break
     ja_e = ja.replace('水晶', '').replace('路地', '').replace('火薬', '').replace('土産', '')
