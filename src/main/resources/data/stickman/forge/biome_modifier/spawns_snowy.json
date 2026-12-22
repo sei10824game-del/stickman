@@ -1021,6 +1021,12 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:winter_frost_wt",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

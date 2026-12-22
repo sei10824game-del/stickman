@@ -4231,6 +4231,12 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:bucket_golem_hh",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

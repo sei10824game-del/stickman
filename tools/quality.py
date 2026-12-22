@@ -237,7 +237,11 @@ def theme_perks(row, f, ja, en):
 
 # ---------------------------------------------------------------- main
 generic = collections.Counter(tuple(a[3:11]) for a in rows)
-templates = {k for k, v in generic.items() if v >= 20}
+templates = {k for k, v in generic.items() if v >= 20} | {tuple(x.split('/')) for x in (  # the generator's archetype stat blocks (new batches still use them)
+    '38/0.34/6/0.1/0.2/1.0/MELEE/NONE 30/0.28/4/0.0/0.0/1.0/FIREBALL/STAFF 40/0.32/6/0.1/0.1/1.0/MELEE/SWORD 90/0.24/9/0.8/0.5/1.45/MELEE/CLUB '
+    '220/0.3/12/1.2/0.8/1.8/MELEE/SWORD 26/0.34/6/0.0/0.0/0.95/ARROW/BOW 80/0.22/7/0.6/0.6/1.3/MELEE/CLUB 30/0.26/2/0.0/0.0/0.95/MELEE/NONE '
+    '24/0.42/6/0.0/0.0/0.92/MELEE/SWORD 30/0.3/5/0.0/0.0/1.0/ARROW/BOW 32/0.28/3/0.0/0.0/1.0/MELEE/NONE 44/0.3/6/0.2/0.2/1.05/MELEE/SPEAR '
+    '26/0.44/6/0.0/0.0/0.92/MELEE/SWORD 22/0.36/3/0.0/0.0/0.9/MELEE/NONE').split()}
 appear = []
 newtuned = set()
 for i, a in enumerate(rows):

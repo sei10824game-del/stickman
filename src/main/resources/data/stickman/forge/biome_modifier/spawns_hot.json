@@ -2467,6 +2467,18 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:heat_haze_wt",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:flute_charmer_hh",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

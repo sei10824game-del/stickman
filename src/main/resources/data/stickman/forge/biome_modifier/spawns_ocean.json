@@ -3115,6 +3115,12 @@
    "weight": 2,
    "minCount": 1,
    "maxCount": 1
+  },
+  {
+   "type": "stickman:spring_rain_wt",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
   }
  ]
 }

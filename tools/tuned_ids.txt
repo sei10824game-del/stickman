@@ -895,6 +895,7 @@ aurora_dancer_sky
 aurora_disney
 aurora_guardian_cos
 aurora_lancer_el
+aurora_mage_wt
 aurora_oracle_boss
 aurora_phantom_el
 aurora_reaper_cos
@@ -910,6 +911,7 @@ autumn_lord_sea2
 autumn_oracle_ssn
 autumn_sage_ssn
 autumn_weatherwitch_sea2
+autumn_wind_wt
 avdol_jj
 aventurine_hsr
 averroes_trk
@@ -1148,6 +1150,7 @@ barracks_warlock_fort
 barracuda_pirate_sea3
 barragan_bl
 barragan_louisenbairn
+barrel_brute_hh
 barrel_walker_brawler
 barren_boulder_brute
 barren_cobble_brute
@@ -1378,6 +1381,7 @@ bell_cleric
 bell_haunter_art
 bell_keeper_art
 bell_keeper_mtr
+bell_monk_hh
 bell_tower_raider_clk
 bell_tower_sentry_clk
 bella_swan_tw
@@ -1949,6 +1953,7 @@ brook
 brook_op
 brook_scout
 broom_howler
+broom_witch_hh
 brown
 bruce_lee
 bruce_pix
@@ -1975,6 +1980,7 @@ bubble_slime_dqm
 bubbles_ppg
 buccaneer_sa
 buckbeak_hp
+bucket_golem_hh
 bucky_barnes
 buddha_hs
 buer_goe
@@ -2154,6 +2160,7 @@ candle_courier_lib
 candle_cursecaster_art
 candle_dancer_art
 candle_flame_cleric
+candle_ghost_hh
 candle_mage
 candle_moth_cleric
 candle_oracle_art
@@ -2896,6 +2903,7 @@ clobbopus_pkmn
 clock_face_archer_clk
 clock_face_horror_boss
 clock_face_shade_clk
+clock_guard_hh
 clock_square_bouncer_town
 clock_square_messenger_town
 clock_square_phantom_boss
@@ -2928,6 +2936,7 @@ cloud_healer_sky
 cloud_herder
 cloud_leviathan_boss
 cloud_raider_hgh
+cloud_rider_wt
 cloud_ship_gunner
 cloud_sm
 cloud_sorcerer_sky
@@ -3670,6 +3679,7 @@ dawn_phantom_cos
 dawn_priestess_sky
 dawn_seer_cos
 dawn_skulker_tm
+dawn_sprite_wt
 dawnblade_gloomblade_clan2
 dawnblade_vanguard_clan2
 dawnbringer_archon
@@ -3806,6 +3816,7 @@ devilman_gn
 devimon
 devimon_digi
 dew_guardian_sky
+dew_healer_wt
 dew_logger_frs
 dew_reaver_sky
 dew_scout
@@ -4212,6 +4223,7 @@ drow_dnd
 drowned_minecraft
 druid
 druid_d4
+drum_captain_hh
 drum_cursecaster_art
 drum_deity_boss
 drum_haunter_art
@@ -4327,6 +4339,7 @@ dusk_marauder
 dusk_overlord
 dusk_sentry_tm
 dusk_slayer_tm
+dusk_walker_wt
 dusk_warper_cos
 duskmantle_warbringer_clan2
 duskmantle_windrunner_clan2
@@ -4382,6 +4395,7 @@ echo_gunner
 eclipse_devourer_boss
 eclipse_guardian_cos
 eclipse_mage_sky
+eclipse_priest_wt
 eclipse_raider_cos
 eclipse_ravager_el
 eclipse_reaper_cos
@@ -5145,6 +5159,7 @@ flower_wisteria_fl
 flowey_ut
 fluffy_hp
 flume_summoner
+flute_charmer_hh
 flute_dancer_ins
 flute_dancer_mtr
 flute_emperor_boss
@@ -5174,6 +5189,7 @@ fog_horn_shade_lhk
 fog_marauder_sea2
 fog_ninja
 fog_skirmisher_wx2
+fog_walker_wt
 fog_warden_sea2
 fog_weatherwitch_sea2
 foggy_alley_raider_vct
@@ -5455,6 +5471,7 @@ gale_gustassassin_w
 gale_hawthorne_hg
 gale_raider_rift
 gale_sentinel_w
+gale_sentinel_wt
 gale_shaman_nth
 gale_ship_gunner
 gale_titan_boss
@@ -6283,6 +6300,7 @@ hagoromo_noh
 hagrid
 hagrid_hp
 hail_shaman_wx2
+hail_thrower_wt
 hail_weaver_wx2
 hailstorm_phantom_wx
 hailstorm_windcaller_wx
@@ -6390,6 +6408,7 @@ harkon
 harley_quinn
 harley_quinn_dc
 harp_maiden_ins
+harp_priestess_hh
 harpoon_archer_lgt
 harpoon_leviathan_boss
 harpoon_shade_lgt
@@ -6513,6 +6532,7 @@ hearthstone_brute
 hearthstone_jaina_hs
 hearthstone_summoner
 heartwood_sentinel
+heat_haze_wt
 heat_man
 heat_man_mmx
 heat_man_rm
@@ -6889,6 +6909,7 @@ hordak_sra
 horehound_howler
 hori_kyouko_hrm
 horizon_ap
+horn_herald_hh
 hornblende_overseer_boss
 hornblende_sentry
 hornet_captain_ins2
@@ -8118,6 +8139,7 @@ kestrel_lancer
 kestrel_scout
 ketchup_acnh
 ketheric_thorm
+kettle_mage_hh
 kevin_eee
 kevin_graham_kiseki
 kevin_levin_b10
@@ -8608,6 +8630,7 @@ lacus_clyne
 lacus_clyne_gd
 lacus_clyne_gsd
 lada_slv2
+ladder_climber_hh
 ladja_dq5
 lady_butterfly_sek
 lady_butterfly_sk
@@ -8715,6 +8738,7 @@ lantern_oni_boss
 lantern_phantom_boss
 lantern_pilgrim
 lantern_ronin_wa
+lantern_scout_hh
 lantern_trickster_mtr
 laozi_hs
 laphicet_tbs
@@ -10004,6 +10028,7 @@ midna_tl
 midna_zl
 midnight_gst
 midnight_hexer_tm
+midnight_hunter_wt
 midnight_lord_boss
 midnight_medic_tm
 midorima_kb
@@ -10172,6 +10197,7 @@ miroku_bd
 miroku_iy
 mirror_artisan_art
 mirror_cutpurse
+mirror_dancer_hh
 mirror_gst
 mirror_knight
 mirror_layer_mage
@@ -10353,6 +10379,7 @@ moon_knight_sky
 moon_lord
 moon_lord_terr
 moon_wolf_bsx
+moonlit_bard_wt
 moonlit_guardian_cos
 moonlit_reaper_cos
 moonlit_weaver_cos
@@ -10983,6 +11010,7 @@ nomad_slayer_grp
 nomu_mha
 noob_rb
 noob_saibot
+noon_guard_wt
 noon_sentry_tm
 noon_slayer_tm
 noose_archer
@@ -11501,6 +11529,9 @@ parchment_duelist
 parchment_restorer_art2
 paris_gr
 parking_ghost_trn
+parlor_archer_wtr
+parlor_haunted_boss
+parlor_shade_wtr
 parn_rol
 parodius_tako
 parrot_pirate_skb
@@ -11959,6 +11990,7 @@ poster_paint_spitter
 postern_guard
 postman_trn
 posy_cleric
+pot_knight_hh
 potemkin_gg
 potions_prof_ma
 potter_art2
@@ -12364,6 +12396,7 @@ rain_shade_sky
 rain_stalker_wx2
 rain_watcher_wx2
 rainbow_archer_sky
+rainbow_archer_wt
 rainbow_dash_mlp
 rainbow_guardian_sky
 rainbow_reaver_sky
@@ -12925,6 +12958,7 @@ root_logger_frs
 root_thrasher_flo
 root_treewarden_frs
 rootmars
+rope_binder_hh
 rope_juggler_brawler
 rope_monk
 roper_dnd
@@ -13605,6 +13639,7 @@ scientist_mod
 scimitar_dancer_wpn
 scipio_africanus_rom
 scipio_hs
+scissors_assassin_hh
 scizor
 scolipede_pkmn
 scooby_doo
@@ -14771,6 +14806,7 @@ spring_lord_sea2
 spring_man_arms
 spring_marauder_sea2
 spring_monk
+spring_rain_wt
 spring_reaver_ssn
 spring_sentinel_ssn
 spring_sentry_mech
@@ -15154,6 +15190,7 @@ summer_ranger_ssn
 summer_shade_ssn
 summer_smith_rm
 summer_specter_sea2
+summer_storm_wt
 summoned_skull_ygm
 summoner_cls
 sumo_brute
@@ -15557,6 +15594,7 @@ tea_spirit_fd
 teacher_gst
 teacher_mod
 teacher_rb
+teacup_healer_hh
 teahouse_guardian_jp
 teahouse_ronin_jp
 teal
@@ -15793,6 +15831,7 @@ thunder_archer_sky
 thunder_beast_bsx
 thunder_bulwark_trb
 thunder_drummer_sky
+thunder_drummer_wt
 thunder_emperor_boss
 thunder_emperor_sky_boss
 thunder_god_cx
@@ -16489,6 +16528,7 @@ umber_hulk_dnd
 umber_ninja
 umbra_assassin
 umbrella_brute_mtr
+umbrella_duelist_hh
 umbrella_keeper_mtr
 umbreon
 umi_ryuuzaki
@@ -16788,6 +16828,7 @@ violet_parr
 violet_parr_pix
 violet_renegade_clr
 violetta_opr
+violin_phantom_hh
 violin_spirit_ins
 viper_assassin_rep
 viper_val
@@ -17008,6 +17049,8 @@ wayside_shrine_slinger_fk
 waystation_highwayman_rd
 waystation_marshal_rd
 weald_ranger
+weather_shrine_raider_wtr
+weather_shrine_sentry_wtr
 weathervane_raider_roo
 weathervane_sentry_roo
 weaver
@@ -17167,6 +17210,7 @@ winston_churchill_hs
 winston_ow
 winter_empress_boss
 winter_farmer_sea2
+winter_frost_wt
 winter_gst
 winter_lord_sea2
 winter_marauder_sea2
