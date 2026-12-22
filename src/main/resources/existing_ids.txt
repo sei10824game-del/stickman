@@ -8575,3 +8575,7 @@ axe_dota
 lion_dota
 takao_kazunari_kbs
 oliver_aiku_blk
+suki_atla
+runaan_tdp
+soren_tdp
+claudia_tdp
