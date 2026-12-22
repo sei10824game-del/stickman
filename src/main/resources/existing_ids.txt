@@ -9074,3 +9074,16 @@ river_tam_ffl
 jayne_cobb_ffl
 zoe_washburne_ffl
 the_operative_ffl
+ned_flanders_sim
+moe_szyslak_sim
+chief_wiggum_sim
+krusty_the_clown_sim
+kyle_broflovski_sp
+kenny_mccormick_sp
+butters_stotch_sp
+mr_garrison_sp
+zoidberg_ftm
+porky_pig_lt
+jessie_ts
+fiona_sk
+tigress_kfp
