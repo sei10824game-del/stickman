@@ -8974,3 +8974,13 @@ anis_nkk
 dorothy_nkk
 modernia_nkk
 helm_nkk
+thane_krios_me
+miranda_lawson_me
+jack_me
+triss_merigold_wt
+dandelion_wt
+dijkstra_wt
+warden_da
+sten_da
+loghain_da
+guilty_spark_halo
