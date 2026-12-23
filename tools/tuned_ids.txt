@@ -636,6 +636,7 @@ arawn_wls
 araya_souren_kkk
 arbalest
 arbiter_halo
+arbok_pkmn
 arc_archer
 arcade_cabinet_golem
 arcade_owner_boss
@@ -648,6 +649,7 @@ arcane_viktor
 arcanine
 arceus
 archangel_ang
+archeops_pkmn
 archer_athlete_mod
 archer_castle_cst2
 archer_emiya_fate
@@ -1083,6 +1085,7 @@ bandit_surgeon_grp
 bane
 bane_dc
 bane_mage
+banette_pkmn
 bang_opm
 bang_silver_fang
 bangalore_ap
@@ -1227,6 +1230,7 @@ bast_kc
 bastard_sword_duelist
 bastet_egy
 bastet_egypt
+bastiodon_pkmn
 bastion_chirurgeon_fort
 bastion_commander_fort
 bastion_marshal_boss
@@ -3391,6 +3395,7 @@ cu_chulainn_fgo
 cu_sith_irl
 cuauhtemoc_azt
 cubchoo_pkmn
+cubone_pkmn
 cuchulainn_irl
 cuckoo_trickster_skb
 cuddle_team_leader_fn
@@ -3866,6 +3871,7 @@ dew_scout
 dew_treewarden_frs
 dewberry_mage
 dewberry_thicket_mage
+dewgong_pkmn
 dewi_sri_sea
 dewpider_pkmn
 dexter_dl
@@ -4226,6 +4232,7 @@ drampa_pkmn
 dran_sword_bb
 drangue_alb
 dranzer_bey
+drapion_pkmn
 draugr_tes
 draupadi_mhb
 draven_lol2
@@ -4547,6 +4554,7 @@ elec_man
 elec_man_mmx
 elec_man_rm
 electabuzz_pkmn
+electivire_pkmn
 electro
 electro_mc
 electrode_pkmn
@@ -4955,6 +4963,7 @@ faye_valentine_cb
 fayt_leingod_so
 fear_insideout
 fear_pix
+fearow_pkmn
 feena_gr
 fei_fong_wong_xg
 feitan
@@ -5380,6 +5389,7 @@ frontier_fort_raider_fnt
 frontier_fort_sentry_fnt
 frontier_sentry_fort
 frontier_warlock_fort
+froslass_pkmn
 frost
 frost_archidon
 frost_db
@@ -5582,6 +5592,7 @@ gao_qiu_wm
 gaoler_chain
 gaoranger_ss
 gaping_dragon_ds
+garbodor_pkmn
 garchomp
 gardevoir
 garen
@@ -6017,6 +6028,7 @@ golden_marshal_boss
 golden_plain_ranger_geo
 golden_plain_shadow_geo
 goldilocks_ft
+golduck_pkmn
 golem
 golem_dq
 golem_dqm
@@ -6078,6 +6090,7 @@ goshawk_rider
 goten_db
 gotenks
 gotenks_db
+gothitelle_pkmn
 goto_matabei_sg
 gotou_prs
 gouache_mage
@@ -6473,6 +6486,7 @@ hare_moon_mm
 harem_assassin
 hargon_dqm
 hari_seldon_fnd
+hariyama_pkmn
 harkon
 harley_quinn
 harley_quinn_dc
@@ -7862,6 +7876,7 @@ kabuki_duelist
 kabuterimon_dg
 kabuto_yakushi
 kabuto_yakushi_nr
+kabutops_pkmn
 kaede_akamatsu
 kaede_akamatsu_dr
 kaede_om
@@ -8923,6 +8938,7 @@ leah_dia
 leather_craftsman_mat
 leather_crusher_mat
 leather_thrower_mat
+leavanny_pkmn
 lechku_oka
 ledge_scout
 ledgearcher
@@ -9347,6 +9363,7 @@ lucy_edgerunners
 lucy_heartfilia
 lucy_heartfilia_ft
 lucy_pevensie_nrn
+ludicolo_pkmn
 ludo_avarius
 ludwig_bb
 ludwig_beethoven_hs
@@ -9454,6 +9471,7 @@ machi_hxh
 machias_regnitz_tcs
 machinedramon_dgm
 machinedramon_digi
+machoke_pkmn
 macross_hikaru_mcx
 macuahuitl_wpn
 mad_hatter
@@ -9508,6 +9526,7 @@ magma_serpent_bsx
 magma_titan_boss
 magma_warlock_vol
 magmar_pkmn
+magmortar_pkmn
 magna_swing_bc
 magnamon_dg
 magnet_destroyer_sf
@@ -9516,6 +9535,7 @@ magnet_trooper_sf
 magneto
 magneto_mc
 magneton_pkmn
+magnezone_pkmn
 magnifier_mage
 magoichi_saika_sb
 magolor
@@ -9756,6 +9776,7 @@ marnie_sdv
 marnie_stardew
 maroon
 maroon_warrior_sa
+marowak_pkmn
 marram_warden
 marrow_hexer
 marrow_hexer_c
@@ -10303,6 +10324,7 @@ misaki_shokuhou
 misaki_taro_ct
 misato_katsuragi
 misato_katsuragi_eva
+mismagius_pkmn
 miss_all_sunday
 miss_fortune
 miss_havisham_dkn
@@ -11307,6 +11329,7 @@ olivia_pikmin
 olivier_armstrong_fma
 olorun_afr
 omar_khayyam_trk
+omastar_pkmn
 omega_greek_gk
 omega_shenron_db
 omegamon
@@ -11428,6 +11451,11 @@ orga_itsuka_ibo
 organ_phantom_ins
 ori_spirit
 oricorio_pkmn
+orig_cinder_forgeking
+orig_gravel_ironbound
+orig_lumina_starwarden
+orig_mistral_windcaller
+orig_nocturne_vesper
 origami_assassin
 origami_master_art2
 orihime_inoue
@@ -11620,6 +11648,7 @@ parakarry_pm
 parallax_gunner
 paramedic_mod
 parappa_ppr
+parasect_pkmn
 parasol_dancer_wa
 parasol_kunoichi_wa
 paratrooper_rk
@@ -12137,6 +12166,7 @@ priest
 priestess_gbs
 primarina
 primarina_pkmn
+primeape_pkmn
 primrose_azelhart_ot
 primrose_opt
 prince_caspian_nrn
@@ -12612,6 +12642,7 @@ rathalos
 rathalos_mh
 rathian
 rathian_mh
+raticate_pkmn
 ratty_ww
 rau_le_creuset
 rau_le_creuset_gsd
@@ -13094,6 +13125,7 @@ rose_maiden_bl
 rose_tyler_dw2
 rose_witch_bl
 rosemon_dg
+roserade_pkmn
 rosetta_gbf
 rosetta_nintendo
 rosmontis_ark
@@ -13105,6 +13137,7 @@ rot_lancer
 rot_mage_c
 rotated_lancer
 rotgut_brawler
+rotom_pkmn
 rotoscope_ghost
 rouge_bat
 rouge_bat_sonic
@@ -13564,6 +13597,7 @@ sanderling_archer
 sanderling_stint_archer
 sandman_marvel
 sandman_mc
+sandslash_pkmn
 sandstone_paladin_st
 sandstone_slinger_st
 sandstone_stalker_st
@@ -13906,6 +13940,7 @@ sedna_inu
 sedna_inuit_inu
 seedling_blighter_frs
 seedling_dryad_healer_frs
+seel_pkmn
 seele
 seele_hsr
 seele_vollerei_hi3
@@ -14156,6 +14191,7 @@ shield_rb
 shield_war_mage_arm
 shiemi_moriyama
 shiemi_moriyama_bex
+shiftry_pkmn
 shigeru_kageyama_mp
 shigure_sohma
 shigure_sohma_fb
@@ -14642,6 +14678,7 @@ snape_hp
 snare_archer
 snarf_tc
 snarl_hound
+sneasel_pkmn
 snegurochka_slv
 sniff_hound
 sniffer_mc
@@ -14906,6 +14943,7 @@ spire_scout
 spire_sentry_mgc2
 spirit_spring_raider_spr
 spirit_spring_sentry_spr
+spiritomb_pkmn
 spite_duelist
 spite_piper
 spitter
@@ -15056,6 +15094,7 @@ star_virgo_zd
 star_warper_cos
 star_weaver_zd
 star_witch_sf
+staraptor_pkmn
 stardust_dragon_ygm
 starfall_hexweaver_clan2
 starfall_lightbringer_clan2
@@ -15457,6 +15496,7 @@ swift_archer_o
 swimmer_spt
 swirlix_pkmn
 swiss_pikeman_mil
+swoobat_pkmn
 sword_immortal_cx
 sword_master_wpn
 sword_rb
@@ -16707,6 +16747,7 @@ underworld_court_shade_xia
 undying
 undyne
 undyne_ut
+unfezant_pkmn
 unicorn_al
 unicron_tf
 unicycle_brawler
@@ -17071,6 +17112,7 @@ voldo
 voldo_sc
 voljin_wow
 volt
+voltorb_pkmn
 volva_vik
 von_rothbart_blt
 voodoo_priest_cls
@@ -17226,7 +17268,9 @@ weaver_guild_archer_gld
 weaver_guild_brute_gld
 weavile
 wedge_ff7
+weepinbell_pkmn
 weeping_angel_dw2
+weezing_pkmn
 wei_dingguo_sh
 wei_xiaobao_jy
 weir_guard
@@ -17309,6 +17353,7 @@ wiegraf_folles_fft
 wife_of_bath_ct
 wiggler
 wiggler_mbm
+wigglytuff_pkmn
 wight
 wiglaf_bw
 wiglett_pkmn
