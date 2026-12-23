@@ -234,6 +234,9 @@ public class StickmanModel extends EntityModel<StickmanEntity> {
             body.y += 6.6F; head.y += 6.6F; rArm.y += 6.6F; lArm.y += 6.6F; rLeg.z = lLeg.z = 9F;
         }
 
+        // hit reaction: recoil backwards, fades over hurtTime
+        if (e.hurtTime > 0 && !e.isDeadOrDying()) { float h = e.hurtTime / 10F; body.xRot -= 0.4F * h; head.xRot -= 0.25F * h; rArm.zRot += 0.4F * h; lArm.zRot -= 0.4F * h; }
+
         // arms follow body lean
         rArm.xRot += body.xRot * 0.5F; lArm.xRot += body.xRot * 0.5F;
         head.xRot -= body.xRot * 0.6F;
