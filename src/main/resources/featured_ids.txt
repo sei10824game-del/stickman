@@ -9965,6 +9965,17 @@ general_morden
 manfred_von_karma
 karn_mtg
 kaya_mtg
+umibozu_chh
+miki_chh
+momiji_ng
+rachel_ng
+ribbon_girl_arms
+helix_arms
+admiral_bobbery_pm
+tubba_blubba_pm
+akisame_kni
+the_prince_ktm
+king_of_all_cosmos_ktm
 kuja
 tidus
 yuna_ff10
