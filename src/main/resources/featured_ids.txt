@@ -9998,6 +9998,14 @@ zhu_yuan_zzz
 claudia_hodgins_ve
 gilbert_bougainvillea_ve
 friar_tuck_rh
+taejo_wanggeon_kr
+choe_yeong_kr
+raven_nat
+coyote_nat
+vault_dweller_pst
+mutant_brute_pst
+raider_biker_pst
+wasteland_scav_pst
 kuja
 tidus
 yuna_ff10
