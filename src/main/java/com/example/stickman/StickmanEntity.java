@@ -77,7 +77,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         bar.setProgress(getHealth() / getMaxHealth());
         if (!phase2 && getHealth() < getMaxHealth() / 2) { // phase 2: enrage
             phase2 = true;
-            bar.setColor(BossEvent.BossBarColor.PURPLE);
+            bar.setColor(barColor(kind.color) == BossEvent.BossBarColor.RED ? BossEvent.BossBarColor.PURPLE : BossEvent.BossBarColor.RED); // enrage colour differs from the base colour
+            bar.setOverlay(BossEvent.BossBarOverlay.NOTCHED_6);
             addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, Integer.MAX_VALUE, 1));
             addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, Integer.MAX_VALUE, 0));
             playSound(SoundEvents.ENDER_DRAGON_GROWL, 2F, 0.8F);
