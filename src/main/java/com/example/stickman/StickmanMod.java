@@ -63,7 +63,7 @@ public class StickmanMod {
         for (StickmanType k : StickmanType.values()) {
             RegistryObject<EntityType<StickmanEntity>> t = ENTITIES.register(k.id, () ->
                     EntityType.Builder.<StickmanEntity>of((et, l) -> new StickmanEntity(et, l, k), MobCategory.MONSTER)
-                            .sized((float) (0.5 * k.scale), (float) (1.8 * k.scale)).clientTrackingRange(10).build(ID + ":" + k.id));
+                            .sized((float) (0.5 * k.scale), (float) (1.8 * k.scale)).clientTrackingRange(8).build(ID + ":" + k.id));
             TYPES.put(k, t);
             EGGS.put(k, ITEMS.register(k.id + "_spawn_egg", () ->
                     new ForgeSpawnEggItem(t, k.color, Appearance.of(k).accent, new Item.Properties())));
