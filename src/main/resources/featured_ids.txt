@@ -6374,6 +6374,15 @@ headcrab_hl
 baljeet_pf
 energy_being_sf
 raine_sage_tos
+chairman_drek_rc
+baby_luigi
+clash_prince
+clash_knight
+parakarry_pm
+ravager
+screenslaver
+soul_master_hk
+huyan_zhuo_sh
 kuja
 tidus
 yuna_ff10
@@ -8255,3 +8264,5 @@ polterpup_lm
 valkyrie
 clash_valkyrie
 valkyrie_ap
+knight
+ravager_mc
