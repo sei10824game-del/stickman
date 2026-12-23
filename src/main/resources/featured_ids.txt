@@ -6163,6 +6163,19 @@ gretchen_fau
 oliver_cf
 hop_pop
 prushka_mia
+cubchoo_pkmn
+elder_guardian
+myrddraal_wot2
+badeline_cel
+octorok_zlm
+bass_exe
+dedue_fe3h
+killer_croc
+pwyll_wls
+rabbit_pooh
+lion_dota
+gogo_tomago
+meleager_gr2
 kuja
 tidus
 yuna_ff10
@@ -8000,3 +8013,4 @@ team_rocket_james_pt
 james_pkmn
 marnie_sdv
 hop_pop_amp
+killer_croc_dc
