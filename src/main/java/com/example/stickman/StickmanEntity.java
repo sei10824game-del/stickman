@@ -1233,6 +1233,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         return new ResourceLocation(StickmanMod.ID, kind.has(Perk.BOSS) ? "entities/boss" : "entities/stickman");
     }
 
-    @Override protected SoundEvent getHurtSound(DamageSource s) { return SoundEvents.PLAYER_HURT; }
-    @Override protected SoundEvent getDeathSound() { return SoundEvents.PLAYER_DEATH; }
+    // big/boss characters sound heavy instead of like a player; pitch follows size
+    @Override protected SoundEvent getHurtSound(DamageSource s) { return kind.scale >= 1.5 ? SoundEvents.IRON_GOLEM_HURT : SoundEvents.PLAYER_HURT; }
+    @Override protected SoundEvent getDeathSound() { return kind.has(Perk.BOSS) ? SoundEvents.WITHER_DEATH : kind.scale >= 1.5 ? SoundEvents.IRON_GOLEM_DEATH : SoundEvents.PLAYER_DEATH; }
+    @Override public float getVoicePitch() { return super.getVoicePitch() * (float) Math.max(0.6, Math.min(1.5, 1.2 - 0.2 * kind.scale)); }
 }
