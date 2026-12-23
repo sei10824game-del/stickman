@@ -6234,6 +6234,20 @@ peashooter_pvz
 sigma_megaman
 white_bomber
 virion_fea
+axolotl_mc
+tychus_findlay_sc2
+storm_shadow_gij
+the_knight_hk
+rick_sanchez
+rykard_er
+chirrut_imwe
+cad_bane
+groose
+slippy_toad_sf
+yuan_ti_dnd
+amalgam_leonard
+chen_ak
+ryza_atelier
 kuja
 tidus
 yuna_ff10
@@ -8083,3 +8097,5 @@ nyx_hdg
 marle_ct
 sigma_rmx
 sigma_mmx
+cad_bane_sw
+ryza_stout_atl
