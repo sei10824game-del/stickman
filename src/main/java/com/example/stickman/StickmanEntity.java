@@ -77,7 +77,13 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     private ServerBossEvent bar;
     private boolean phase2;
 
-    @Override public void startSeenByPlayer(ServerPlayer p) { super.startSeenByPlayer(p); if (bar != null) bar.addPlayer(p); }
+    private boolean announced;
+    @Override public void startSeenByPlayer(ServerPlayer p) {
+        super.startSeenByPlayer(p);
+        if (bar == null) return;
+        bar.addPlayer(p);
+        if (!announced) { announced = true; playSound(SoundEvents.ENDER_DRAGON_GROWL, 1.2F, 0.9F); burst(ParticleTypes.POOF, 20, 1.5); } // boss entrance cue, once
+    }
     @Override public void stopSeenByPlayer(ServerPlayer p) { super.stopSeenByPlayer(p); if (bar != null) bar.removePlayer(p); }
 
     private void tickBoss() {
