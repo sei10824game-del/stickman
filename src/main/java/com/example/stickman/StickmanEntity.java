@@ -391,7 +391,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         level().broadcastEntityEvent(this, (byte) 100);
         swing(net.minecraft.world.InteractionHand.MAIN_HAND);
         switch (p) { // movement/knock skills had no feedback of their own: dust + whoosh
-            case DASH, CHARGE, HOPBACK, KNOCKDOWN, HOIST, STUN, PUNCHSHOT, SKYDIVE, LEVITATE -> { burst(ParticleTypes.CLOUD, 8, 0.5); playSound(SoundEvents.PLAYER_ATTACK_STRONG, 0.8F, 1F); }
+            case ANTHEM -> { burst(ParticleTypes.NOTE, 12, 1.5); playSound(SoundEvents.NOTE_BLOCK_BELL.get(), 1F, 1F); }
+            case DASH, CHARGE, HOPBACK, KNOCKDOWN, HOIST, LOB, STUN, PUNCHSHOT, SKYDIVE, LEVITATE -> { burst(ParticleTypes.CLOUD, 8, 0.5); playSound(SoundEvents.PLAYER_ATTACK_STRONG, 0.8F, 1F); }
             default -> { }
         }
         switch (p) {
