@@ -124,7 +124,7 @@
   },
   {
    "type": "stickman:dark_lord",
-   "weight": 5,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -136,7 +136,7 @@
   },
   {
    "type": "stickman:marrowkai",
-   "weight": 5,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -148,19 +148,19 @@
   },
   {
    "type": "stickman:eclipsor",
-   "weight": 5,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:statue_guardian",
-   "weight": 5,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:second_coming",
-   "weight": 5,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -1000,7 +1000,7 @@
   },
   {
    "type": "stickman:hydra",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -13252,7 +13252,7 @@
   },
   {
    "type": "stickman:stay_puft",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -35728,7 +35728,7 @@
   },
   {
    "type": "stickman:glados_pt",
-   "weight": 20,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -41182,7 +41182,7 @@
   },
   {
    "type": "stickman:zodd_bk",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -48232,7 +48232,7 @@
   },
   {
    "type": "stickman:adam_smasher_cp",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -59338,7 +59338,7 @@
   },
   {
    "type": "stickman:vega_sf2",
-   "weight": 20,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -64876,7 +64876,7 @@
   },
   {
    "type": "stickman:zodd_brk",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -71002,7 +71002,7 @@
   },
   {
    "type": "stickman:kumbhakarna_mhb",
-   "weight": 10,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -74212,7 +74212,7 @@
   },
   {
    "type": "stickman:hydaelyn_ff14",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -74494,7 +74494,7 @@
   },
   {
    "type": "stickman:kiss_shot_mnt",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -77002,7 +77002,7 @@
   },
   {
    "type": "stickman:marduk_mes",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -79246,7 +79246,7 @@
   },
   {
    "type": "stickman:emperor_cain_xg",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -81418,7 +81418,7 @@
   },
   {
    "type": "stickman:kronos_gr",
-   "weight": 20,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -81988,7 +81988,7 @@
   },
   {
    "type": "stickman:tane_mahuta_pol",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -82228,7 +82228,7 @@
   },
   {
    "type": "stickman:tengri_mng",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -83296,7 +83296,7 @@
   },
   {
    "type": "stickman:machinedramon_dgm",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -84814,7 +84814,7 @@
   },
   {
    "type": "stickman:skynet_trm",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -85078,7 +85078,7 @@
   },
   {
    "type": "stickman:hastur_cth",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
@@ -85594,7 +85594,7 @@
   },
   {
    "type": "stickman:rykard_er",
-   "weight": 15,
+   "weight": 2,
    "minCount": 1,
    "maxCount": 1
   },
