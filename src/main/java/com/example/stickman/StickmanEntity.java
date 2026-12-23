@@ -53,12 +53,19 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         this.kind = kind;
         if (kind.has(Perk.BOSS)) {
             bar = new ServerBossEvent(getDisplayName(), barColor(kind.color), BossEvent.BossBarOverlay.PROGRESS);
-            setPersistenceRequired();
         }
         initGoals();
     }
 
     // ---- boss ----
+    /** bosses placed by a player (egg/command/spawner...) persist; naturally spawned ones may despawn so they do not pile up */
+    @Override
+    public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(net.minecraft.world.level.ServerLevelAccessor l, net.minecraft.world.DifficultyInstance d,
+                                                                   net.minecraft.world.entity.MobSpawnType r, net.minecraft.world.entity.SpawnGroupData g, net.minecraft.nbt.CompoundTag t) {
+        if (bar != null && r != net.minecraft.world.entity.MobSpawnType.NATURAL && r != net.minecraft.world.entity.MobSpawnType.CHUNK_GENERATION) setPersistenceRequired();
+        return super.finalizeSpawn(l, d, r, g, t);
+    }
+
     /** boss bar colour follows the character colour (hue buckets; grey/dark/white stay white/purple) */
     private static BossEvent.BossBarColor barColor(int rgb) {
         float[] h = java.awt.Color.RGBtoHSB(rgb >> 16 & 255, rgb >> 8 & 255, rgb & 255, null);
