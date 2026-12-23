@@ -6365,6 +6365,15 @@ marlon_sdv
 kunti_mb
 elliot_craig_tcs
 dryad_elm
+toppat_sniper
+specter_knight_sk
+arcanine
+chain_chomp
+valkyrie_marvel
+headcrab_hl
+baljeet_pf
+energy_being_sf
+raine_sage_tos
 kuja
 tidus
 yuna_ff10
@@ -8241,3 +8250,8 @@ brute_halo
 necromorph_brute_dsp
 dragoon
 gul_dan_wow
+chain_chomp_mb
+polterpup_lm
+valkyrie
+clash_valkyrie
+valkyrie_ap
