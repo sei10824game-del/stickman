@@ -1193,6 +1193,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public void die(DamageSource src) {
         super.die(src);
         if (level().isClientSide) return;
+        if (bar != null) { burst(ParticleTypes.TOTEM_OF_UNDYING, 40, 1.2); burst(ParticleTypes.EXPLOSION, 6, 2); bar.removeAllPlayers(); } // boss defeat flourish
         if (kind.has(Perk.LAST_WORDS))
             for (StickmanEntity s : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(12), a -> a != this && a.kind.team == kind.team)) {
                 s.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 200, 1));
