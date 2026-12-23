@@ -51,6 +51,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     public StickmanEntity(EntityType<? extends StickmanEntity> type, Level level, StickmanType kind) {
         super(type, level);
         this.kind = kind;
+        this.xpReward = kind.has(Perk.BOSS) ? 50 + (int) (kind.health / 3) : Math.max(5, (int) (kind.health / 15)); // tougher = more XP
         if (kind.has(Perk.BOSS)) {
             bar = new ServerBossEvent(getDisplayName(), barColor(kind.color), BossEvent.BossBarOverlay.PROGRESS);
         }
