@@ -6300,6 +6300,18 @@ abby_anderson_tlou
 pinky_nm
 marine_sc2
 wood_man
+rootmars
+validar_fea
+jayce_talis
+toothless_dw
+raze_val
+rhombulus
+medic_tf2
+panam_palmer
+cut_man
+haunter
+kyle_sps
+jesse_pinkman
 kuja
 tidus
 yuna_ff10
@@ -8159,3 +8171,8 @@ isis_egy
 gungeon_marine_etg
 wood_man_rm
 wood_man_mmx
+medic
+cut_man_rm
+cut_man_mmx
+jessie_toystory
+jessie_pix
