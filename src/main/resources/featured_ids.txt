@@ -9899,11 +9899,31 @@ sue_gr
 brunnhilde_opr
 vali_nrs
 fisher_king_arth
+aika_sk
+fina_sk
+gilder_sk
+ramirez_sk
+alfonso_sk
+galcian_sk
+belleza_sk
+kuro_sk
+emma_sk
+waka_oka
+yami_oka
+orochi_oka
+kushi_oka
+lechku_oka
+nechku_oka
+musashi_novel_jlt
+ryoma_novel_jlt
+sumire_yoshizawa_p5
+sumire_yoshizawa
 kuja
 tidus
 yuna_ff10
 lightning_ff
 roxas
+axl_rmx
 xemnas
 shulk
 mythra
@@ -10037,6 +10057,8 @@ isabelle_ac
 steve_minecraft
 cuphead_cup
 cuphead_ch
+zero_zero_escape
+zero_mmx
 sub_zero_mk
 sub_zero_mk2
 scorpion
@@ -10422,6 +10444,8 @@ wasp_marvel
 winter_soldier
 suwako_moriya
 imperialdramon
+ice_man_rm
+ice_man_mmx
 kamen_rider_1
 kamen_rider_decade
 kamen_rider_v3
@@ -10497,8 +10521,6 @@ joseph_joestar_jj
 yoshikage_kira_jj
 x_rmx
 x_mmx
-zero_zero_escape
-zero_mmx
 dr_light_rm
 proto_man_rm
 proto_man_mmx
@@ -10509,6 +10531,7 @@ lancelot_art
 okita_soji
 okita_souji_fgo
 sakura_matou_fate
+hercules_disney
 heracles_myth
 hercules_dsn
 achilles_myth
@@ -10760,6 +10783,7 @@ omnimon_digi
 patamon_digi
 gabumon_digi
 wile_e_coyote_lt
+judy_acnh
 alucard_hls
 lavos_ct
 sora_sm
@@ -10828,9 +10852,8 @@ heiji_hattori_dcn
 perseus_myth
 perseus_gr
 kankuro_nr
+kuriboh
 goomba_mb
-ice_man_rm
-ice_man_mmx
 okarun_dd
 okarun_ddd
 spike_spiegel_cb
@@ -11148,6 +11171,7 @@ mash_kyrielight_fgo
 yui_hirasawa_ko2
 ultraman_zero_ult
 yuta_okkotsu_jjk
+hades_disney
 hades_hdg
 anguirus_gz
 batou_gis
@@ -11755,7 +11779,6 @@ queen_of_hearts_aw
 scarecrow_oz
 wicked_witch_west_oz
 blue_eyes_white_dragon
-kuriboh
 red_eyes_black_dragon
 kenjaku
 mahito
@@ -11781,7 +11804,6 @@ shulker
 vindicator
 warden
 drowned
-hades_disney
 king_triton
 king_triton_dis
 lilo_pelekai
@@ -11925,7 +11947,6 @@ clash_barbarian
 rue_hg
 banshee
 banshee_clt
-hercules_disney
 ash_ap
 nia_xc2
 near_dn
@@ -11944,6 +11965,7 @@ haku_naruto
 fuu_scl
 isaac_binding
 isaac_boi
+farmer_stardew
 emily_stardew
 krobus_stardew
 komasan_yw
@@ -11987,6 +12009,7 @@ imp
 goro
 slinger
 gman_hl
+mona_genshin
 peter_venkman_gb
 golem
 clash_golem
@@ -11999,3 +12022,6 @@ senna
 engineer
 chris_takigawa_aod
 fire_man_mmx
+emma_sek
+waka_okami
+yami_okami
