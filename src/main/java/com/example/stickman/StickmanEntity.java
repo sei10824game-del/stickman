@@ -803,7 +803,7 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
     /** Sidestep incoming projectiles. */
     private void dodge() {
         if (dodgeCd > 0) { dodgeCd--; return; }
-        if (!onGround()) return;
+        if (!onGround() || getTarget() == null || tickCount % 2 != 0) return; // idle mobs skip the per-tick projectile scan
         for (Projectile pr : level().getEntitiesOfClass(Projectile.class, getBoundingBox().inflate(6))) {
             if (pr.getOwner() == this || pr.getOwner() instanceof StickmanEntity s && s.kind.team == kind.team) continue;
             Vec3 v = pr.getDeltaMovement(), to = position().subtract(pr.position());
