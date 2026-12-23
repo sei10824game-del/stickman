@@ -52,13 +52,21 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
         super(type, level);
         this.kind = kind;
         if (kind.has(Perk.BOSS)) {
-            bar = new ServerBossEvent(getDisplayName(), BossEvent.BossBarColor.RED, BossEvent.BossBarOverlay.PROGRESS);
+            bar = new ServerBossEvent(getDisplayName(), barColor(kind.color), BossEvent.BossBarOverlay.PROGRESS);
             setPersistenceRequired();
         }
         initGoals();
     }
 
     // ---- boss ----
+    /** boss bar colour follows the character colour (hue buckets; grey/dark/white stay white/purple) */
+    private static BossEvent.BossBarColor barColor(int rgb) {
+        float[] h = java.awt.Color.RGBtoHSB(rgb >> 16 & 255, rgb >> 8 & 255, rgb & 255, null);
+        if (h[1] < 0.2f) return h[2] > 0.6f ? BossEvent.BossBarColor.WHITE : BossEvent.BossBarColor.PURPLE;
+        float d = h[0] * 360;
+        return d < 20 || d >= 340 ? BossEvent.BossBarColor.RED : d < 70 ? BossEvent.BossBarColor.YELLOW : d < 170 ? BossEvent.BossBarColor.GREEN
+                : d < 260 ? BossEvent.BossBarColor.BLUE : d < 300 ? BossEvent.BossBarColor.PURPLE : BossEvent.BossBarColor.PINK;
+    }
     private ServerBossEvent bar;
     private boolean phase2;
 
