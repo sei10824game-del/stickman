@@ -845,8 +845,8 @@ public class StickmanEntity extends Monster implements RangedAttackMob {
             }
         if (tickCount % 60 == 0) { hpOld = hpNew; hpNew = getHealth(); }
         if (tickCount % 20 == 0) {
-            int allies = level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10),
-                    a -> a != this && a.kind.team == kind.team).size();
+            int allies = !kind.has(Perk.PACK) && !kind.has(Perk.LONER) ? 0 : level().getEntitiesOfClass(StickmanEntity.class, getBoundingBox().inflate(10),
+                    a -> a != this && a.kind.team == kind.team).size(); // only PACK/LONER read this
             if (kind.has(Perk.PACK) && allies >= 2)
                 addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, Math.min(allies / 2, 3) - 1));
             if (kind.has(Perk.LONER) && allies == 0) {
