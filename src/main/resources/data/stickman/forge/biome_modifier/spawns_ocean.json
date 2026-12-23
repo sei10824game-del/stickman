@@ -3,3020 +3,410 @@
  "biomes": "#minecraft:is_ocean",
  "spawners": [
   {
-   "type": "stickman:sponge",
-   "weight": 5,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:sharkmaw",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_oracle",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_shieldbearer",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ripple_monk",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:harpoon_sailor",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqua_sentinel",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sonic_dancer",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ripple_trickster",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brackish_lurker",
-   "weight": 5,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ripple_sage",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:nimbus_rider",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:uryu_ishida",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:squidward",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rei_ayanami",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:seto_kaiba",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:ganyu",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:goemon_ishikawa",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:aki_hayakawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:conan_edogawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rukawa_kaede",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:marisa_kirisame",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cove_tideguard",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_warden_ii",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glitch_pirate",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_empress",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sanemi_shinazugawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:genya_shinazugawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:nanami_kento",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tsuyu_asui",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:corn_duelist",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tidepool_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:watercolor_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_wright",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brook_scout",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rainwater_cleric",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:brine_bomber",
-   "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ewer_oracle",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sluice_raider",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tidewatch_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:doctor_octopus",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rise_kujikawa",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yusuke_kitagawa",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:mimi_tachikawa",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:kaiba_mokuba",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tarn_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mere_ranger",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shunsui_kyoraku",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brawl_shelly",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tarn_monk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:parodius_tako",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:chiaki_nanami",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:maki_harukawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:bruce_shark",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:umi_ryuuzaki",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tsubasa_hanekawa",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sakuta_azusagawa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:suigetsu_hozuki",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tidewall_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_ieyasu",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sewer_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:drain_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:octoling_spl",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cistern_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aspergillum_deacon",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:watercolor_spitter",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_kale_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ink_wash_spitter",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sump_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_holly_warden",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sluice_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rei_ayanami_eva",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_lavender_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ganyu_gi",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aki_hayakawa_csm",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:reno_ichikawa_kn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:jin_woo_sl",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_aster_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:asperges_deacon",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:floodgate_summoner",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:seto_kaiba_ygo",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:oikawa_hq",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_pea_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aspersorium_deacon",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:breakwater_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:spillway_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:genkai_yyh",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sensui_yyh",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ami_mizuno_sm",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_campion_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqueduct_guard",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:overflow_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_rocket_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mole_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hot_pool_ninja",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_beet_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:warm_spring_ninja",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqueduct_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ren_amamiya_p5",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:yusuke_kitagawa_p5",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:penstock_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_sandwort_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:wharf_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brimstone_spring_ninja",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tailrace_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_plantain_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:headrace_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:creature_black_lagoon_um",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_arrowgrass_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sluice_gate_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tailwater_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:journal_assassin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:doctor_octopus_mc",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_milkwort_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:water_mint_healer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:millrace_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:waterspout_ship_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:logbook_assassin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_ieyasu_sb",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_pearlwort_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:harbor_arm_gunner",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:flume_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_lungwort_warden",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:water_betony_healer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:headgate_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:uryu_ishida_bl",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_rocket_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:voyage_logbook_assassin",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_campion_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:intake_tower_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:voyage_journal_assassin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:conan_edogawa_dc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:goemon_ishikawa_lp",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rukawa_kaede_sd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_thrift_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:intake_pipe_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:captains_journal_assassin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fish_glue_spitter",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_pink_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pipe_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:marisa_kirisame_th",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:haruka_amami_im",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:umi_sonoda_ll",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_lavender_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:conduit_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_holly_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqueduct_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_thrift_flats_warden",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:canal_lock_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shellac_spitter",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_rocket_flats_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_weir_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_aster_flats_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_sluice_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:squidward_sb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_arrow_flats_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_flood_gate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_blite_flats_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_headgate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_beet_flats_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_stoplog_intake_summoner",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:takosuke_gd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_arrow_marsh_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_penstock_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_arrow_fen_warden",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:canal_stop_gate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dehydrator_glass_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_arrow_bog_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_flash_board_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:captains_chart_room_assassin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_orache_fen_warden",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:solitary_creek_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_lock_gate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ishikawa_goemon_hs",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:katsu_kaishu_hs",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_orache_bog_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_sluice_gate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:captains_pilot_log_assassin",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_orache_marsh_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_syke_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_gate_house_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_syke_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_purslane_marsh_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brimstone_hydrothermal_ninja",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_gatekeeper_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rehydration_glass_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_purslane_fen_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_sike_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brimstone_thermal_spring_ninja",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:canal_lock_keeper_intake_summoner",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:dehydration_glass_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_sike_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hajime_no_ippo_kamogawa_hj",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_purslane_bog_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:solitary_runnel_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_weir_keeper_intake_summoner",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:rehydrator_glass_mage",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_plantain_marsh_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_runnel_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_weir_gate_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_runnel_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_plantain_fen_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:solitary_flush_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_runnel_gully_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_lock_gate_keeper_intake_summoner",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:heath_runnel_gully_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cure_mermaid_pc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_campion_marsh_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_gully_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_gate_warden_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_gully_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_campion_fen_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:solitary_tarn_archer",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_runnel_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_gate_house_keeper_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_runnel_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:king_op",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_campion_bog_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_beck_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:canal_gate_porter_intake_summoner",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heath_burn_beck_tyrant_boss",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:kyoraku_shunsui_bl",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_pea_cliff_warden",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sanemi_shinazugawa_ds",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:genya_shinazugawa_ds",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:urokodaki_ds",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tsuyu_asui_mha",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:nejire_hado_mha",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kento_nanami_jjk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mercury_filcher_m",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mercury_shieldbearer_m",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mercury_emperor_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:oikawa_haikyu",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:takumi_fujiwara_id",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tide_mystic_sea",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_hexer_sea",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_corsair_sea",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_shipwright_sea",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_harpooner_sea",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_ravager_sea",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leviathan_tide_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sebastian_crab_dsn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:monsoon_specter_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:monsoon_knight_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:monsoon_bowman_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heatwave_knight_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heatwave_herbalist_sea2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:heatwave_specter_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:drizzle_bowman_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:drizzle_specter_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:drizzle_farmer_sea2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_captain_grp",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_slayer_grp",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_occultist_grp",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:pirate_king_boss",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:mari_makinami_eva",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:void_leviathan_boss",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:goemon_ishikawa_lup",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:professor_ochanomizu_tzk",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:chang_changku_c009",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_deckhand_coast",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tide_reaver_coast",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:whirlpool_harpoon_coast",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:whirlpool_diver_coast",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:driftwood_navigator_coast",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:driftwood_siren_coast",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:lighthouse_diver_coast",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shipwreck_siren_coast",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shipwreck_navigator_coast",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:seashell_deckhand_coast",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:seashell_reaver_coast",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:barnacle_diver_coast",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:whirlpool_titan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_slinger_vil",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_bully_vil",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_giant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:king_the_conflagration_op2",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:queen_the_plague_op2",
-   "weight": 25,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:jack_the_drought_op2",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:ryunosuke_akutagawa_bsd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ranpo_edogawa_bsd",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ryohei_sasagawa_khr",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:harbor_smuggler_port",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:harbor_flaregun_port",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kaoru_kaido_pot",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sapphire_sea_warden_geo",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sapphire_sea_reaver_geo",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:amber_coast_shadow_geo",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:amber_coast_ranger_geo",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:silver_lake_warden_geo",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:silver_lake_reaver_geo",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tide_cove_raider_geo2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_cove_guardian_geo2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:namihei_isono_sz",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:suneo_honekawa_dor",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:conan_edogawa_dcn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:reno_ichikawa_k8",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rainfall_raider_wx",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rainfall_sentinel_wx",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fish_market_messenger_town",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fish_market_bouncer_town",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:honami_mochizuki_pjs",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:waterfall_hermit_cv",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:waterfall_shaman_cv",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:itsuki_kawasumi_shr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:castaway_leviathan_boss",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:umibozu_chh",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:akisame_kni",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:meteor_pirate_sp",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:quasar_pirate_sp",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:wormhole_pirate_sp",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:flood_conjurer_el",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:flood_oracle_el",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:flood_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mitsuha_miyamizu_msk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ame_ookami_hsd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_shade_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_archer_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:masumi_arakawa_yzk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kaito_masaharu_jdg",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:lady_of_the_lake_art",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:miyoshi_seikai_sn",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:unno_rokuro_sn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kobayakawa_hideaki_th",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hosokawa_gracia_th",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:reef_raider_ocn",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:trench_tidecaller_ocn",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:trench_siren_ocn",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shoal_raider_ocn",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_lurker_ocn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:brine_harpooner_ocn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:maelstrom_raider_ocn",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:abyssal_harpooner_ocn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:abyssal_lurker_ocn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:maelstrom_leviathan_boss",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:abyssal_kraken_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:little_mermaid_and",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sewer_mesmerist_vic",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sewer_surgeon_vic",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sewer_king_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tomo_takino_az",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ami_kawashima_td",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kaiki_deishu_mnt",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hirokawa_prs",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:airship_corsair_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:juri_arisugawa_utn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_pond_bogey_fk",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:mill_pond_slinger_fk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:trident_sovereign_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cloud_gatekeeper_hgh",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cloud_raider_hgh",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dry_riverbed_healer_hgh",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cloud_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_watcher_wx2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_stalker_wx2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_lookout_cst2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_smuggler_cst2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:reef_dockhand_cst2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:lighthouse_siren_cst2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shipwreck_dockhand_cst2",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:whirlpool_dockhand_cst2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:whirlpool_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:carlos_rivera_asj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:genji_takiya_crw",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:stone_garden_guard_jpn",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:stone_garden_bandit_jpn",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqueduct_outrider_rd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:aqueduct_enforcer_rd",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tatsuya_shiba_mhk",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:bone_field_water_bearer_dsr",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_wheel_sentry_qrr",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_wheel_raider_qrr",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:river_song_dw2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:harpoon_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:river_tam_ffl",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:thuy_tinh_vtn",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cistern_sentry_sew",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cistern_raider_sew",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:gutter_archer_sew",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:gutter_shade_sew",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cistern_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:imagawa_yoshimoto_sg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:takigawa_kazumasu_sg",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:hosokawa_fujitaka_sg",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kikkawa_motoharu_sg",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:kobayakawa_takakage_sg",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_hidetada_sg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_iemitsu_sg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_yoshimune_sg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_mitsukuni_sg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kukai_bud",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_pool_archer_bch",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_pool_shade_bch",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_pool_horror_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ishikawa_goemon_kbk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fairy_siren_fry",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:raven_nat",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tiamat_mes",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_captain_cls",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:marsh_fortress_sentry_cn2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:marsh_fortress_raider_cn2",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:kong_ming_sh",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:moat_shade_cst",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:space_marine_sf",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:space_pirate_sf",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:water_elemental_elm",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:river_spirit_elm",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_dragon_drg",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:kelpie_horse_drg",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:beast_shark_anm",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:beast_octopus_anm",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:beast_dolphin_anm",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:sea_witch_ft",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_caller_sky",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_priest_sky",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:deep_sea_angler_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sailor_ghost_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mermaid_warrior_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_forest_sentry_nat2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_forest_raider_nat2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fishmonger_fd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:school_club_swim_sch",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:old_man_sea_an",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_caribbean_sa",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:polynesian_navigator_oc",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:fahai_cx",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yaksha_sea_cx",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shrimp_soldier_cx",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:crab_general_cx",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_master_cx",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_elf_sailor_rc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:genasi_water_rc",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hoderi_kj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:suijin_kj",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_navigator_pir",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_parrot_pir",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:pirate_queen_pir",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ghost_pirate_pir",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_hag_pir",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:navy_marine_pir",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mill_ghost_tw",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_cove_sentry_cvs",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_cove_raider_cvs",
-   "weight": 10,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:star_aquarius_zd",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:star_pisces_zd",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:elem_water_zd",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:siren_choir_ins",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:ink_painter_art2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:season_flood_vc",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:gem_aquamarine_gm2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:metal_mercury_mt",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:juras_mate_bal",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sedna_inuit_inu",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tk_monster_sea_tk",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tk_kaiju_sea_tk",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tokugawa_yoshinobu_jp3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:shark_knight_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:octopus_mage_sea3",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:squid_lord_sea3",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:jellyfish_dancer_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:seahorse_rider_sea3",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:crab_guard_sea3",
-   "weight": 8,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:lobster_soldier_sea3",
-   "weight": 20,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:starfish_healer_sea3",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:swordfish_lancer_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:turtle_elder_sea3",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dolphin_scout_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:walrus_chief_sea3",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:seal_singer_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:clam_guardian_sea3",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:nautilus_sage_sea3",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:flying_fish_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:barracuda_pirate_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:trench_dweller_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tide_knight_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_king_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_queen_sea3",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sunken_city_leviathan_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:albatross_voyager_skb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:diver_rb",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pirate_gst",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sailor_gst",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rain_gst",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:navy_rk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:marine_rk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:water_novice_mgc",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:water_adept_mgc",
-   "weight": 3,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:water_arch_mgc",
    "weight": 1,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cargo_pirate_trn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dock_archer_trs2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dock_shade_trs2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:dock_kraken_cult_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:abyss_kraken_bsx",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sea_dragon_king_bsx",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:spring_rain_wt",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:surfer_spt",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:water_slide_park",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:pearl_diver_hbr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fish_monger_hbr",
-   "weight": 20,
    "minCount": 1,
    "maxCount": 1
   }

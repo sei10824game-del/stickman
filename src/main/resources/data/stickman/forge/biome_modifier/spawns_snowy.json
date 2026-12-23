@@ -3,1052 +3,128 @@
  "biomes": "#forge:is_snowy",
  "spawners": [
   {
-   "type": "stickman:frostgate",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostcoat",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacierhide",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glaciersprinter",
-   "weight": 5,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
    "type": "stickman:frostslider",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostpine",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacierwatch",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostduelist",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glaciersmith",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_lancer",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_hunter",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_sniper",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_howler",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_scribe",
-   "weight": 4,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_giant",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_archidon",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ninja_hat_penguin",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:penguin_dc",
-   "weight": 25,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_king",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:jon_snow",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_pilgrim",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rime_scout",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:popo_ice_climbers",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:nana_ice_climbers",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_man",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostline_scout",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukiko_amagi",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukio_okumura",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukine_noragami",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:rime_hexer",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:anna_frozen",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_white",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowdrop_sentinel",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowdrop_warlord",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:sven_frozen",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_king_at",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fiona_frost_sxf",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:enishi_yukishiro_rk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hyoga_ss",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukiko_amagi_p4",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:jack_frost_smt",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:jon_snow_got",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_white_fy",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fubuki_kc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukikaze_kc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_ff13",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_rime_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoarfrost_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_glaze_ice_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_verglas_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:barren_moraine_brute",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_rime_frost_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_man_rm",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_frost_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_crystal_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_needle_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_feather_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_plume_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_down_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:president_snow_hg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:barren_glacial_till_brute",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_thistledown_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:barren_outwash_brute",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_milkweed_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_cattail_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_bulrush_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_reedmace_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_rush_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:leaf_hoar_sedge_hound",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_db",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_sailknight_w",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_galehexer_w",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_sentinel_sea",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_ravager_sea",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_hexer_sea",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_man_mmx",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_elder_ter",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_witch_ter",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_lancer_ter",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_mammoth_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_infiltrator_adj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_champion_adj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_hunter_adj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_sniper_trb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_cutthroat_trb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_builder_trb",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowfall_farmer_sea2",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowfall_bowman_sea2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowfall_marauder_sea2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:hyoga_ssy",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukine_nrg",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukio_okumura_bex",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:fubuki_shirou_ie",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_reach_archer_geo2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_reach_skulker_geo2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yuki_mori_ymt",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_sentinel_wx",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_raider_wx",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_wyrm_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukikaze_al",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_cave_brute_cv",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_cave_slinger_cv",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_lancer_el",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_phantom_el",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yuki_ookami_hsd",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_reaver_sky",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frostbite_guardian_sky",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_sorcerer_sky",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_healer_sky",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacial_warlock_rift",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacial_cleric_rift",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yuki_onna_yk",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_queen_and",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukino_yukinoshita_oy",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:haruno_yukinoshita_oy",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:chizuru_yukimura_hko",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_pass_raider_hgh",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_pass_gatekeeper_hgh",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_skirmisher_wx2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_crusher_wx2",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:blizzard_tyrant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:first_frost_ranger_ssn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:first_frost_shade_ssn",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:first_frost_queen_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_villiers_ff13",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:miyuki_shiba_mhk",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:yukina_himeragi_stb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mizore_shirayuki_rsv",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ximen_chuixue_gl",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_fern_sentry_nth",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_fern_raider_nth",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:evil_queen_grm",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_sentry_nth2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_raider_nth2",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:glacier_giant_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tang_xuejian_xj",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_lake_sentry_snw",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_lake_raider_snw",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_cabin_archer_snw",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_cabin_shade_snw",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_cabin_hag_boss",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_mage_cls",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_elemental_elm",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_golem_elm",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_giant_elm",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_dragon_drg",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:beast_penguin_anm",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frost_maiden_sky",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_wolf_rider_sky",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_cream_mage_fd",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snow_elf_hunter_rc",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:mammoth_hunter_tr",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tk_kaiju_ice_tk",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_yeti_bio",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_wolf_bio",
-   "weight": 10,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_mammoth_bio",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_witch_bio",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_golem_bio",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:tundra_owl_bio",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:penguin_soldier_sea3",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:penguin_knight_skb",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:winter_gst",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:snowman_hd2",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_novice_mgc",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_adept_mgc",
-   "weight": 3,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:ice_arch_mgc",
    "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
-   "type": "stickman:frost_empress_bsx",
-   "weight": 2,
+   "type": "stickman:tundra_howler",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:ninja_hat_penguin",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yukiko_amagi",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_verglas_hound",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:leaf_hoar_needle_hound",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:blizzard_sailknight_w",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frostbite_sniper_trb",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snowfall_farmer_sea2",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:fubuki_shirou_ie",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:yukikaze_al",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frostbite_guardian_sky",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snow_pass_raider_hgh",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snow_villiers_ff13",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:frost_fern_raider_nth",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:glacier_sentry_nth2",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:mammoth_hunter_tr",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:tundra_golem_bio",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stickman:snowman_hd2",
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:glacier_wyrm_bsx",
-   "weight": 2,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   },
   {
    "type": "stickman:tundra_mammoth_bsx",
-   "weight": 2,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:winter_frost_wt",
-   "weight": 8,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:figure_skater_spt",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:cryo_tech_lab",
-   "weight": 15,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_lake_angler_flk",
-   "weight": 20,
-   "minCount": 1,
-   "maxCount": 1
-  },
-  {
-   "type": "stickman:frozen_lake_wraith_flk",
-   "weight": 15,
+   "weight": 1,
    "minCount": 1,
    "maxCount": 1
   }

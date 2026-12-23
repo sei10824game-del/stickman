@@ -321,10 +321,22 @@ def group(a):
 sp_dir = R + 'data/stickman/forge/biome_modifier/'
 old = json.load(open(sp_dir + 'spawns.json', encoding='utf-8'))
 mm = {s_['type'].split(':')[1]: (s_.get('minCount', 1), s_.get('maxCount', 1)) for s_ in old['spawners']}
+# the spawn lists are subsampled below, so pack sizes live in a side file (merged, never shrinks)
+import zlib as _z
+_cp = 'tools/spawn_counts.json'
+try: _saved = {k: tuple(v) for k, v in json.load(open(_cp)).items()}
+except FileNotFoundError: _saved = {}
+_saved.update({k: v for k, v in mm.items() if k not in _saved}); mm = _saved
+json.dump(mm, open(_cp, 'w'), sort_keys=True)
+# vanilla monsters weigh ~500 in total: every list entry costs a scan step and 17k entries drowned vanilla spawns, so only a hash-picked
+# subset spawns naturally (weight 1, hand-made canon characters picked more often); every character stays available by spawn egg
+_canon = {l.split('|')[0] for l in open('tools/canon.txt', encoding='utf-8') if l.strip() and l[0] != '#'}
+def _pick(i, themed):
+    return _z.crc32(i.encode()) % (8 if themed else 24 if i in _canon else 48) == 0
 by = collections.defaultdict(list)
 for idx, a in enumerate(rows):
     g = group(a) if idx >= HAND_ROWS else None
-    by[g].append({'type': 'stickman:' + a[0], 'weight': int(a[11]), 'minCount': mm.get(a[0], (1, 1))[0], 'maxCount': mm.get(a[0], (1, 1))[1]})
+    if _pick(a[0], g is not None): by[g].append({'type': 'stickman:' + a[0], 'weight': 1, 'minCount': mm.get(a[0], (1, 1))[0], 'maxCount': mm.get(a[0], (1, 1))[1]})
 for g in [None] + list(GROUPS):
     name = 'spawns.json' if g is None else 'spawns_%s.json' % g
     json.dump({'type': 'forge:add_spawns', 'biomes': '#minecraft:is_overworld' if g is None else GROUPS[g], 'spawners': by[g]}, open(sp_dir + name, 'w', encoding='utf-8'), indent=1)
